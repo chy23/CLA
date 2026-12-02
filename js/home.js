@@ -58,7 +58,7 @@
           const pills = (info.weeks || [])
             .map(
               (w) =>
-                '<a class="week-pill" href="' + m.page + "?week=" + w.weekNumber + '">' +
+                '<a class="week-pill" href="' + m.page + "?week=" + encodeURIComponent(w.weekKey || w.weekNumber) + '">' +
                 fmt.escapeHtml(w.weekLabel) +
                 '<span class="week-pill-cnt">' + w.questionCount + "題</span></a>"
             )
@@ -100,16 +100,22 @@
         matrixBody.innerHTML = sortedWeeks
           .map((wkNum) => {
             const cells = SUBJECT_META.map((m) => {
-              const wk = ((subjects[m.key] && subjects[m.key].weeks) || []).find((w) => w.weekNumber === wkNum);
-              if (!wk) return '<td><span class="matrix-empty">尚未排定</span></td>';
-              return (
-                "<td>" +
-                '  <a class="matrix-link" href="' + m.page + "?week=" + wkNum + '">' +
-                '    <span class="matrix-link-title">' + fmt.escapeHtml(wk.title) + "</span>" +
-                '    <span class="matrix-link-meta">' + wk.questionCount + " 題" + (wk.schedule ? " · " + fmt.escapeHtml(wk.schedule.slice(0, 26)) + (wk.schedule.length > 26 ? "…" : "") : "") + "</span>" +
-                "  </a>" +
-                "</td>"
-              );
+              const wks = ((subjects[m.key] && subjects[m.key].weeks) || []).filter((w) => w.weekNumber === wkNum);
+              if (!wks.length) return '<td><span class="matrix-empty">尚未排定</span></td>';
+              const linksHtml = wks
+                .map((wk) => {
+                  const wkParam = encodeURIComponent(wk.weekKey || wk.weekNumber);
+                  const isVariant = wk.weekKey && String(wk.weekKey) !== String(wk.weekNumber);
+                  const titlePrefix = isVariant ? "[進階] " : "";
+                  return (
+                    '  <a class="matrix-link" href="' + m.page + "?week=" + wkParam + '">' +
+                    '    <span class="matrix-link-title">' + fmt.escapeHtml(titlePrefix + wk.title) + "</span>" +
+                    '    <span class="matrix-link-meta">' + wk.questionCount + " 題" + (wk.schedule ? " · " + fmt.escapeHtml(wk.schedule.slice(0, 26)) + (wk.schedule.length > 26 ? "…" : "") : "") + "</span>" +
+                    "  </a>"
+                  );
+                })
+                .join("");
+              return "<td>" + linksHtml + "</td>";
             }).join("");
             return '<tr><td class="matrix-week">第 ' + wkNum + " 週</td>" + cells + "</tr>";
           })

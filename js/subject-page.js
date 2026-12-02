@@ -58,7 +58,7 @@
     const q = currentQuestion();
     if (!wk) return;
     const params = new URLSearchParams();
-    params.set("week", String(wk.weekNumber));
+    params.set("week", String(wk.weekKey || wk.weekNumber));
     if (q) params.set("q", String(q.displayNumber || q.number));
     if (currentMode === "overview") params.set("mode", "overview");
     const newUrl = window.location.pathname + "?" + params.toString();
@@ -969,14 +969,17 @@
       if (!resp.ok) throw new Error("HTTP " + resp.status);
       subjectData = await resp.json();
 
-      // 還原 URL query (?week=12&q=7&mode=overview)
+      // 還原 URL query (?week=14-adv&q=7&mode=overview)
       const params = new URLSearchParams(window.location.search);
-      const reqWeek = Number(params.get("week"));
+      const reqWeekRaw = params.get("week");
       const reqQ = params.get("q");
       const reqMode = params.get("mode");
 
-      if (reqWeek && subjectData.weeks) {
-        const wIdx = subjectData.weeks.findIndex((w) => w.weekNumber === reqWeek);
+      if (reqWeekRaw && subjectData.weeks) {
+        let wIdx = subjectData.weeks.findIndex((w) => String(w.weekKey || w.weekNumber) === reqWeekRaw);
+        if (wIdx < 0) {
+          wIdx = subjectData.weeks.findIndex((w) => String(w.weekNumber) === reqWeekRaw);
+        }
         if (wIdx >= 0) currentWeekIdx = wIdx;
       }
 

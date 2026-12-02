@@ -93,6 +93,13 @@ def infer_section_type(title: str) -> str:
     return "applied"
 
 
+def detect_week_variant(title: str, schedule: str, goals: str, filename: str) -> Tuple[str, str]:
+    """辨識同週次的進階／補充試卷，回傳 (weekKey 後綴, weekLabel 後綴)。"""
+    if re.search(r"進階|高階|補充", f"{title} {filename}") or re.search(r"進階深化|補充題", f"{schedule} {goals}"):
+        return "-adv", "（進階）"
+    return "", ""
+
+
 def split_score_info(text: str) -> Tuple[str, str]:
     m = re.match(r"^(.*?)(?:[（(]([^()（）]+)[）)])?\s*$", text.strip())
     if not m:
@@ -323,16 +330,23 @@ def sync_local_images(subject: str) -> Dict[str, str]:
                         fig_n = int(m_fig.group(4))
                     if wk is not None:
                         mapping[f"__wk_{wk}_fig_{fig_n}__"] = rel
-                m_q = re.match(r"^(?:第\s*([一二三四五六七八九十\d]+)\s*週[_-]第\s*(\d+)\s*題|w(\d+)[_-]q(\d+))", p.stem, re.IGNORECASE)
+                m_q = re.match(
+                    r"^(?:第\s*([一二三四五六七八九十\d]+)\s*週(進階|高階|補充)?[_-]第\s*(\d+)\s*題|w(\d+)(?:_(adv))?[_-]q(\d+))",
+                    p.stem,
+                    re.IGNORECASE,
+                )
                 if m_q:
                     if m_q.group(1):
                         wk = parse_cn_or_int(m_q.group(1))
-                        qn = int(m_q.group(2))
+                        is_adv_img = bool(m_q.group(2))
+                        qn = int(m_q.group(3))
                     else:
-                        wk = int(m_q.group(3))
-                        qn = int(m_q.group(4))
+                        wk = int(m_q.group(4))
+                        is_adv_img = bool(m_q.group(5))
+                        qn = int(m_q.group(6))
                     if wk is not None:
-                        mapping[f"__wk_{wk}_q_{qn}__"] = rel
+                        q_map_key = f"__wk_{wk}_adv_q_{qn}__" if is_adv_img else f"__wk_{wk}_q_{qn}__"
+                        mapping[q_map_key] = rel
     return mapping
 
 
@@ -349,13 +363,15 @@ def resolve_local_figure_src(
     for stem, rel in local_map.items():
         if not stem.startswith("__") and stem in clean:
             return rel
+    is_adv = any(tag in clean for tag in ("進階", "高階", "補充"))
     if q_display_num is not None:
-        q_key = f"__wk_{week_num}_q_{q_display_num}__"
+        q_key = f"__wk_{week_num}_adv_q_{q_display_num}__" if is_adv else f"__wk_{week_num}_q_{q_display_num}__"
         if q_key in local_map:
             return local_map[q_key]
-    key = f"__wk_{week_num}_fig_{fig_idx_in_week}__"
-    if key in local_map:
-        return local_map[key]
+    if not is_adv:
+        key = f"__wk_{week_num}_fig_{fig_idx_in_week}__"
+        if key in local_map:
+            return local_map[key]
     return ""
 
 
@@ -722,6 +738,7 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
                 continue
             current_week = {
                 "weekNumber": wk_num,
+                "weekKey": str(wk_num),
                 "weekLabel": f"第 {wk_num} 週",
                 "title": m_wk.group(2).strip(),
                 "schedule": "",
@@ -859,6 +876,7 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
                 "number": q_num,
                 "displayNumber": str(raw_num) if m_q_math else str(q_num),
                 "sourceNumber": raw_num,
+                "_math_fmt": bool(m_q_math),
                 "sectionId": sec["id"],
                 "contextId": assigned_ctx_id,
                 "type": q_type,
@@ -1002,28 +1020,70 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
         elif in_answer_mode:
             ans_chunks.append(txt)
         else:
+            had_q_prefix = bool(re.match(r"^題目[：:]\s*", txt))
             clean_stem_line = re.sub(r"^題目[：:]\s*", "", txt)
-            if is_list and current_q["type"] not in ("true_false", "choice") and not clean_stem_line.startswith(("●", "•")):
+            if (
+                is_list
+                and not current_q.get("_math_fmt")
+                and not had_q_prefix
+                and bool(stem_chunks)
+                and current_q["type"] not in ("true_false", "choice")
+                and not re.match(r"^(?:[●•【]|[(（]\d+[)）])", clean_stem_line)
+            ):
                 clean_stem_line = "● " + clean_stem_line
             stem_chunks.append(clean_stem_line)
 
     finalize_question()
     finalize_context()
 
-    # 過濾掉沒有實質題目的空週（例如國語單週檔首舊副標）並清理情境暫存屬性
+    # 過濾掉沒有實質題目的空週（例如國語單週檔首舊副標）並清理暫存屬性與獨立進階週 ID
     weeks = [wk for wk in weeks if len(wk["questions"]) > 0]
     for wk in weeks:
-        for c in wk["contexts"]:
+        key_suffix, label_suffix = detect_week_variant(
+            wk["title"], wk.get("schedule", ""), wk.get("goals", ""), path.name
+        )
+        wk_key = f"{wk['weekNumber']}{key_suffix}"
+        wk["weekKey"] = wk_key
+        wk["weekLabel"] = f"第 {wk['weekNumber']} 週{label_suffix}"
+        id_prefix = wk_key.replace("-", "_")
+
+        sec_id_map: Dict[str, str] = {}
+        for sec_idx, sec in enumerate(wk["sections"], start=1):
+            new_sec_id = f"w{id_prefix}_sec{sec_idx}"
+            sec_id_map[sec["id"]] = new_sec_id
+            sec["id"] = new_sec_id
+
+        fig_counter = 0
+        ctx_id_map: Dict[str, str] = {}
+        for ctx_idx, c in enumerate(wk["contexts"], start=1):
             c.pop("_assigned_count", None)
             c.pop("_expected_count", None)
+            new_ctx_id = f"w{id_prefix}_ctx{ctx_idx}"
+            ctx_id_map[c["id"]] = new_ctx_id
+            c["id"] = new_ctx_id
+            if c.get("sectionId") in sec_id_map:
+                c["sectionId"] = sec_id_map[c["sectionId"]]
+            for fig in c.get("figures", []):
+                fig_counter += 1
+                fig["id"] = f"w{id_prefix}_fig{fig_counter}"
+
         for idx, q in enumerate(wk["questions"], start=1):
+            q.pop("_math_fmt", None)
             q["number"] = idx
-            q["id"] = f"{subject}_w{wk['weekNumber']}_q{idx}"
+            q["id"] = f"{subject}_w{id_prefix}_q{idx}"
+            if q.get("sectionId") in sec_id_map:
+                q["sectionId"] = sec_id_map[q["sectionId"]]
+            if q.get("contextId") and q["contextId"] in ctx_id_map:
+                q["contextId"] = ctx_id_map[q["contextId"]]
+            for fig in q.get("figures", []):
+                fig_counter += 1
+                fig["id"] = f"w{id_prefix}_fig{fig_counter}"
+
         skipped_nums = skipped_empty_by_week.get(wk["weekNumber"])
         if skipped_nums:
             nums_str = "、".join(str(n) for n in skipped_nums)
             warnings.append(
-                f"[{subject_label} 第{wk['weekNumber']}週] 略過原檔空白待補題目：第 {nums_str} 題（保留實有題 {len(wk['questions'])} 題）。"
+                f"[{subject_label} {wk['weekLabel']}] 略過原檔空白待補題目：第 {nums_str} 題（保留實有題 {len(wk['questions'])} 題）。"
             )
 
     return {
@@ -1357,6 +1417,7 @@ def parse_pdf(path: Path, subject: str, subject_label: str, local_map: Dict[str,
                 continue
             current_week = {
                 "weekNumber": wk_num,
+                "weekKey": str(wk_num),
                 "weekLabel": f"第 {wk_num} 週",
                 "title": m_wk.group(2).strip(),
                 "schedule": "",
@@ -1679,6 +1740,7 @@ def parse_markdown(path: Path, subject: str, subject_label: str, local_map: Dict
                 continue
             current_week = {
                 "weekNumber": wk_num,
+                "weekKey": str(wk_num),
                 "weekLabel": f"第 {wk_num} 週",
                 "title": m_wk.group(2).strip(),
                 "schedule": "",
@@ -1880,7 +1942,7 @@ def merge_subject_docs(subject: str, subject_label: str, default_title: str, doc
     if len(docs) == 1:
         return docs[0]
 
-    merged_weeks: Dict[int, Dict[str, Any]] = {}
+    merged_weeks: Dict[str, Dict[str, Any]] = {}
     source_files: List[str] = []
     meta_notes: List[Dict[str, Any]] = []
     title = docs[0].get("title") or default_title
@@ -1891,9 +1953,18 @@ def merge_subject_docs(subject: str, subject_label: str, default_title: str, doc
         meta_notes.extend(d.get("metaNotes", []))
         for wk in d.get("weeks", []):
             if wk.get("questions"):
-                merged_weeks[wk["weekNumber"]] = wk
+                wk_key = str(wk.get("weekKey") or wk["weekNumber"])
+                wk["weekKey"] = wk_key
+                merged_weeks[wk_key] = wk
 
-    sorted_weeks = [merged_weeks[k] for k in sorted(merged_weeks.keys())]
+    sorted_weeks = sorted(
+        merged_weeks.values(),
+        key=lambda w: (
+            w["weekNumber"],
+            0 if str(w.get("weekKey") or w["weekNumber"]) == str(w["weekNumber"]) else 1,
+            str(w.get("weekKey") or ""),
+        ),
+    )
     return {
         "subject": subject,
         "subjectLabel": subject_label,
@@ -1951,17 +2022,20 @@ def build_all() -> int:
 
         weeks = merged.get("weeks", [])
         total_q = sum(len(w.get("questions", [])) for w in weeks)
+        distinct_weeks = len({w["weekNumber"] for w in weeks})
         manifest_subjects[subject] = {
             "subject": subject,
             "label": label,
             "title": merged.get("title", default_title),
-            "totalWeeks": len(weeks),
+            "totalWeeks": distinct_weeks,
+            "totalSets": len(weeks),
             "totalQuestions": total_q,
             "sourceFiles": merged.get("sourceFiles", []),
             "updatedAt": merged.get("updatedAt"),
             "weeks": [
                 {
                     "weekNumber": w["weekNumber"],
+                    "weekKey": str(w.get("weekKey") or w["weekNumber"]),
                     "weekLabel": w["weekLabel"],
                     "title": w["title"],
                     "schedule": w.get("schedule", ""),
@@ -1971,8 +2045,8 @@ def build_all() -> int:
             ],
         }
 
-        week_summary = ", ".join(f"第{w['weekNumber']}週({len(w['questions'])}題)" for w in weeks) or "尚無試題"
-        print(f"  [{label}] 來源檔：{len(files)} 份 | 週次：{len(weeks)} | 總題數：{total_q} | {week_summary}")
+        week_summary = ", ".join(f"{w['weekLabel']}({len(w['questions'])}題)" for w in weeks) or "尚無試題"
+        print(f"  [{label}] 來源檔：{len(files)} 份 | 週次：{distinct_weeks}（{len(weeks)} 份卷） | 總題數：{total_q} | {week_summary}")
 
     manifest = {
         "generatedAt": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),

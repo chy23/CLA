@@ -295,6 +295,12 @@
   background: var(--paper-hover);
 }
 
+.matrix-link + .matrix-link {
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--rule-soft);
+}
+
 .matrix-link-title {
   font-size: 14px;
   font-weight: 600;
