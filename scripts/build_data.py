@@ -1112,7 +1112,7 @@ HARD_BREAK_RE = re.compile(
     r"|[壹貳參肆伍陸]、"
     r"|【情境[一二三四五六七八九十\d]+[：:]"
     r"|【答案與(?:解析|評分規準)】"
-    r"|(?:捷運導覽摺頁節錄|資訊閱讀站|文化局宣導文宣節錄|時事焦點|展板摘錄|藝文快訊)[：:]"
+    r"|(?:捷運導覽摺頁節錄|資訊閱讀站|文化局宣導文宣節錄|時事焦點|展板摘錄|藝文快訊|展板資料|政策閱讀站)[：:]"
     r"|(?:\d+\.\s*){1,2}[（(]\s*[）)]"
     r"|題目\s*\d+\s*[：:]"
     r"|\d+\.\s*【"
@@ -1225,7 +1225,7 @@ def extract_pdf_stream(pdf_path: Path, subject: str) -> List[Dict[str, Any]]:
                 continue
             merged.append(ent)
             continue
-        if re.match(r"^(?:捷運導覽摺頁節錄|資訊閱讀站|文化局宣導文宣節錄|時事焦點|展板摘錄|藝文快訊)[：:]", prev_txt):
+        if re.match(r"^(?:捷運導覽摺頁節錄|資訊閱讀站|文化局宣導文宣節錄|時事焦點|展板摘錄|藝文快訊|展板資料|政策閱讀站)[：:]", prev_txt):
             merged.append(ent)
             continue
 
@@ -1583,7 +1583,7 @@ def parse_pdf(path: Path, subject: str, subject_label: str, local_map: Dict[str,
                 b = int(m_rng.group(2) or m_rng.group(4))
                 current_context["_expected_count"] = (b - a + 1)
 
-            if re.match(r"^(?:捷運導覽摺頁節錄|資訊閱讀站|文化局宣導文宣節錄|時事焦點|展板摘錄|藝文快訊)[：:]", txt):
+            if re.match(r"^(?:捷運導覽摺頁節錄|資訊閱讀站|文化局宣導文宣節錄|時事焦點|展板摘錄|藝文快訊|展板資料|政策閱讀站)[：:]", txt):
                 current_context["excerptTitle"] = txt
                 ctx_in_excerpt = True
             elif ctx_in_excerpt:
@@ -1634,7 +1634,7 @@ def parse_pdf(path: Path, subject: str, subject_label: str, local_map: Dict[str,
                 if ctx.get("figures") and not ctx.get("excerpt"):
                     # 確保沒提及圖片/現場的題目不會誤掛配圖
                     combined_txt = q["prompt"] + " " + " ".join(s["text"] for s in q["subQuestions"])
-                    if not any(k in combined_txt for k in ("圖", "現場", "舞台", "舞臺", "觀眾", "造型", "造形")):
+                    if not any(k in combined_txt for k in ("圖", "現場", "舞台", "舞臺", "觀眾", "造型", "造形", "畫面")):
                         q["contextId"] = None
 
     return {
