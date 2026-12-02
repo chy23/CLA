@@ -1,16 +1,17 @@
 {
-  "generatedAt": "2026-11-24T14:05:36+08:00",
+  "generatedAt": "2026-12-02T09:59:28+08:00",
   "subjects": {
     "chinese": {
       "subject": "chinese",
       "label": "國語",
       "title": "115學年-1每週時事國語試題",
-      "totalWeeks": 3,
-      "totalQuestions": 35,
+      "totalWeeks": 4,
+      "totalQuestions": 50,
       "sourceFiles": [
-        "115學年-1每週時事國語試題.pdf"
+        "115學年-1每週時事國語試題.pdf",
+        "115學年-1每週時事國語試題_第14週.docx"
       ],
-      "updatedAt": "2026-11-24T14:05:36+08:00",
+      "updatedAt": "2026-12-02T09:59:28+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -32,6 +33,13 @@
           "title": "第九課〈孫翠鳳和歌仔戲〉",
           "schedule": "第十一冊第參單元「生活好藝術」第九課〈孫翠鳳和歌仔戲〉（翰林版）",
           "questionCount": 15
+        },
+        {
+          "weekNumber": 14,
+          "weekLabel": "第 14 週",
+          "title": "第十課〈過故人莊〉",
+          "schedule": "第十一冊第肆單元 第十課〈過故人莊〉（翰林版，作者：唐・孟浩然）",
+          "questionCount": 15
         }
       ]
     },
@@ -44,7 +52,7 @@
       "sourceFiles": [
         "115學年-1每週時事數學試題.docx"
       ],
-      "updatedAt": "2026-11-24T14:05:36+08:00",
+      "updatedAt": "2026-12-02T09:59:28+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -80,12 +88,12 @@
       "subject": "social",
       "label": "社會",
       "title": "115學年-1每週時事社會試題",
-      "totalWeeks": 3,
-      "totalQuestions": 35,
+      "totalWeeks": 4,
+      "totalQuestions": 50,
       "sourceFiles": [
         "115學年-1每週時事社會試題.docx"
       ],
-      "updatedAt": "2026-11-24T14:05:36+08:00",
+      "updatedAt": "2026-12-02T09:59:28+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -106,6 +114,13 @@
           "weekLabel": "第 13 週",
           "title": "臺灣的城鄉發展（都市化、TPASS生活圈與地方創生）",
           "schedule": "第三單元 戰後臺灣的經濟與城鄉發展 — 第 2 課 臺灣的城鄉發展（【活動 1】都市的發展、產業與城鄉發展、【活動 2】交通與生活圈的關係、TPASS 與地方生活圈、【活動 3】經濟發展中的環境議題、城鄉發展的困境）",
+          "questionCount": 15
+        },
+        {
+          "weekNumber": 14,
+          "weekLabel": "第 14 週",
+          "title": "戰後臺灣經濟發展歷程與城鄉發展探究實作",
+          "schedule": "第三單元 戰後臺灣的經濟與城鄉發展 — 第 2 課 臺灣的城鄉發展（【活動 4】主題年表：戰後臺灣的經濟發展歷程、〈探究實作〉城鄉發展對我們的生活造成了什麼影響？）",
           "questionCount": 15
         }
       ]

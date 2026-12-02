@@ -177,15 +177,16 @@ def split_subquestions_and_material(stem: str) -> Tuple[str, str, List[Dict[str,
         "【生活情境】",
         "【時事與探究材料】",
         "【真實生活思辨】",
+        "【真實探究情境】",
     ]
     for marker in mat_markers:
         if marker in text:
             idx = text.find(marker)
             before = text[:idx].strip()
             after = text[idx + len(marker) :].strip()
-            # 找材料結束點：換行後的「請...」或「身為...」或「(1)」
+            # 找材料結束點：換行或引文結尾後的「結合/請.../身為.../你所就讀/(1)」
             split_m = re.search(
-                r"(?:\n+|\s+)(?=(?:請(?:閱讀|根據|結合|回答|為|運用)|身為關心|你所就讀|\(1\)))",
+                r"(?:\n+|\s+(?=(?:請(?:閱讀|根據|結合|回答|為|運用)|身為關心|你所就讀|\(1\)))|(?<=[。！？」』])\s*(?=結合))",
                 after,
             )
             if split_m:
@@ -208,7 +209,7 @@ def split_subquestions_and_material(stem: str) -> Tuple[str, str, List[Dict[str,
         bm = re.match(r"^[●•]\s*(.+)$", s)
         if bm:
             content = bm.group(1).strip()
-            sm = re.match(r"^((?:立場[甲乙丙丁]|傳統派|創新派)(?:[（(][^）)]+[）)])?)\s*[：:]\s*(.+)$", content)
+            sm = re.match(r"^((?:立場[甲乙丙丁]|[^\s：:]{2,8}派)(?:[（(][^）)]+[）)])?)\s*[：:]\s*(.+)$", content)
             if sm:
                 seen_stance = True
                 stances.append({"label": sm.group(1).strip(), "text": sm.group(2).strip()})
@@ -412,13 +413,14 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
         doc_root = ET.fromstring(z.read("word/document.xml"))
         body = doc_root.find("w:body", ns)
 
-    # 依序抽出結構化段落紀錄
+    # 依序抽出結構化段落紀錄（保留段內 <w:br/> 軟換行與條列標記）
     items: List[Dict[str, Any]] = []
     for child in body:
         tag = child.tag.split("}")[-1]
         if tag != "p":
             continue
-        text = "".join(t.text or "" for t in child.findall(".//w:t", ns)).strip()
+
+        is_list = child.find(".//w:numPr", ns) is not None
         links: List[Dict[str, str]] = []
         for hl in child.findall(".//w:hyperlink", ns):
             rid = hl.attrib.get(f"{{{ns['r']}}}id", "")
@@ -434,8 +436,29 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
                 media_key = f"word/{target.lstrip('/')}"
                 if media_key in embedded_media_map:
                     images.append(embedded_media_map[media_key])
-        if text or links or images:
-            items.append({"text": text, "links": links, "images": images})
+
+        parts: List[str] = []
+        for el in child.iter():
+            etag = el.tag.split("}")[-1]
+            if etag == "t" and el.text:
+                parts.append(el.text)
+            elif etag in ("br", "cr"):
+                parts.append("\n")
+        raw_text = "".join(parts)
+        sub_lines = [ln.strip() for ln in raw_text.splitlines() if ln.strip()]
+
+        if sub_lines:
+            for li, ln in enumerate(sub_lines):
+                items.append(
+                    {
+                        "text": ln,
+                        "links": links if li == 0 else [],
+                        "images": images if li == 0 else [],
+                        "is_list": is_list,
+                    }
+                )
+        elif links or images:
+            items.append({"text": "", "links": links, "images": images, "is_list": is_list})
 
     doc_title = ""
     doc_subtitle = ""
@@ -444,9 +467,15 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
 
     current_note: Optional[Dict[str, Any]] = None
     in_toc = False
+    in_toc_bullets = False
     current_week: Optional[Dict[str, Any]] = None
     current_section: Optional[Dict[str, Any]] = None
+    current_context: Optional[Dict[str, Any]] = None
     current_q: Optional[Dict[str, Any]] = None
+    in_context_body = False
+    ctx_in_excerpt = False
+    ctx_intro_lines: List[str] = []
+    ctx_excerpt_lines: List[str] = []
     in_answer_mode = False
     in_rubric_mode = False
     stem_chunks: List[str] = []
@@ -455,6 +484,17 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
     rubric_lines: List[str] = []
     week_fig_counter = 0
     skipped_empty_by_week: Dict[int, List[int]] = {}
+
+    def finalize_context() -> None:
+        nonlocal in_context_body, ctx_intro_lines, ctx_excerpt_lines, ctx_in_excerpt
+        if current_context is None or not in_context_body:
+            return
+        current_context["intro"] = "\n".join(ctx_intro_lines).strip()
+        current_context["excerpt"] = "\n".join(ctx_excerpt_lines).strip()
+        in_context_body = False
+        ctx_intro_lines = []
+        ctx_excerpt_lines = []
+        ctx_in_excerpt = False
 
     def finalize_question() -> None:
         nonlocal current_q, stem_chunks, ans_chunks, exp_chunks, rubric_lines
@@ -466,7 +506,7 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
         exp_raw = "\n".join(c for c in exp_chunks if c).strip()
 
         # 過濾原檔留白／待補佔位題（如無題目且無答案／選項）
-        stem_stripped = re.sub(r"^題目?[：:]?\s*", "", stem).strip()
+        stem_stripped = re.sub(r"^[●•\s]*(?:題目?[：:]?)?\s*", "", stem).strip()
         if len(stem_stripped) < 3 and not ans_raw and not current_q["figures"]:
             src_num = current_q.get("sourceNumber", current_q["number"])
             skipped_empty_by_week.setdefault(current_week["weekNumber"], []).append(src_num)
@@ -548,7 +588,25 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
                     if len(ans_lines) > 1 and not exp_raw:
                         exp_raw = "\n".join(ans_lines[1:])
         else:
-            # 應用題：若有明確「解析：」則整個 ans_raw 皆為答案；若無「解析：」（數學格式），首段以 (1)(2)... 開頭為精簡答案，後續無 (N) 開頭段落為計算步驟與解析
+            # 應用題：
+            # 1) 若 ans_raw 內嵌「- 評分規準：...」/「評分要點：...」（國語 DOCX 格式），先行分離
+            clean_ans_lines: List[str] = []
+            extra_rubric: List[str] = []
+            hit_rubric_inline = False
+            for ln in ans_lines:
+                if re.match(r"^[●•\-－]?\s*評分(?:要點|規準)[：:]?", ln):
+                    hit_rubric_inline = True
+                    extra_rubric.append(ln)
+                elif hit_rubric_inline:
+                    extra_rubric.append(ln)
+                else:
+                    clean_ans_lines.append(re.sub(r"^-\s+(?=參考範例[：:])", "", ln))
+            if extra_rubric:
+                rubric_lines = extra_rubric + rubric_lines
+                ans_lines = clean_ans_lines
+                ans_raw = "\n".join(ans_lines).strip()
+
+            # 2) 若無明確「解析：」且以 (1)(2)... 開頭為精簡答案（數學格式），後續無 (N) 開頭段落為計算步驟與解析
             if not exp_raw and len(ans_lines) > 1 and any(re.match(r"^\(\d+\)", ln) for ln in ans_lines):
                 short_ans: List[str] = []
                 calc_lines: List[str] = []
@@ -622,6 +680,18 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
         txt = item["text"]
         links = item["links"]
         imgs = item["images"]
+        is_list = item.get("is_list", False)
+
+        # 忽略頁首目錄（含國語 DOCX「各週目錄與試題導覽」）與班級座號列
+        if txt == "各週目錄與試題導覽":
+            in_toc_bullets = True
+            continue
+        if in_toc_bullets:
+            if not re.match(r"^第\s*[一二三四五六七八九十\d]+\s*週\s*[：:]\s*(.+)$", txt):
+                continue
+            in_toc_bullets = False
+        if txt.startswith("班級："):
+            continue
 
         # 檔首標題與著作權準則說明（第一週開始前）
         if current_week is None:
@@ -646,6 +716,7 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
         m_wk = re.match(r"^第\s*([一二三四五六七八九十\d]+)\s*週\s*[：:]\s*(.+)$", txt)
         if m_wk:
             finalize_question()
+            finalize_context()
             wk_num = parse_cn_or_int(m_wk.group(1))
             if wk_num is None:
                 continue
@@ -661,6 +732,7 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
             }
             weeks.append(current_week)
             current_section = None
+            current_context = None
             week_fig_counter = 0
             continue
 
@@ -681,6 +753,8 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
         m_sec = re.match(r"^([壹貳參肆伍陸])、\s*(.+)$", txt)
         if m_sec:
             finalize_question()
+            finalize_context()
+            current_context = None
             sec_title, score_info = split_score_info(m_sec.group(2))
             sec_idx = len(current_week["sections"]) + 1
             sec = {
@@ -694,12 +768,41 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
             current_section = sec
             continue
 
-        # 新題目開頭：1.【...】 或 題目 1：... 或 第 1 題（是非題）
+        # 共享情境區塊（國語 DOCX：【情境一：...】）
+        m_ctx = re.match(r"^【情境[一二三四五六七八九十\d]+[：:].+?】$", txt)
+        if m_ctx:
+            finalize_question()
+            finalize_context()
+            ctx_idx = len(current_week["contexts"]) + 1
+            current_context = {
+                "id": f"w{current_week['weekNumber']}_ctx{ctx_idx}",
+                "sectionId": current_section["id"] if current_section else "",
+                "title": txt,
+                "intro": "",
+                "excerptTitle": "",
+                "excerpt": "",
+                "figures": [],
+                "_assigned_count": 0,
+                "_expected_count": None,
+            }
+            current_week["contexts"].append(current_context)
+            in_context_body = True
+            ctx_in_excerpt = False
+            ctx_intro_lines = []
+            ctx_excerpt_lines = []
+            continue
+
+        # 新題目開頭：1.【...】 | 題目 1：... | 第 1 題（是非題） | 1. （　）... / （　）...
         m_q1 = re.match(r"^(\d+)\.\s*【(.+?)】(?:[（(](\d+)\s*分[）)])?(.*)$", txt)
         m_q2 = re.match(r"^題目\s*(\d+)\s*[：:]\s*(.+?)(?:[（(](\d+)\s*分[）)])?$", txt)
         m_q_math = re.match(r"^第\s*(\d+)\s*題\s*[（(](是非題|選擇題|單選題|應用題|計算題|填充題|填空題)[）)]\s*$", txt)
-        if m_q1 or m_q2 or m_q_math:
+        m_q_paren = re.match(r"^(?:\d+\.\s*){0,2}[（(][\s\u3000]*[）)]\s*(.+)$", txt)
+
+        if m_q1 or m_q2 or m_q_math or m_q_paren:
             finalize_question()
+            if in_context_body:
+                finalize_context()
+
             if m_q1:
                 raw_num = int(m_q1.group(1))
                 q_tag = m_q1.group(2).strip()
@@ -714,25 +817,50 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
                 inline_rest = ""
                 sec = ensure_section("applied")
                 q_type = sec["defaultType"]
-            else:
-                raw_num = int(m_q_math.group(1))  # type: ignore[union-attr]
-                type_label = m_q_math.group(2).strip()  # type: ignore[union-attr]
+            elif m_q_math:
+                raw_num = int(m_q_math.group(1))
+                type_label = m_q_math.group(2).strip()
                 q_tag = ""
                 q_pts = None
                 inline_rest = ""
                 q_type = infer_section_type(type_label)
                 sec = ensure_section(q_type, force_new_for_type=True)
+            else:
+                sec = ensure_section("choice")
+                q_type = sec["defaultType"]
+                raw_num = len(current_week["questions"]) + 1
+                q_pts = None
+                raw_after = m_q_paren.group(1).strip()  # type: ignore[union-attr]
+                if q_type == "true_false" and len(raw_after) > 16:
+                    q_tag = "是非判斷"
+                    inline_rest = raw_after
+                else:
+                    q_tag = raw_after
+                    inline_rest = ""
 
             if q_pts is None:
                 q_pts = extract_points_from_score_info(sec["scoreInfo"])
             q_num = len(current_week["questions"]) + 1
+
+            assigned_ctx_id: Optional[str] = None
+            if current_context is not None and current_context["sectionId"] == sec["id"]:
+                exp_cnt = current_context.get("_expected_count")
+                if exp_cnt is not None:
+                    if current_context["_assigned_count"] < exp_cnt:
+                        assigned_ctx_id = current_context["id"]
+                        current_context["_assigned_count"] += 1
+                elif current_context["figures"]:
+                    if current_context["_assigned_count"] < 2:
+                        assigned_ctx_id = current_context["id"]
+                        current_context["_assigned_count"] += 1
+
             current_q = {
                 "id": f"{subject}_w{current_week['weekNumber']}_q{q_num}",
                 "number": q_num,
                 "displayNumber": str(raw_num) if m_q_math else str(q_num),
                 "sourceNumber": raw_num,
                 "sectionId": sec["id"],
-                "contextId": None,
+                "contextId": assigned_ctx_id,
                 "type": q_type,
                 "points": q_pts,
                 "tag": q_tag,
@@ -753,6 +881,40 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
             current_week["questions"].append(current_q)
             if inline_rest:
                 stem_chunks.append(inline_rest)
+            continue
+
+        # 共享情境內容與內嵌圖片累積
+        if in_context_body and current_context is not None:
+            if imgs:
+                for img_src in imgs:
+                    week_fig_counter += 1
+                    current_context["figures"].append(
+                        {
+                            "id": f"w{current_week['weekNumber']}_fig{week_fig_counter}",
+                            "caption": current_context["title"].strip("【】"),
+                            "src": img_src,
+                            "driveUrl": "",
+                            "sourceNote": "",
+                        }
+                    )
+            if not txt:
+                continue
+            m_rng = re.search(r"回答第\s*(\d+)\s*[～~-]\s*(\d+)\s*題|判斷第\s*(\d+)\s*[～~-]\s*(\d+)\s*題", txt)
+            if m_rng:
+                a = int(m_rng.group(1) or m_rng.group(3))
+                b = int(m_rng.group(2) or m_rng.group(4))
+                current_context["_expected_count"] = (b - a + 1)
+
+            if re.match(
+                r"^(?:展板資料|政策閱讀站|捷運導覽摺頁節錄|資訊閱讀站|文化局宣導文宣節錄|時事焦點|展板摘錄|藝文快訊)[：:]",
+                txt,
+            ):
+                current_context["excerptTitle"] = txt
+                ctx_in_excerpt = True
+            elif ctx_in_excerpt:
+                ctx_excerpt_lines.append(txt)
+            else:
+                ctx_intro_lines.append(txt)
             continue
 
         if current_q is None:
@@ -804,7 +966,15 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
                 current_q["figures"][-1]["sourceNote"] = note
             continue
 
-        # 答案 / 解析 / 評分規準區塊
+        # 答案 / 解析 / 評分規準區塊（同時支援 答案： 與 【答案與解析】： / 【答案與評分規準】：）
+        if txt.startswith("【答案與解析】") or txt.startswith("【答案與評分規準】"):
+            in_answer_mode = True
+            in_rubric_mode = False
+            rest_ans = re.sub(r"^【答案與(?:解析|評分規準)】[：:]?\s*", "", txt)
+            if rest_ans:
+                ans_chunks.append(rest_ans)
+            continue
+
         if txt.startswith("答案：") or txt.startswith("答案:"):
             in_answer_mode = True
             in_rubric_mode = False
@@ -819,10 +989,10 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
             exp_chunks.append(re.sub(r"^解析[：:]\s*", "", txt))
             continue
 
-        if txt in ("評分規準：", "評分規準:") or txt.startswith("評分規準："):
+        if re.match(r"^[●•\-－]?\s*評分(?:規準|要點)[：:]?", txt):
             in_answer_mode = False
             in_rubric_mode = True
-            rest = re.sub(r"^評分規準[：:]\s*", "", txt)
+            rest = re.sub(r"^[●•\-－]?\s*評分(?:規準|要點)[：:]?\s*", "", txt)
             if rest:
                 rubric_lines.append(rest)
             continue
@@ -833,12 +1003,19 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
             ans_chunks.append(txt)
         else:
             clean_stem_line = re.sub(r"^題目[：:]\s*", "", txt)
+            if is_list and current_q["type"] not in ("true_false", "choice") and not clean_stem_line.startswith(("●", "•")):
+                clean_stem_line = "● " + clean_stem_line
             stem_chunks.append(clean_stem_line)
 
     finalize_question()
+    finalize_context()
 
-    # 若有略過空白待補佔位題，印出提醒並重新整理每週連續 number（保留原始 displayNumber）
+    # 過濾掉沒有實質題目的空週（例如國語單週檔首舊副標）並清理情境暫存屬性
+    weeks = [wk for wk in weeks if len(wk["questions"]) > 0]
     for wk in weeks:
+        for c in wk["contexts"]:
+            c.pop("_assigned_count", None)
+            c.pop("_expected_count", None)
         for idx, q in enumerate(wk["questions"], start=1):
             q["number"] = idx
             q["id"] = f"{subject}_w{wk['weekNumber']}_q{idx}"
@@ -1713,7 +1890,8 @@ def merge_subject_docs(subject: str, subject_label: str, default_title: str, doc
         source_files.extend(d.get("sourceFiles", []))
         meta_notes.extend(d.get("metaNotes", []))
         for wk in d.get("weeks", []):
-            merged_weeks[wk["weekNumber"]] = wk
+            if wk.get("questions"):
+                merged_weeks[wk["weekNumber"]] = wk
 
     sorted_weeks = [merged_weeks[k] for k in sorted(merged_weeks.keys())]
     return {

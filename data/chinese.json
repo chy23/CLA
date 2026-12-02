@@ -4,9 +4,10 @@
   "title": "115學年-1每週時事國語試題",
   "subtitle": "",
   "sourceFiles": [
-    "115學年-1每週時事國語試題.pdf"
+    "115學年-1每週時事國語試題.pdf",
+    "115學年-1每週時事國語試題_第14週.docx"
   ],
-  "updatedAt": "2026-11-24T14:05:36+08:00",
+  "updatedAt": "2026-12-02T09:59:28+08:00",
   "metaNotes": [],
   "weeks": [
     {
@@ -1487,6 +1488,603 @@
             {
               "score": "2分",
               "text": "文字流暢有條理"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 14,
+      "weekLabel": "第 14 週",
+      "title": "第十課〈過故人莊〉",
+      "schedule": "第十一冊第肆單元 第十課〈過故人莊〉（翰林版，作者：唐・孟浩然）",
+      "goals": "108課綱素養導向評量（五言律詩格律與對仗認識、古典詩字詞古今義辨析、情景交融與煉字賞析、2026 臺灣休閒農業區與重陽社區共餐時事跨領域閱讀、看圖讀詩與空間層次解讀、古典詩轉譯散文摹寫、社區食農共餐企劃與農村永續思辨）",
+      "sections": [
+        {
+          "id": "w14_sec1",
+          "label": "壹",
+          "title": "是非題",
+          "scoreInfo": "每題 4 分，共 20 分",
+          "defaultType": "true_false"
+        },
+        {
+          "id": "w14_sec2",
+          "label": "貳",
+          "title": "單選題",
+          "scoreInfo": "每題 6 分，共 36 分",
+          "defaultType": "choice"
+        },
+        {
+          "id": "w14_sec3",
+          "label": "參",
+          "title": "情境應用題與評分規準",
+          "scoreInfo": "共 4 題，共 44 分",
+          "defaultType": "applied"
+        }
+      ],
+      "contexts": [
+        {
+          "id": "w14_ctx1",
+          "sectionId": "w14_sec1",
+          "title": "【情境一：當〈過故人莊〉遇見 2026 臺灣休閒農業區】",
+          "intro": "學校六年級配合社會與國語跨領域課程，舉辦「走讀臺灣農村慢旅」專題展覽，將唐代詩人孟浩然的〈過故人莊〉與 2026 年臺灣農村轉型現況並陳對照。請閱讀以下資料並判斷第 1～5 題是否正確（正確打 ○，錯誤打 ×）：",
+          "excerptTitle": "展板資料：",
+          "excerpt": "〈過故人莊〉（唐・孟浩然）：「故人具雞黍，邀我至田家。綠樹村邊合，青山郭外斜。開軒面場圃，把酒話桑麻。待到重陽日，還來就菊花。」\n呼應詩中純樸的農莊待客之道，根據《農傳媒》與農業部食農教育資訊整合平臺報導，臺灣休閒農業正從單一農場體驗（如採果、撿蛋），進一步串聯成 50 至 600 公頃的「休閒農業區」（如 2026 年核定的花蓮吉安鄉「吉野休區」）。透過結合餐飲、民宿、生態與在地文化導覽，讓旅人從「走馬看花」轉變為深入社區的「地方共榮」，也帶動青年返鄉就業。",
+          "figures": []
+        },
+        {
+          "id": "w14_ctx2",
+          "sectionId": "w14_sec2",
+          "title": "【情境二：2026 重陽敬老共餐與社區新日常】",
+          "intro": "孟浩然在詩末與老友約定「待到重陽日，還來就菊花」，展現人與人之間溫暖的陪伴。2026 年臺灣各縣市也持續在重陽節前後推動社區共餐與敬老活動。請閱讀以下官方計畫摘要，回答第 6～11 題：",
+          "excerptTitle": "政策閱讀站：重陽好時光，走出家門來共餐",
+          "excerpt": "為鼓勵長輩增加社會參與，高雄市政府社會局於 2026 年推出「重陽好時光，據點體驗新日常」活動計畫，總預算概估新臺幣 90 萬元，由社區照顧關懷據點發放價值 200 元的體驗券（共計 4,500 張），專門提供給「未曾或極少參與據點活動」的 65 歲以上長輩。長輩於 10 月期間憑券即可參加健康促進活動並享用一份熱騰騰的共餐餐點。\n同時，臺中市與各地社區也結合敬老月舉辦「銀髮秀」與「淨零綠生活」宣導餐會（資料來源：臺中市敬老月系列活動），讓現代的「重陽相聚」不僅有美食與問候，更融入健康與環保新意涵。",
+          "figures": []
+        },
+        {
+          "id": "w14_ctx3",
+          "sectionId": "w14_sec3",
+          "title": "【情境三：農村田園裡的「老友共餐時光」】",
+          "intro": "週末，爺爺邀請多年不見的老同學來到鄉下三合院老家作客。兩人坐在屋簷下的木桌旁品茶吃家常菜，眼前是綠意盎然的菜園、晒穀場與盛開的菊花盆栽，現場畫面如下圖所示：",
+          "excerptTitle": "",
+          "excerpt": "",
+          "figures": [
+            {
+              "id": "w14_fig1",
+              "caption": "情境三：農村田園裡的「老友共餐時光」",
+              "src": "assets/images/chinese/docx_115學年-1每週時事國語試題_第14週_image1.jpg",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "chinese_w14_q1",
+          "number": 1,
+          "displayNumber": "1",
+          "sourceNumber": 1,
+          "sectionId": "w14_sec1",
+          "contextId": "w14_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "〈過故人莊〉全詩共八句、每句五個字，屬於古典詩中的「五言律詩」，詩中表現出詩人對田園生活與老友真摯情誼的喜愛。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "〈過故人莊〉是唐代山水田園詩人孟浩然的代表作，為標準的五言律詩（八句、每句五字，中間兩聯對仗）。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w14_q2",
+          "number": 2,
+          "displayNumber": "2",
+          "sourceNumber": 2,
+          "sectionId": "w14_sec1",
+          "contextId": "w14_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "詩句「故人具雞黍，邀我至田家」中的「雞黍」，是指老朋友特地去城裡高級酒樓外帶的昂貴山珍海味，用來炫耀財富。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "「雞黍」指殺雞並煮黃米飯（黍），代表農家自產、樸實而誠意十足的家常飯菜，展現老友親切真誠的款待，而非奢華炫耀。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w14_q3",
+          "number": 3,
+          "displayNumber": "3",
+          "sourceNumber": 3,
+          "sectionId": "w14_sec1",
+          "contextId": "w14_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "「綠樹村邊合，青山郭外斜」運用「合」（環繞）與「斜」（橫列起伏）兩個動詞，讓原本靜止的樹林與山巒產生動態歡迎感，屬於「化靜為動」的煉字技巧。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "動詞「合」與「斜」賦予自然景物主動親近的生氣，巧妙呼應詩人訪友時愉悅雀躍的心情。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w14_q4",
+          "number": 4,
+          "displayNumber": "4",
+          "sourceNumber": 4,
+          "sectionId": "w14_sec1",
+          "contextId": "w14_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "為了符合律詩押韻，「青山郭外斜」的「斜」字在古音中唸作「ㄒㄧㄝˊ」，與「家」、「麻」、「花」並不押韻。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "在唐代近體詩韻部中，「斜」的古音讀作「ㄒㄧㄚˊ」，與「家」（ㄐㄧㄚ）、「麻」（ㄇㄚˊ）、「花」（ㄏㄨㄚ）同押一韻。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w14_q5",
+          "number": 5,
+          "displayNumber": "5",
+          "sourceNumber": 5,
+          "sectionId": "w14_sec1",
+          "contextId": "w14_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "依據展板時事報導，2026 年臺灣推動「休閒農業區」的核心精神，是希望串聯周邊餐飲、住宿與在地文化，讓單打獨鬥的農場走向「地方共榮」並創造青年返鄉機會。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "從「休閒農場」走向「休閒農業區」，能發揮群聚效益，讓在地小農、民宿與導覽員共同受益，實踐地方創生。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w14_q6",
+          "number": 6,
+          "displayNumber": "6",
+          "sourceNumber": 6,
+          "sectionId": "w14_sec2",
+          "contextId": "w14_ctx2",
+          "type": "choice",
+          "points": 6,
+          "tag": "字音與字形辨析",
+          "prompt": "小晴整理〈過故人莊〉的課文筆記時，寫下了四組字音解釋，下列哪一組完全正確？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "雞「黍」：音「ㄕㄨˇ」／ 場「圃」：音「ㄆㄨˇ」"
+            },
+            {
+              "key": "B",
+              "text": "開「軒」：音「ㄒㄩㄢ」／ 村「郭」：音「ㄎㄨㄛˋ」"
+            },
+            {
+              "key": "C",
+              "text": "「桑」麻：音「ㄙㄤ」／ 「還」來就菊花：音「ㄏㄨㄢˊ」"
+            },
+            {
+              "key": "D",
+              "text": "「把」酒：音「ㄅㄚˋ」／ 「待」到重陽日：音「ㄉㄞˋ」"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [],
+          "explanation": "(A) 皆正確；(B) 「郭」音ㄍㄨㄛ；(C) 「還」來意指「再」，音ㄏㄞˊ；(D) 「把」酒（端起酒杯）音ㄅㄚˇ",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w14_q7",
+          "number": 7,
+          "displayNumber": "7",
+          "sourceNumber": 7,
+          "sectionId": "w14_sec2",
+          "contextId": "w14_ctx2",
+          "type": "choice",
+          "points": 6,
+          "tag": "古今詞義辨析",
+          "prompt": "詩題「過故人莊」的「過」字，以及詩句「還來就菊花」的「就」字，在詩中的正確解釋分別為何？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "經過 ／ 成就"
+            },
+            {
+              "key": "B",
+              "text": "拜訪 ／ 親近、欣賞"
+            },
+            {
+              "key": "C",
+              "text": "犯錯 ／ 就近居住"
+            },
+            {
+              "key": "D",
+              "text": "超過 ／ 遷就"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "「過故人莊」意為「拜訪老朋友的農莊」；「還來就菊花」的「就」是動詞，指「走近、親近並欣賞菊花」",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w14_q8",
+          "number": 8,
+          "displayNumber": "8",
+          "sourceNumber": 8,
+          "sectionId": "w14_sec2",
+          "contextId": "w14_ctx2",
+          "type": "choice",
+          "points": 6,
+          "tag": "律詩格律與對仗分析",
+          "prompt": "五言律詩講究中間兩聯（第三、四句與第五、六句）的「對仗」（字數相等、詞性相對、意義相關）。下列哪一組詩句最能展現這種對仗美感？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "故人具雞黍，邀我至田家"
+            },
+            {
+              "key": "B",
+              "text": "綠樹村邊合，青山郭外斜"
+            },
+            {
+              "key": "C",
+              "text": "待到重陽日，還來就菊花"
+            },
+            {
+              "key": "D",
+              "text": "白日依山盡，欲窮千里目"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "「綠樹」（顏色＋植物名詞）對「青山」（顏色＋地理名詞）、「村邊」（處所）對「郭外」（處所）、「合」（動詞）對「斜」（動詞），結構完全工整對稱",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w14_q9",
+          "number": 9,
+          "displayNumber": "9",
+          "sourceNumber": 9,
+          "sectionId": "w14_sec2",
+          "contextId": "w14_ctx2",
+          "type": "choice",
+          "points": 6,
+          "tag": "跨領域時事閱讀與推論",
+          "prompt": "根據上文高雄市政府「重陽好時光，據點體驗新日常」計畫的發放對象條件，該政策最主要是為了解決現代高齡社會中的哪一項問題？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "協助餐廳業者促銷過剩的高價年菜"
+            },
+            {
+              "key": "B",
+              "text": "鼓勵原本足不出戶、缺乏社交的長輩走進社區，促進身心健康與人際互動"
+            },
+            {
+              "key": "C",
+              "text": "強制規定 65 歲以上長輩每天都必須到市政府上班"
+            },
+            {
+              "key": "D",
+              "text": "取代家庭子女的陪伴責任，禁止家屬與長輩同桌吃飯"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "計畫特別鎖定「未曾或極少參與據點定點活動」的長輩，正是為了打破高齡孤立，透過健康活動與共餐建立社區支持網絡",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w14_q10",
+          "number": 10,
+          "displayNumber": "10",
+          "sourceNumber": 10,
+          "sectionId": "w14_sec2",
+          "contextId": "w14_ctx2",
+          "type": "choice",
+          "points": 6,
+          "tag": "詩意深究與寫作手法",
+          "prompt": "詩的最後一句，孟浩然不寫「還來見故人」，而寫「還來就菊花」。課本與教師解析指出這樣寫法更巧妙的原因為何？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "因為孟浩然討厭老朋友，只喜歡看盆栽"
+            },
+            {
+              "key": "B",
+              "text": "因為九月重陽節菊花盛開，以「賞菊」代指秋季再聚，不僅點明時間，更寄託互相祝福延年益壽的深情，含蓄富有韻味"
+            },
+            {
+              "key": "C",
+              "text": "因為老朋友打算把農莊改建成花店，急著請詩人幫忙推銷"
+            },
+            {
+              "key": "D",
+              "text": "因為「花」字筆畫比「人」字少，方便詩人節省墨水"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "以景物和節令活動（「就菊花」）間接抒發友情與祝福，比直白寫「見故人」更顯含蓄優雅與情景交融",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w14_q11",
+          "number": 11,
+          "displayNumber": "11",
+          "sourceNumber": 11,
+          "sectionId": "w14_sec2",
+          "contextId": "w14_ctx2",
+          "type": "choice",
+          "points": 6,
+          "tag": "生活態度與篇章主旨",
+          "prompt": "下列哪一個現代生活場景，最接近〈過故人莊〉中「開軒面場圃，把酒話桑麻」所傳達的生活境界？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "幾位好友聚在餐廳包廂，各自低頭滑手機搶購限時折扣商品"
+            },
+            {
+              "key": "B",
+              "text": "週末與親友坐在鄉間民宿的陽臺吹風喝茶，欣賞稻田風光並閒話家常"
+            },
+            {
+              "key": "C",
+              "text": "上班族為了趕在死線前交報告，在辦公桌前邊吞三明治邊打字"
+            },
+            {
+              "key": "D",
+              "text": "遊客在知名景點大聲爭吵插隊，只為了拍一張網美打卡照"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "「開軒面場圃，把酒話桑麻」展現的是放下煩憂、與摯友在自然田園環境中自在閒談的恬淡樂趣",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w14_q12",
+          "number": 12,
+          "displayNumber": "12",
+          "sourceNumber": 12,
+          "sectionId": "w14_sec3",
+          "contextId": "w14_ctx3",
+          "type": "applied",
+          "points": 10,
+          "tag": "看圖讀詩與空間層次解讀",
+          "prompt": "請仔細觀察上圖，並對照〈過故人莊〉的詩句回答問題：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "請從圖中找出三處直接呼應〈過故人莊〉詩句內容的景物或人物互動細節，並寫出其分別對應哪一句詩。（6 分）",
+              "points": 6
+            },
+            {
+              "label": "(2)",
+              "text": "觀察畫面的空間安排，詩人與畫家同時呈現了「屋簷下的餐桌」、「院子裡的菜園與晒穀場」以及「遠方的樹林與山巒」。這種「由近而遠（或由遠而近）」的景物安排，對營造整首詩的氣氛有什麼幫助？（4 分）",
+              "points": 4
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 任寫三處且對應正確即可（每項 2 分，共 6 分）：",
+          "steps": [
+            "- 兩位長輩在桌旁吃家常菜、喝茶聊天 → 對應「故人具雞黍，邀我至田家」或「把酒話桑麻」。",
+            "- 院子裡的菜園與晒穀場、打開的木窗 → 對應「開軒面場圃」。",
+            "- 圍牆外環繞的綠樹與遠處連綿的青山 → 對應「綠樹村邊合，青山郭外斜」。",
+            "- 院子角落盛開的盆栽菊花 → 對應「待到重陽日，還來就菊花」。",
+            "(2) 空間層次鮮明（遠景山林開闊、中景田園質樸、近景人物溫馨），能帶領讀者目光從自然山水自然過渡到人情互動，達成「景中有情、情景交融」的舒適氛圍。（4 分）"
+          ],
+          "explanation": "- 兩位長輩在桌旁吃家常菜、喝茶聊天 → 對應「故人具雞黍，邀我至田家」或「把酒話桑麻」。\n- 院子裡的菜園與晒穀場、打開的木窗 → 對應「開軒面場圃」。\n- 圍牆外環繞的綠樹與遠處連綿的青山 → 對應「綠樹村邊合，青山郭外斜」。\n- 院子角落盛開的盆栽菊花 → 對應「待到重陽日，還來就菊花」。\n(2) 空間層次鮮明（遠景山林開闊、中景田園質樸、近景人物溫馨），能帶領讀者目光從自然山水自然過渡到人情互動，達成「景中有情、情景交融」的舒適氛圍。（4 分）",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w14_q13",
+          "number": 13,
+          "displayNumber": "13",
+          "sourceNumber": 13,
+          "sectionId": "w14_sec3",
+          "contextId": "w14_ctx3",
+          "type": "applied",
+          "points": 10,
+          "tag": "古典詩轉譯現代散文實作",
+          "prompt": "〈過故人莊〉文字簡練，短短十字「開軒面場圃，把酒話桑麻」便勾勒出極具畫面感的聚會。請你結合「視覺」與「聽覺／嗅覺（任選一種）」感官摹寫，並使用一個「譬喻」或「擬人」修辭，將這兩句詩擴寫成一段 50～70 字的現代白話散文。（請於文末括號註明使用的修辭名稱）",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "- 參考範例：推開木窗，映入眼簾的是金黃飽滿的晒穀場與翠綠菜園。微風送來淡淡的泥土芬芳，我們端起茶杯，聽著遠處樹葉沙沙拍手和應，開懷地聊起今年田裡的收成。（擬人、視覺與嗅覺/聽覺摹寫）",
+          "steps": [],
+          "explanation": "",
+          "rubric": [
+            {
+              "score": "4分",
+              "text": "準確傳達「開窗見田園、飲談農事」詩意"
+            },
+            {
+              "score": "4分",
+              "text": "兼具兩種感官摹寫與指定修辭"
+            },
+            {
+              "score": "2分",
+              "text": "字數符合 50～70 字且通順無錯別字"
+            }
+          ]
+        },
+        {
+          "id": "chinese_w14_q14",
+          "number": 14,
+          "displayNumber": "14",
+          "sourceNumber": 14,
+          "sectionId": "w14_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": 12,
+          "tag": "跨領域社區企劃——「我的『故人莊』社區共餐日」",
+          "prompt": "結合〈過故人莊〉的待客精神與 2026 年各縣市「重陽敬老／食農教育」趨勢，請你為自己的學校或居住社區規劃一場「世代共融・田園共餐日」，完成下列企劃簡表：",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [
+            "活動主題名稱：（2 分）",
+            "在地食農菜單設計（須包含至少兩項臺灣在地當季農產）：（2 分）",
+            "跨世代互動活動（讓小學生與長輩一起參與的項目）：（2 分）",
+            "邀請短文：寫一段給社區長輩的邀請卡文字，說明活動意義，內容務必包含一組「不但……更……」或「雖然……但……」複句。（60～90 字）（6 分）"
+          ],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "- 參考範例：\n- 活動主題名稱：秋日茶香・世代共餐話桑麻\n- 在地食農菜單：在地放山雞炊飯、有機地瓜葉時蔬、溫熱杭菊茶。\n- 跨世代互動活動：小學生陪阿公阿嬤一起用當季蔬菜製作健康飯糰，並聽長輩分享童年農村故事。\n- 邀請短文：親愛的爺爺奶奶，誠摯邀請您來參加社區共餐日！我們準備了在地小農栽種的美味料理，這場聚會不但能讓大家品嘗健康的家常好滋味，更希望透過孩子們的陪伴與笑聲，為您帶來一個溫暖快樂的午後時光。",
+          "steps": [],
+          "explanation": "",
+          "rubric": [
+            {
+              "score": "6分",
+              "text": "菜單與互動活動切合在地食農與世代共融精神"
+            },
+            {
+              "score": "6分",
+              "text": "邀請短文語氣親切得體，正確運用指定複句"
+            }
+          ]
+        },
+        {
+          "id": "chinese_w14_q15",
+          "number": 15,
+          "displayNumber": "15",
+          "sourceNumber": 15,
+          "sectionId": "w14_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": 12,
+          "tag": "農村旅遊與社區安寧的思辨",
+          "prompt": "根據《農傳媒》報導，臺灣部分發展休閒農業的農村，雖然吸引了觀光人潮與商機，卻也出現「部分非務農的在地居民沒有享受到商機，卻得先忍受人潮帶來的吵雜與垃圾問題」的現象。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [
+            {
+              "label": "觀光發展派",
+              "text": "農村需要年輕人回流與經濟收入，人潮就是錢潮，居民應多體諒觀光客帶來的熱鬧與不便。"
+            },
+            {
+              "label": "生活品質派",
+              "text": "農村最珍貴的價值就是寧靜與純樸（就像〈過故人莊〉的田園之美），若為了賺錢而失去安寧與整潔，反而失去原本的魅力。"
+            }
+          ],
+          "stancePrompt": "請回答：\n如果你是休閒農業區的青年返鄉規劃師，你會如何回應這兩種意見？請提出一項能同時兼顧「地方經濟共榮」與「維持田園寧靜整潔」的具體做法。（字數約 100～130 字）",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "- 參考範例：\n我認為觀光經濟與田園寧靜並非完全對立，關鍵在於「總量管制與利益共享」。首先，我們可以採取「預約制深度慢遊」，限制每日入村遊覽車與人數，並宣導無痕農村（自備環保餐具、不喧嘩），保護居民的生活安寧；其次，可成立社區共好基金，將部分旅遊收益回饋給全村長輩共餐或環境維護，讓非務農的鄰居也能共享成果，真正實現和諧共榮的現代「故人莊」。",
+          "steps": [],
+          "explanation": "",
+          "rubric": [
+            {
+              "score": "6分",
+              "text": "能精準回應「經濟商機」與「環境安寧」兩難問題"
+            },
+            {
+              "score": "4分",
+              "text": "提出具體可行的管理或回饋機制"
+            },
+            {
+              "score": "2分",
+              "text": "邏輯清晰、語句通順"
             }
           ]
         }
