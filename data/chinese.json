@@ -4,9 +4,10 @@
   "title": "115學年-1每週時事國語試題",
   "subtitle": "",
   "sourceFiles": [
-    "115學年-1每週時事國語試題.pdf"
+    "115學年-1每週時事國語試題.pdf",
+    "115學年-1每週時事國語試題_第15週.docx"
   ],
-  "updatedAt": "2026-12-02T12:21:30+08:00",
+  "updatedAt": "2026-12-07T21:58:52+08:00",
   "metaNotes": [],
   "weeks": [
     {
@@ -2067,6 +2068,598 @@
             {
               "score": "2分",
               "text": "邏輯清晰、語句通順"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 15,
+      "weekKey": "15",
+      "weekLabel": "第 15 週",
+      "title": "第十一課〈走一段海岸〉",
+      "schedule": "第十一冊第肆單元 第十一課〈走一段海岸〉（翰林版，作者：廖鴻基）",
+      "goals": "108課綱素養導向評量（五感與動靜態摹寫辨析、實寫與虛寫閱讀策略、標點符號刪節號意涵、2026 金山中角灣「還海行動」淨灘與海保署海域韌性科技時事判讀、看圖觀察海岸地質與生態互動、類疊修辭寫作實作、校園減塑護海提案與海洋保育思辨）",
+      "sections": [
+        {
+          "id": "w15_sec1",
+          "label": "壹",
+          "title": "是非題",
+          "scoreInfo": "每題 4 分，共 20 分",
+          "defaultType": "true_false"
+        },
+        {
+          "id": "w15_sec2",
+          "label": "貳",
+          "title": "單選題",
+          "scoreInfo": "每題 6 分，共 36 分",
+          "defaultType": "choice"
+        },
+        {
+          "id": "w15_sec3",
+          "label": "參",
+          "title": "情境應用題與評分規準",
+          "scoreInfo": "共 4 題，共 44 分",
+          "defaultType": "applied"
+        }
+      ],
+      "contexts": [
+        {
+          "id": "w15_ctx1",
+          "sectionId": "w15_sec1",
+          "title": "【情境一：以腳以心閱讀臺灣海岸的「美麗與哀愁」】",
+          "intro": "六年級自然與國語跨領域課程舉辦「海洋作家廖鴻基的海岸課」，帶領同學從課文〈走一段海岸〉對照 2026 年臺灣海岸保育現況。請閱讀下列資料，判斷第 1～5 題是否正確（正確打 ○，錯誤打 ×）：",
+          "excerptTitle": "展板摘錄：",
+          "excerpt": "廖鴻基在大學帶學生「走一段海岸」時提醒：「我們即將看見的海岸，會有美麗的風景，也會有被糟蹋成不忍直視的一面，這就是目前臺灣海岸美麗與哀愁並列的實況。」他指出，行走就像閱讀，踩著不同地質的海岸，會聽見截然不同的拍岸濤聲——東北部岩岸浪聲豪邁如擊鼓，西部沙灘白沫推擠發出瑣碎嘆息，花東礫石灘則如翻炒豆子般嘩嘩作響；而退潮後的岩礁潮池與泥質海灘，更藏著比水族箱更精彩的魚蝦蟹貝與水鳥。\n呼應這份對海島的關懷，2026 年 11 月 21 日《今周刊》「還海行動」號召 8 家企業、207 位志工投入新北市金山區中角灣淨灘，短短一小時便清出 1,246 公斤廢棄物與 2,112 個寶特瓶（資料來源：今周刊）。",
+          "figures": []
+        },
+        {
+          "id": "w15_ctx2",
+          "sectionId": "w15_sec2",
+          "title": "【情境二：2026 海洋保育面面觀——科技與民間力量齊守護】",
+          "intro": "為了讓學生認識現代守護海洋的多元做法，老師整理了海洋委員會海洋保育署 2026 年最新發布的研討會資訊。請閱讀後回答第 6～11 題：",
+          "excerptTitle": "時事閱讀站：海上垃圾會漂去哪裡？",
+          "excerpt": "海洋委員會海洋保育署於 2026 年 11 月 16 日在高雄舉辦「2026 海洋保育面面觀暨第四屆海洋貢獻獎頒獎典禮」，聚焦「守護藍色國土」與「海域韌性」兩大主題（資料來源：海洋保育署官網）。\n會中指出，一張被遺棄在海裡的漁網，可能隨著洋流漂流並纏住海洋生物；一場海上油污事故，也可能隨風向擴散。如今透過智慧科技調查海廢與追蹤漂流路徑，管理人員能更早掌握污染風險並提前應變。此外，研討會也分享國際「其他有效區域保育措施」（OECM），強調保護海洋不能只在地圖上畫一條保護區界線，更要結合漁民生計、地方生活與民間參與，才能讓保育真正發生。",
+          "figures": []
+        },
+        {
+          "id": "w15_ctx3",
+          "sectionId": "w15_sec3",
+          "title": "【情境三：海岸踏查與淨灘行動現場】",
+          "intro": "六年級同學配合戶外教育來到北海岸進行「走一段海岸」生態踏查與淨灘實作，現場畫面如下圖所示：",
+          "excerptTitle": "",
+          "excerpt": "",
+          "figures": [
+            {
+              "id": "w15_fig1",
+              "caption": "情境三：海岸踏查與淨灘行動現場",
+              "src": "assets/images/chinese/w15_fig1.jpg",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "chinese_w15_q1",
+          "number": 1,
+          "displayNumber": "1",
+          "sourceNumber": 1,
+          "sectionId": "w15_sec1",
+          "contextId": "w15_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "課文中「行走就像閱讀，學生們以腳以心來感受各種海岸不同的內涵」，這句話運用了譬喻修辭，說明實地走訪海岸能像閱讀書籍一樣，體會海島與海洋的深層關係。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "作者將「在海岸行走」比喻為「閱讀」，強調用雙腳與心靈實地體驗，而不只是看表面風景。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w15_q2",
+          "number": 2,
+          "displayNumber": "2",
+          "sourceNumber": 2,
+          "sectionId": "w15_sec1",
+          "contextId": "w15_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "作者寫到「當年曾經走過沙灘，走過岩岸，走過珊瑚礁海岸，走過斷層海岸……」，句末的刪節號（……）表示作者忘記其他海岸的名稱，因此話講到一半突然中斷。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "此處刪節號屬於「列舉未盡」的用法，表示臺灣豐富多元的海岸地景還有許多，無法一一列舉，並非遺忘或說話中斷。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w15_q3",
+          "number": 3,
+          "displayNumber": "3",
+          "sourceNumber": 3,
+          "sectionId": "w15_sec1",
+          "contextId": "w15_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "根據展板描述，臺灣東北部岩岸、西部沙灘與花東礫石灘的浪濤聲音各不相同，這是因為海岸地質差異，加上海水鹽分與水溫不同，使得海邊呈現多元的聽覺與氣息面貌。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "課文運用聽覺與嗅覺摹寫，精準區分不同地質海岸的濤聲節奏與海風氣息。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w15_q4",
+          "number": 4,
+          "displayNumber": "4",
+          "sourceNumber": 4,
+          "sectionId": "w15_sec1",
+          "contextId": "w15_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "課文中作者提到「當這些美麗的風景因人為因素而被糟蹋、被破壞、被汙染時，走海岸的喜悅，也就瞬間攔腰而斷」，可見作者認為只要海岸風景美就好，即使看到垃圾也不需要感到難過。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "「喜悅瞬間攔腰而斷」並比喻「如同朋友忽然不告而別」，深刻表達作者對海洋生態遭受人為破壞的心痛與反思。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w15_q5",
+          "number": 5,
+          "displayNumber": "5",
+          "sourceNumber": 5,
+          "sectionId": "w15_sec1",
+          "contextId": "w15_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "依據 2026 年 11 月金山中角灣「還海行動」報導，207 位志工一小時內就清出超過 1,200 公斤廢棄物與逾兩千個寶特瓶，顯示海洋廢棄物問題依然嚴峻，需要長期累積與源頭減塑。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "依據今周刊報導，單次一小時即清除 1,246 公斤海廢與 2,112 個寶特瓶，印證海洋保育須結合淨灘與日常減塑。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w15_q6",
+          "number": 6,
+          "displayNumber": "6",
+          "sourceNumber": 6,
+          "sectionId": "w15_sec2",
+          "contextId": "w15_ctx2",
+          "type": "choice",
+          "points": 6,
+          "tag": "字音與字形辨析",
+          "prompt": "小涵在整理〈走一段海岸〉生字與海保署新聞筆記時，標記了四組字音，請選出讀音完全正確的選項：",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "浪濤「澎」湃：音「ㄆㄥ」／ 海洋生物「棲」息：音「ㄑㄧ」"
+            },
+            {
+              "key": "B",
+              "text": "遭到「糟」蹋：音「ㄗㄠ」／ 聲音「嘈」雜：音「ㄗㄠˊ」"
+            },
+            {
+              "key": "C",
+              "text": "「礫」石海灘：音「ㄌㄜˋ」／ 浪花激「越」：音「ㄩㄝˋ」"
+            },
+            {
+              "key": "D",
+              "text": "漁網「纏」住：音「ㄔㄢˊ」／ 海洋「韌」性：音「ㄖㄣˇ」"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [],
+          "explanation": "(A) 皆正確；(B) 「嘈」音ㄘㄠˊ；(C) 「礫」音ㄌㄧˋ；(D) 「韌」音ㄖㄣˋ",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w15_q7",
+          "number": 7,
+          "displayNumber": "7",
+          "sourceNumber": 7,
+          "sectionId": "w15_sec2",
+          "contextId": "w15_ctx2",
+          "type": "choice",
+          "points": 6,
+          "tag": "語詞辨析與句意理解",
+          "prompt": "課文中寫道：「浪濤聲聽起來有時是帶著愉悅節奏的奔騰，有時聽起來『叨叨絮絮』，像是在抱怨或泣訴。」下列哪一個詞語最適合用來理解或替換此處的「叨叨絮絮」？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "沉默寡言、安靜無聲"
+            },
+            {
+              "key": "B",
+              "text": "震耳欲聾、驚天動地"
+            },
+            {
+              "key": "C",
+              "text": "接連不斷、瑣碎低語"
+            },
+            {
+              "key": "D",
+              "text": "乾淨俐落、簡短明快"
+            }
+          ],
+          "answer": "C",
+          "answerText": "",
+          "steps": [],
+          "explanation": "「叨叨絮絮」形容說話繁瑣不停，作者以此擬人化地描繪細碎浪濤不斷拍打沙灘的聲響",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w15_q8",
+          "number": 8,
+          "displayNumber": "8",
+          "sourceNumber": 8,
+          "sectionId": "w15_sec2",
+          "contextId": "w15_ctx2",
+          "type": "choice",
+          "points": 6,
+          "tag": "寫作手法與文句鑑賞",
+          "prompt": "課文中連續使用四次「我喜歡……」開頭的句子（例如：「我喜歡溫柔的沙灘……」「我喜歡觀察海灘上……」「我喜歡觀察岩礁海岸……」「我喜歡退潮後的泥質海灘……」），請問作者連續重複這組句型的最主要用意為何？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "因為不知道該用什麼其他詞彙，只好重複抄寫相同句子湊字數"
+            },
+            {
+              "key": "B",
+              "text": "透過排比與類疊的節奏，強烈流露對臺灣多元海岸生態的熱愛與讚美，增添文章詩意"
+            },
+            {
+              "key": "C",
+              "text": "暗示讀者只能選擇其中一種海岸去參觀，其他海岸都不值得去"
+            },
+            {
+              "key": "D",
+              "text": "用來製造緊張懸疑的氣氛，讓讀者害怕靠近海邊"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "連續使用「我喜歡……」構成排比與類疊效果，使情感層層堆疊，直接而真摯地傳達對海洋的喜愛",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w15_q9",
+          "number": 9,
+          "displayNumber": "9",
+          "sourceNumber": 9,
+          "sectionId": "w15_sec2",
+          "contextId": "w15_ctx2",
+          "type": "choice",
+          "points": 6,
+          "tag": "文本訊息理解與推論",
+          "prompt": "根據海保署「2026 海洋保育面面觀」的說明，現代運用「智慧科技追蹤廢棄漁網漂流路徑」，最主要能帶來什麼好處？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "讓漁網自動變成可以食用的魚飼料"
+            },
+            {
+              "key": "B",
+              "text": "幫助第一線人員更早掌握海洋污染風險與可能影響海域，提前整備應變"
+            },
+            {
+              "key": "C",
+              "text": "讓所有漁船從此不需要再出海捕魚"
+            },
+            {
+              "key": "D",
+              "text": "只要有了科技追蹤，人類就可以隨意把塑膠垃圾丟進海裡"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "依據海洋保育署官網資訊，科技能協助分析漂流與擴散方向，使管理從「事後處理」走向「更早掌握風險與提前應變」",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w15_q10",
+          "number": 10,
+          "displayNumber": "10",
+          "sourceNumber": 10,
+          "sectionId": "w15_sec2",
+          "contextId": "w15_ctx2",
+          "type": "choice",
+          "points": 6,
+          "tag": "閱讀理解與概念連結",
+          "prompt": "海保署研討會指出：「守護一片海，不只要在地圖上畫出保護區界線，更要結合漁民生計與地方生活。」這項觀點與課文〈走一段海岸〉的哪一個想法最相呼應？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "海岸風景是屬於全體生命與在地的，人與海洋應尋找共存和諧的關係"
+            },
+            {
+              "key": "B",
+              "text": "應該把全臺灣的海岸都用高牆圍起來，永遠禁止任何人靠近"
+            },
+            {
+              "key": "C",
+              "text": "只要海岸有漂亮的鵝卵石，就算充滿海漂垃圾也沒關係"
+            },
+            {
+              "key": "D",
+              "text": "海洋保育完全是政府和學者的工作，與一般民眾或學生無關"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [],
+          "explanation": "課文寄望「海洋與海岸合奏和諧的浪濤曲，眾多繽紛生命在此來去交融」，與海保署倡議人類活動與海洋生物共存的理念一致",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w15_q11",
+          "number": 11,
+          "displayNumber": "11",
+          "sourceNumber": 11,
+          "sectionId": "w15_sec2",
+          "contextId": "w15_ctx2",
+          "type": "choice",
+          "points": 6,
+          "tag": "篇章主旨與反思",
+          "prompt": "課文最後一段寫道：「可回復的，當盡力挽回；那些不能回復的，在感傷嘆息以外，也當記取教訓。」這句話最適合用來鼓勵下列哪一種做法？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "發現海灘上有垃圾時，認為反正清不完就直接轉身離開"
+            },
+            {
+              "key": "B",
+              "text": "積極參與淨灘行動清理可清除的廢棄物，同時在生活中減少使用一次性塑膠製品，避免造成無法挽回的生態傷害"
+            },
+            {
+              "key": "C",
+              "text": "為了看清楚潮池裡的螃蟹，直接把珊瑚礁石塊撬開帶回家做紀念"
+            },
+            {
+              "key": "D",
+              "text": "覺得地球歷史已經很長，不需要為未來的海洋生態著想"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "「盡力挽回」對應積極修復與清理行動（如淨灘），「記取教訓」則是從源頭反思並改變日常習慣（如減塑）",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w15_q12",
+          "number": 12,
+          "displayNumber": "12",
+          "sourceNumber": 12,
+          "sectionId": "w15_sec3",
+          "contextId": "w15_ctx3",
+          "type": "applied",
+          "points": 10,
+          "tag": "圖表觀察與生態細節解讀",
+          "prompt": "請仔細觀察上圖的海岸環境與人物活動，結合課文〈走一段海岸〉回答下列問題：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "請觀察畫面左側的岩礁區域，圖中呈現了課文提到的哪兩種自然景觀或生態細節？在這樣的地形中，浪濤拍岸的聲音通常會有什麼特色？（6 分）",
+              "points": 6
+            },
+            {
+              "label": "(2)",
+              "text": "觀察畫面右側正在淨灘的同學與志工，他們手中撿拾並裝袋的海洋廢棄物主要是哪兩類物品？這些物品若留在海裡或岸邊，會對畫面左側的潮池生物造成什麼威脅？（4 分）",
+              "points": 4
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) ① 畫面左側呈現「岩礁海岸退潮後的潮池（內有魚、蟹等海洋生物）」以及「圓滑的鵝卵石／卵礫石」。（4 分）② 岩岸地形海浪衝擊礁石，濤聲通常澎湃激昂、浪花激越，如擊鼓般豪邁。（2 分）\n(2) 主要是「廢棄塑膠寶特瓶」與「廢棄漁網」。廢棄漁網容易纏繞魚蟹造成傷亡，塑膠垃圾分解成微塑膠後更可能被海洋生物誤食，破壞潮池生態。（4 分）",
+          "steps": [],
+          "explanation": "",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w15_q13",
+          "number": 13,
+          "displayNumber": "13",
+          "sourceNumber": 13,
+          "sectionId": "w15_sec3",
+          "contextId": "w15_ctx3",
+          "type": "applied",
+          "points": 10,
+          "tag": "修辭仿寫與感官摹寫實作",
+          "prompt": "作者廖鴻基在課文中寫道：「我喜歡觀察岩礁海岸退潮後的潮池，小池裡往往留下無數比人為水族箱更為精彩的海洋生物。」\n請你模仿這種「我喜歡……」的排比／類疊句式，寫出兩句你最喜歡的臺灣自然景觀（可以是海岸、溪流、森林或校園一角），並在這兩句中融入「視覺」或「聽覺」摹寫。（字數約 50～80 字）",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "- 參考範例：我喜歡清晨退潮後的岩礁潮池，清澈的水波裡映照著小魚穿梭閃耀的身影；我喜歡傍晚微風輕拂的金色沙灘，耳邊迴盪著碎浪溫柔拍岸的沙沙合唱。",
+          "steps": [],
+          "explanation": "",
+          "rubric": [
+            {
+              "score": "4分",
+              "text": "準確運用「我喜歡……，我喜歡……」類疊／排比句型"
+            },
+            {
+              "score": "4分",
+              "text": "具體融入視覺或聽覺摹寫"
+            },
+            {
+              "score": "2分",
+              "text": "字數符合規範、文句優美流暢"
+            }
+          ]
+        },
+        {
+          "id": "chinese_w15_q14",
+          "number": 14,
+          "displayNumber": "14",
+          "sourceNumber": 14,
+          "sectionId": "w15_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": 12,
+          "tag": "校園行動企劃——「無痕減塑・從教室出發」",
+          "prompt": "在金山中角灣淨灘新聞中，企業志工分享：「除了淨灘，平日養成減塑習慣更重要。」因為淨灘就像推石上山，唯有從源頭減少垃圾，才能真正守護海岸。請你為班級設計一項「校園減塑一周挑戰計畫」：",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [
+            "挑戰行動名稱：（2 分）",
+            "生活中最常見的兩項一次性塑膠垃圾：（2 分）",
+            "班級具體替代方案（至少提出兩項可在校內實踐的方法）：（4 分）",
+            "給全班同學的行動呼籲：寫一段簡短的鼓勵宣言，內容務必包含「不僅……更……」或「唯有……才……」的複句結構。（40～70 字）（4 分）"
+          ],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "- 參考範例：\n- 挑戰行動名稱：605 班「零塑小海龜」守護行動\n- 常見一次性塑膠：手搖飲塑膠杯與吸管、外帶餐點塑膠袋與免洗湯匙。\n- 班級替代方案：① 訂購班級飲品或校外教學時全面自備環保杯與水壺；② 教室設立「環保餐具與提袋共享盒」，忘記帶時可借用清洗再歸還。\n- 行動呼籲：同學們，守護海岸不僅需要週末去海邊淨灘，更要從每天少用一個塑膠袋開始！讓我們一起用行動保護可愛的海洋生物吧！",
+          "steps": [],
+          "explanation": "",
+          "rubric": [
+            {
+              "score": "8分",
+              "text": "方案具體可行且切合減塑源頭管理"
+            },
+            {
+              "score": "4分",
+              "text": "呼籲宣言流暢並正確運用指定複句"
+            }
+          ]
+        },
+        {
+          "id": "chinese_w15_q15",
+          "number": 15,
+          "displayNumber": "15",
+          "sourceNumber": 15,
+          "sectionId": "w15_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": 12,
+          "tag": "議題思辨與問題解決——「淨灘真的有用嗎？」",
+          "prompt": "《今周刊》發行人梁永煌形容：「淨灘如同希臘神話薛西弗斯推石上山，即便石頭不斷滾落、海流持續帶來垃圾，我們仍要持續進行。」針對這段話，班上同學有兩種不同看法：",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [
+            {
+              "label": "同學甲",
+              "text": "既然海流一直帶來垃圾，剛清完隔天又髒了，那大家去淨灘只是浪費體力，不如不要辦淨灘了。"
+            },
+            {
+              "label": "同學乙",
+              "text": "淨灘雖然無法一次清完所有海廢，但親身走進海岸撿垃圾的過程，反而能改變大家平日製造垃圾的習慣。"
+            }
+          ],
+          "stancePrompt": "請回答：\n你比較認同哪位同學的想法？請結合「環境修復（清理現有垃圾）」與「環境教育（改變人心習慣）」兩個層面，說明為什麼我們仍需要持續「走一段海岸」或參與淨灘，並提出一項能讓淨灘發揮更大影響力的做法。（字數約 100～130 字）",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "- 參考範例：\n我認同同學乙的看法。淨灘雖然像推石頭一樣辛苦，但如果不去清理，海岸終究會被垃圾淹沒；更重要的是，當人們彎下腰親手撿起一個個塑膠瓶與廢棄漁網時，才會真正震撼並反省日常浪費。為了發揮更大影響力，建議在淨灘結束後加入「海廢分類統計與品牌盤點」，找出最多垃圾的來源並推動源頭減塑，讓每一次彎腰都成為改變社會的起點。",
+          "steps": [],
+          "explanation": "",
+          "rubric": [
+            {
+              "score": "6分",
+              "text": "能清楚辨析並結合「清理環境」與「教育反思」兩大層面"
+            },
+            {
+              "score": "4分",
+              "text": "提出讓淨灘效益擴大的具體建議"
+            },
+            {
+              "score": "2分",
+              "text": "文字流暢、邏輯嚴謹"
             }
           ]
         }

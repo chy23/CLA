@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-02T12:21:30+08:00",
+  "generatedAt": "2026-12-07T21:58:52+08:00",
   "subjects": {
     "chinese": {
       "subject": "chinese",
       "label": "國語",
       "title": "115學年-1每週時事國語試題",
-      "totalWeeks": 4,
-      "totalSets": 4,
-      "totalQuestions": 50,
+      "totalWeeks": 5,
+      "totalSets": 5,
+      "totalQuestions": 65,
       "sourceFiles": [
-        "115學年-1每週時事國語試題.pdf"
+        "115學年-1每週時事國語試題.pdf",
+        "115學年-1每週時事國語試題_第15週.docx"
       ],
-      "updatedAt": "2026-12-02T12:21:30+08:00",
+      "updatedAt": "2026-12-07T21:58:52+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -44,6 +45,14 @@
           "title": "第十課〈過故人莊〉",
           "schedule": "第十一冊第肆單元 第十課〈過故人莊〉（翰林版，作者：唐・孟浩然）",
           "questionCount": 15
+        },
+        {
+          "weekNumber": 15,
+          "weekKey": "15",
+          "weekLabel": "第 15 週",
+          "title": "第十一課〈走一段海岸〉",
+          "schedule": "第十一冊第肆單元 第十一課〈走一段海岸〉（翰林版，作者：廖鴻基）",
+          "questionCount": 15
         }
       ]
     },
@@ -58,7 +67,7 @@
         "115學年-1每週時事數學試題.docx",
         "115學年-1每週時事數學試題_第14週進階.docx"
       ],
-      "updatedAt": "2026-12-02T12:21:30+08:00",
+      "updatedAt": "2026-12-07T21:58:52+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -106,13 +115,14 @@
       "subject": "social",
       "label": "社會",
       "title": "115學年-1每週時事社會試題",
-      "totalWeeks": 4,
-      "totalSets": 4,
-      "totalQuestions": 50,
+      "totalWeeks": 5,
+      "totalSets": 5,
+      "totalQuestions": 65,
       "sourceFiles": [
-        "115學年-1每週時事社會試題.docx"
+        "115學年-1每週時事社會試題.docx",
+        "115學年-1每週時事社會試題_第15週.docx"
       ],
-      "updatedAt": "2026-12-02T12:21:30+08:00",
+      "updatedAt": "2026-12-07T21:58:52+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -144,6 +154,14 @@
           "weekLabel": "第 14 週",
           "title": "戰後臺灣經濟發展歷程與城鄉發展探究實作",
           "schedule": "第三單元 戰後臺灣的經濟與城鄉發展 — 第 2 課 臺灣的城鄉發展（【活動 4】主題年表：戰後臺灣的經濟發展歷程、〈探究實作〉城鄉發展對我們的生活造成了什麼影響？）",
+          "questionCount": 15
+        },
+        {
+          "weekNumber": 15,
+          "weekKey": "15",
+          "weekLabel": "第 15 週",
+          "title": "多元族群的共榮（族群軌跡、從相遇到生根與新住民）",
+          "schedule": "第四單元 臺灣進行式 — 第 1 課 多元族群的共榮（【活動 1】有緣千里來相會、【活動 2】從相遇到生根、【活動 3】新住民新火花、臺中東協廣場小故事）",
           "questionCount": 15
         }
       ]

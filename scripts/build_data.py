@@ -182,18 +182,21 @@ def split_subquestions_and_material(stem: str) -> Tuple[str, str, List[Dict[str,
         "【歷史情境故事】",
         "【歷史與現代情境】",
         "【生活情境】",
+        "【生活探究情境】",
         "【時事與探究材料】",
         "【真實生活思辨】",
         "【真實探究情境】",
+        "【真實社會情境與討論】",
+        "【真實校園情境】",
     ]
     for marker in mat_markers:
         if marker in text:
             idx = text.find(marker)
             before = text[:idx].strip()
             after = text[idx + len(marker) :].strip()
-            # 找材料結束點：換行或引文結尾後的「結合/請.../身為.../你所就讀/(1)」
+            # 找材料結束點：換行或引文結尾後的「結合/請.../身為.../你所就讀/如果你是/(1)」
             split_m = re.search(
-                r"(?:\n+|\s+(?=(?:請(?:閱讀|根據|結合|回答|為|運用)|身為關心|你所就讀|\(1\)))|(?<=[。！？」』])\s*(?=結合))",
+                r"(?:\n+|\s+(?=(?:請(?:閱讀|根據|結合|回答|為|運用)|身為關心|你所就讀|如果你是|\(1\)))|(?<=[。！？」』])\s*(?=結合))",
                 after,
             )
             if split_m:
@@ -216,7 +219,7 @@ def split_subquestions_and_material(stem: str) -> Tuple[str, str, List[Dict[str,
         bm = re.match(r"^[●•]\s*(.+)$", s)
         if bm:
             content = bm.group(1).strip()
-            sm = re.match(r"^((?:立場[甲乙丙丁]|[^\s：:]{2,8}派)(?:[（(][^）)]+[）)])?)\s*[：:]\s*(.+)$", content)
+            sm = re.match(r"^((?:(?:立場|同學)[甲乙丙丁]|[^\s：:]{2,8}派)(?:[（(][^）)]+[）)])?)\s*[：:]\s*(.+)$", content)
             if sm:
                 seen_stance = True
                 stances.append({"label": sm.group(1).strip(), "text": sm.group(2).strip()})
@@ -416,15 +419,12 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
         for el in rels_root:
             rels[el.attrib["Id"]] = (el.attrib.get("Target", ""), el.attrib.get("Type", ""))
 
-        # 若 DOCX 內有 word/media/ 內嵌圖片，自動匯出
-        embedded_media_map: Dict[str, str] = {}
+        # 若 DOCX 內有 word/media/ 內嵌圖片，先暫存位元組，待對應週次與圖號後寫出乾淨檔名
+        embedded_media_bytes: Dict[str, Tuple[str, bytes]] = {}
         for name in z.namelist():
             if name.startswith("word/media/"):
-                fname = f"docx_{path.stem}_{Path(name).name}"
-                out_path = ASSETS_IMG_DIR / subject / fname
-                out_path.parent.mkdir(parents=True, exist_ok=True)
-                out_path.write_bytes(z.read(name))
-                embedded_media_map[name] = f"assets/images/{subject}/{fname}"
+                ext = Path(name).suffix.lower() or ".png"
+                embedded_media_bytes[name] = (ext, z.read(name))
 
         doc_root = ET.fromstring(z.read("word/document.xml"))
         body = doc_root.find("w:body", ns)
@@ -450,8 +450,8 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
             target, _ = rels.get(rid, ("", ""))
             if target:
                 media_key = f"word/{target.lstrip('/')}"
-                if media_key in embedded_media_map:
-                    images.append(embedded_media_map[media_key])
+                if media_key in embedded_media_bytes:
+                    images.append(media_key)
 
         parts: List[str] = []
         for el in child.iter():
@@ -500,6 +500,15 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
     rubric_lines: List[str] = []
     week_fig_counter = 0
     skipped_empty_by_week: Dict[int, List[int]] = {}
+    CN_FIG_LABELS = ["", "一", "二", "三", "四", "五", "六", "七", "八", "九", "十"]
+
+    def save_embedded_image(media_key: str, wk_num: int, fig_idx: int) -> str:
+        ext, raw_bytes = embedded_media_bytes[media_key]
+        fname = f"w{wk_num}_fig{fig_idx}{ext}"
+        out_path = ASSETS_IMG_DIR / subject / fname
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_bytes(raw_bytes)
+        return f"assets/images/{subject}/{fname}"
 
     def finalize_context() -> None:
         nonlocal in_context_body, ctx_intro_lines, ctx_excerpt_lines, ctx_in_excerpt
@@ -904,8 +913,9 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
         # 共享情境內容與內嵌圖片累積
         if in_context_body and current_context is not None:
             if imgs:
-                for img_src in imgs:
+                for img_key in imgs:
                     week_fig_counter += 1
+                    img_src = save_embedded_image(img_key, current_week["weekNumber"], week_fig_counter)
                     current_context["figures"].append(
                         {
                             "id": f"w{current_week['weekNumber']}_fig{week_fig_counter}",
@@ -924,7 +934,7 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
                 current_context["_expected_count"] = (b - a + 1)
 
             if re.match(
-                r"^(?:展板資料|政策閱讀站|捷運導覽摺頁節錄|資訊閱讀站|文化局宣導文宣節錄|時事焦點|展板摘錄|藝文快訊)[：:]",
+                r"^(?:展板資料|政策閱讀站|時事閱讀站|捷運導覽摺頁節錄|資訊閱讀站|文化局宣導文宣節錄|時事焦點|展板摘錄|藝文快訊)[：:]",
                 txt,
             ):
                 current_context["excerptTitle"] = txt
@@ -964,12 +974,27 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
             continue
 
         if imgs:
-            for img_src in imgs:
+            for img_key in imgs:
                 week_fig_counter += 1
+                wk_num = current_week["weekNumber"]
+                img_src = save_embedded_image(img_key, wk_num, week_fig_counter)
+                stem_so_far = "\n".join(stem_chunks)
+                m_cap = re.search(r"下方「([^」]{4,45})」", stem_so_far)
+                if m_cap:
+                    cap_core = m_cap.group(1).strip()
+                elif current_q.get("tag"):
+                    cap_core = re.sub(r"^[^：:]+[：:]\s*", "", current_q["tag"]).strip()
+                else:
+                    cap_core = ""
+                if cap_core:
+                    cn_idx = CN_FIG_LABELS[week_fig_counter] if week_fig_counter < len(CN_FIG_LABELS) else str(week_fig_counter)
+                    caption = f"第{wk_num}週 圖{cn_idx}：{cap_core}"
+                else:
+                    caption = f"第 {wk_num} 週配圖 {week_fig_counter}"
                 current_q["figures"].append(
                     {
-                        "id": f"w{current_week['weekNumber']}_fig{week_fig_counter}",
-                        "caption": f"第 {current_week['weekNumber']} 週配圖 {week_fig_counter}",
+                        "id": f"w{wk_num}_fig{week_fig_counter}",
+                        "caption": caption,
                         "src": img_src,
                         "driveUrl": "",
                         "sourceNote": "",
@@ -1112,7 +1137,7 @@ HARD_BREAK_RE = re.compile(
     r"|[壹貳參肆伍陸]、"
     r"|【情境[一二三四五六七八九十\d]+[：:]"
     r"|【答案與(?:解析|評分規準)】"
-    r"|(?:捷運導覽摺頁節錄|資訊閱讀站|文化局宣導文宣節錄|時事焦點|展板摘錄|藝文快訊|展板資料|政策閱讀站)[：:]"
+    r"|(?:捷運導覽摺頁節錄|資訊閱讀站|文化局宣導文宣節錄|時事焦點|展板摘錄|藝文快訊|展板資料|政策閱讀站|時事閱讀站)[：:]"
     r"|(?:\d+\.\s*){1,2}[（(]\s*[）)]"
     r"|題目\s*\d+\s*[：:]"
     r"|\d+\.\s*【"
@@ -1583,7 +1608,7 @@ def parse_pdf(path: Path, subject: str, subject_label: str, local_map: Dict[str,
                 b = int(m_rng.group(2) or m_rng.group(4))
                 current_context["_expected_count"] = (b - a + 1)
 
-            if re.match(r"^(?:捷運導覽摺頁節錄|資訊閱讀站|文化局宣導文宣節錄|時事焦點|展板摘錄|藝文快訊|展板資料|政策閱讀站)[：:]", txt):
+            if re.match(r"^(?:捷運導覽摺頁節錄|資訊閱讀站|文化局宣導文宣節錄|時事焦點|展板摘錄|藝文快訊|展板資料|政策閱讀站|時事閱讀站)[：:]", txt):
                 current_context["excerptTitle"] = txt
                 ctx_in_excerpt = True
             elif ctx_in_excerpt:
