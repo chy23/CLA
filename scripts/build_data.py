@@ -984,7 +984,7 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
                     "id": f"w{current_week['weekNumber']}_fig{week_fig_counter}",
                     "caption": caption,
                     "src": local_src,
-                    "driveUrl": make_drive_urls(drive_url),
+                    "driveUrl": "" if local_src else make_drive_urls(drive_url),
                     "sourceNote": "",
                 }
             )

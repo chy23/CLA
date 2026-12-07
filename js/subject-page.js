@@ -74,8 +74,9 @@
       ? '<div class="figure-caption-bar">' + fmt.escapeHtml(fig.sourceNote) + "</div>"
       : "";
 
-    if (fig.src) {
-      const safeSrc = fmt.escapeHtml(fig.src);
+    const cleanSrc = fmt.sanitizeUrl(fig.src, true);
+    if (cleanSrc) {
+      const safeSrc = fmt.escapeHtml(cleanSrc);
       return (
         '<div class="figure-block">' +
         '  <div class="figure-frame">' +
@@ -88,8 +89,9 @@
       );
     }
 
-    const driveBtn = fig.driveUrl
-      ? '<a class="figure-drive-btn" href="' + fmt.escapeHtml(fig.driveUrl) + '" target="_blank" rel="noopener noreferrer">開啟雲端原圖 ↗</a>'
+    const cleanDrive = fmt.sanitizeUrl(fig.driveUrl, false);
+    const driveBtn = cleanDrive
+      ? '<a class="figure-drive-btn" href="' + fmt.escapeHtml(cleanDrive) + '" target="_blank" rel="noopener noreferrer">開啟雲端原圖 ↗</a>'
       : "";
 
     return (
@@ -100,9 +102,7 @@
       driveBtn +
       "    </div>" +
       (fig.sourceNote ? '<div class="figure-plaque-note">' + fmt.escapeHtml(fig.sourceNote) + "</div>" : "") +
-      '    <div class="figure-plaque-hint">提示：雲端原圖需以有權限之帳號開啟；若將圖檔放入 <code>sources/' +
-      fmt.escapeHtml(SUBJECT) +
-      '/images/</code> 並執行更新，即可直接於講台畫面顯示。</div>' +
+      '    <div class="figure-plaque-hint">提示：此配圖暫未載入本機圖片。</div>' +
       "  </div>" +
       "</div>"
     );
@@ -803,9 +803,7 @@
       container.innerHTML =
         '<div class="empty-state-card">' +
         "  <h2>" + fmt.escapeHtml(subjectData.subjectLabel) + "科目前尚無匯入試題</h2>" +
-        "  <p>請將包含題目的 <code>.docx</code>、<code>.pdf</code> 或 <code>.md</code> 檔案放入 <code>sources/" +
-        fmt.escapeHtml(SUBJECT) +
-        "/</code>，再執行 <code>./update.command</code> 或 <code>python3 scripts/build_data.py</code>。</p>" +
+        "  <p>目前尚未發布本科目試題，請稍後再試。</p>" +
         '  <a class="tool-btn tool-btn--primary" href="index.html">返回課程總覽</a>' +
         "</div>";
     }
@@ -1007,7 +1005,7 @@
         container.innerHTML =
           '<div class="empty-state-card">' +
           "  <h2>無法讀取試題資料</h2>" +
-          "  <p>請確認已透過本機伺服器或 GitHub Pages 開啟本頁，並先執行 <code>python3 scripts/build_data.py</code> 產生資料檔。</p>" +
+          "  <p>請確認網路連線正常後重新整理頁面。</p>" +
           '  <p style="font-size:13px;color:var(--ink-tertiary);">' + fmt.escapeHtml(err.message) + "</p>" +
           "</div>";
       }

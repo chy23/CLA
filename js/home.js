@@ -66,7 +66,7 @@
 
           const pillsArea = pills
             ? '<div class="week-pills">' + pills + "</div>"
-            : '<div class="matrix-empty">尚待匯入試題檔（放進 sources/' + m.key + "/ 後更新）</div>";
+            : '<div class="matrix-empty">本科目試題準備中</div>';
 
           return (
             '<article class="subject-card subject-card--' + m.key + '">' +

@@ -297,12 +297,16 @@ window.CLATools = (function () {
   let currentZoomPct = 100;
 
   function openLightbox(src, caption) {
+    const cleanSrc = window.CLAFormat && window.CLAFormat.sanitizeUrl
+      ? window.CLAFormat.sanitizeUrl(src, true)
+      : "";
+    if (!cleanSrc) return;
     const modal = document.getElementById("lightboxModal");
     const img = document.getElementById("lightboxImg");
     const cap = document.getElementById("lightboxCaption");
     if (!modal || !img) return;
     currentZoomPct = 100;
-    img.src = src;
+    img.src = cleanSrc;
     img.alt = caption || "試題配圖";
     img.style.width = "100%";
     if (cap) cap.textContent = caption || "試題配圖";

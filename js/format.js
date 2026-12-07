@@ -78,8 +78,20 @@ window.CLAFormat = (function () {
     return safe;
   }
 
+  function sanitizeUrl(raw, allowRelative) {
+    if (!raw) return "";
+    const s = String(raw).trim();
+    if (!s || /[\u0000-\u001F\u007F]/.test(s)) return "";
+    if (/^https:\/\//i.test(s)) return s;
+    if (allowRelative && !/^[a-z][a-z0-9+.-]*:/i.test(s) && !s.startsWith("//")) {
+      return s;
+    }
+    return "";
+  }
+
   return {
     escapeHtml: escapeHtml,
     renderRichText: renderRichText,
+    sanitizeUrl: sanitizeUrl,
   };
 })();
