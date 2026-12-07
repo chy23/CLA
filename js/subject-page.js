@@ -974,9 +974,12 @@
       const reqMode = params.get("mode");
 
       if (reqWeekRaw && subjectData.weeks) {
+        const normalizedWeek = reqWeekRaw.replace(/-adv$/i, "");
         let wIdx = subjectData.weeks.findIndex((w) => String(w.weekKey || w.weekNumber) === reqWeekRaw);
         if (wIdx < 0) {
-          wIdx = subjectData.weeks.findIndex((w) => String(w.weekNumber) === reqWeekRaw);
+          wIdx = subjectData.weeks.findIndex(
+            (w) => String(w.weekNumber) === reqWeekRaw || String(w.weekNumber) === normalizedWeek
+          );
         }
         if (wIdx >= 0) currentWeekIdx = wIdx;
       }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:13:00+08:00",
+  "generatedAt": "2026-12-07T22:18:07+08:00",
   "subjects": {
     "chinese": {
       "subject": "chinese",
@@ -12,7 +12,7 @@
         "115學年-1每週時事國語試題.pdf",
         "115學年-1每週時事國語試題_第15週.docx"
       ],
-      "updatedAt": "2026-12-07T22:13:00+08:00",
+      "updatedAt": "2026-12-07T22:18:07+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -61,13 +61,14 @@
       "label": "數學",
       "title": "115學年-1每週時事數學試題",
       "totalWeeks": 5,
-      "totalSets": 6,
-      "totalQuestions": 79,
+      "totalSets": 5,
+      "totalQuestions": 90,
       "sourceFiles": [
         "115學年-1每週時事數學試題.docx",
+        "115學年-1每週時事數學試題_第15週.docx",
         "115學年-1每週時事數學試題_進階補充.docx"
       ],
-      "updatedAt": "2026-12-07T22:13:00+08:00",
+      "updatedAt": "2026-12-07T22:18:07+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -99,23 +100,15 @@
           "weekLabel": "第 14 週",
           "title": "圓面積公式與複合圓面積（11/30～12/04）",
           "schedule": "第七單元「圓面積與扇形面積」活動一：圓面積",
-          "questionCount": 11
-        },
-        {
-          "weekNumber": 14,
-          "weekKey": "14-adv",
-          "weekLabel": "第 14 週（進階）",
-          "title": "圓面積高階思考與跨單元應用（11/30～12/04）",
-          "schedule": "第七單元「圓面積與扇形面積」活動一：圓面積（進階深化）",
-          "questionCount": 15
+          "questionCount": 26
         },
         {
           "weekNumber": 15,
-          "weekKey": "15-adv",
-          "weekLabel": "第 15 週（進階）",
-          "title": "扇形面積高階推理與複合幾何應用（12/07～12/11）",
-          "schedule": "第七單元「圓面積與扇形面積」活動二：扇形面積（進階深化）",
-          "questionCount": 15
+          "weekKey": "15",
+          "weekLabel": "第 15 週",
+          "title": "扇形面積與複合扇形面積（12/07～12/11）",
+          "schedule": "第七單元「圓面積與扇形面積」活動二：扇形面積",
+          "questionCount": 26
         }
       ]
     },
@@ -130,7 +123,7 @@
         "115學年-1每週時事社會試題.docx",
         "115學年-1每週時事社會試題_第15週.docx"
       ],
-      "updatedAt": "2026-12-07T22:13:00+08:00",
+      "updatedAt": "2026-12-07T22:18:07+08:00",
       "weeks": [
         {
           "weekNumber": 11,

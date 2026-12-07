@@ -530,7 +530,7 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
         ctx_in_excerpt = False
 
     def finalize_question() -> None:
-        nonlocal current_q, stem_chunks, ans_chunks, exp_chunks, rubric_lines
+        nonlocal current_q, current_section, stem_chunks, ans_chunks, exp_chunks, rubric_lines
         nonlocal in_answer_mode, in_rubric_mode
         if current_q is None or current_week is None:
             return
@@ -574,6 +574,17 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
                 current_q["bulletPrompts"] = bullets
                 current_q["stances"] = stances
                 current_q["stancePrompt"] = stance_prompt
+                secs = current_week["sections"]
+                if (
+                    len(secs) >= 2
+                    and secs[-1]["id"] == current_q["sectionId"]
+                    and secs[-1]["defaultType"] == "choice"
+                    and secs[-2]["defaultType"] == "applied"
+                    and not any(q is not current_q and q.get("sectionId") == secs[-1]["id"] for q in current_week["questions"])
+                ):
+                    secs.pop()
+                    current_section = secs[-1]
+                    current_q["sectionId"] = current_section["id"]
             else:
                 current_q["prompt"] = prompt
                 current_q["options"] = options
@@ -1994,6 +2005,99 @@ def parse_markdown(path: Path, subject: str, subject_label: str, local_map: Dict
     }
 
 
+SECTION_CN_LABELS_FULL = ["壹", "貳", "參", "肆", "伍", "陸", "柒", "捌", "玖", "拾"]
+
+
+def merge_week_variants(
+    subject: str,
+    base_wk: Optional[Dict[str, Any]],
+    adv_wk: Optional[Dict[str, Any]],
+) -> Dict[str, Any]:
+    """將同一週次的基礎試卷與進階補充試卷合併為單一週次（基礎段落優先，進階段落接續並加上（進階）標示）。"""
+    if base_wk is not None and adv_wk is None:
+        return base_wk
+
+    src_list = [w for w in (base_wk, adv_wk) if w is not None]
+    primary = src_list[0]
+    wk_num = primary["weekNumber"]
+    merged: Dict[str, Any] = {
+        "weekNumber": wk_num,
+        "weekKey": str(wk_num),
+        "weekLabel": f"第 {wk_num} 週",
+        "title": primary["title"],
+        "schedule": primary.get("schedule", ""),
+        "goals": primary.get("goals", ""),
+        "sections": [],
+        "contexts": [],
+        "questions": [],
+    }
+
+    if base_wk is not None and adv_wk is not None:
+        adv_goals = (adv_wk.get("goals") or "").strip()
+        if adv_goals and adv_goals not in merged["goals"]:
+            merged["goals"] = f"{merged['goals']}\n【進階深化】{adv_goals}".strip()
+
+    fig_counter = 0
+    q_counter = 0
+
+    for idx_part, part in enumerate(src_list):
+        is_adv_part = (base_wk is not None and idx_part == 1)
+        sec_map: Dict[str, str] = {}
+        for sec in part.get("sections", []):
+            new_sec_idx = len(merged["sections"]) + 1
+            new_sec_id = f"w{wk_num}_sec{new_sec_idx}"
+            sec_map[sec["id"]] = new_sec_id
+            sec_copy = dict(sec)
+            sec_copy["id"] = new_sec_id
+            sec_copy["label"] = (
+                SECTION_CN_LABELS_FULL[new_sec_idx - 1]
+                if new_sec_idx <= len(SECTION_CN_LABELS_FULL)
+                else str(new_sec_idx)
+            )
+            if is_adv_part and not sec_copy["title"].endswith("（進階）"):
+                sec_copy["title"] = f"{sec_copy['title']}（進階）"
+            merged["sections"].append(sec_copy)
+
+        ctx_map: Dict[str, str] = {}
+        for ctx in part.get("contexts", []):
+            new_ctx_idx = len(merged["contexts"]) + 1
+            new_ctx_id = f"w{wk_num}_ctx{new_ctx_idx}"
+            ctx_map[ctx["id"]] = new_ctx_id
+            ctx_copy = dict(ctx)
+            ctx_copy["id"] = new_ctx_id
+            if ctx_copy.get("sectionId") in sec_map:
+                ctx_copy["sectionId"] = sec_map[ctx_copy["sectionId"]]
+            new_figs = []
+            for fig in ctx_copy.get("figures", []):
+                fig_counter += 1
+                f_copy = dict(fig)
+                f_copy["id"] = f"w{wk_num}_fig{fig_counter}"
+                new_figs.append(f_copy)
+            ctx_copy["figures"] = new_figs
+            merged["contexts"].append(ctx_copy)
+
+        for q in part.get("questions", []):
+            q_counter += 1
+            q_copy = dict(q)
+            q_copy["number"] = q_counter
+            q_copy["displayNumber"] = str(q_counter)
+            q_copy["id"] = f"{subject}_w{wk_num}_q{q_counter}"
+            if q_copy.get("sectionId") in sec_map:
+                q_copy["sectionId"] = sec_map[q_copy["sectionId"]]
+            if q_copy.get("contextId") and q_copy["contextId"] in ctx_map:
+                q_copy["contextId"] = ctx_map[q_copy["contextId"]]
+            new_q_figs = []
+            for fig in q_copy.get("figures", []):
+                fig_counter += 1
+                f_copy = dict(fig)
+                f_copy["id"] = f"w{wk_num}_fig{fig_counter}"
+                new_q_figs.append(f_copy)
+            q_copy["figures"] = new_q_figs
+            merged["questions"].append(q_copy)
+
+    return merged
+
+
 def merge_subject_docs(subject: str, subject_label: str, default_title: str, docs: List[Dict[str, Any]]) -> Dict[str, Any]:
     if not docs:
         return {
@@ -2007,10 +2111,8 @@ def merge_subject_docs(subject: str, subject_label: str, default_title: str, doc
             "weeks": [],
         }
 
-    if len(docs) == 1:
-        return docs[0]
-
-    merged_weeks: Dict[str, Dict[str, Any]] = {}
+    base_by_wk: Dict[int, Dict[str, Any]] = {}
+    adv_by_wk: Dict[int, Dict[str, Any]] = {}
     source_files: List[str] = []
     meta_notes: List[Dict[str, Any]] = []
     title = docs[0].get("title") or default_title
@@ -2021,18 +2123,17 @@ def merge_subject_docs(subject: str, subject_label: str, default_title: str, doc
         meta_notes.extend(d.get("metaNotes", []))
         for wk in d.get("weeks", []):
             if wk.get("questions"):
-                wk_key = str(wk.get("weekKey") or wk["weekNumber"])
-                wk["weekKey"] = wk_key
-                merged_weeks[wk_key] = wk
+                wk_num = int(wk["weekNumber"])
+                wk_key = str(wk.get("weekKey") or wk_num)
+                if wk_key == str(wk_num):
+                    base_by_wk[wk_num] = wk
+                else:
+                    adv_by_wk[wk_num] = wk
 
-    sorted_weeks = sorted(
-        merged_weeks.values(),
-        key=lambda w: (
-            w["weekNumber"],
-            0 if str(w.get("weekKey") or w["weekNumber"]) == str(w["weekNumber"]) else 1,
-            str(w.get("weekKey") or ""),
-        ),
-    )
+    sorted_weeks = [
+        merge_week_variants(subject, base_by_wk.get(wk_num), adv_by_wk.get(wk_num))
+        for wk_num in sorted(set(base_by_wk) | set(adv_by_wk))
+    ]
     return {
         "subject": subject,
         "subjectLabel": subject_label,

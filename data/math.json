@@ -5,9 +5,10 @@
   "subtitle": "本文件為 115 學年度新北市麗園國小六年級數學每週素養試題彙整，內容嚴格對應康軒版教材與課程計畫進度，深度融入真實時事、生活情境與安全必要情境，每週提供 15 題（5 題是非題＋5 題選擇題＋5 題應用題），格式統一為「題目－圖片－答案」，便於教師直接出題、投影教學與列印使用。",
   "sourceFiles": [
     "115學年-1每週時事數學試題.docx",
+    "115學年-1每週時事數學試題_第15週.docx",
     "115學年-1每週時事數學試題_進階補充.docx"
   ],
-  "updatedAt": "2026-12-07T22:13:00+08:00",
+  "updatedAt": "2026-12-07T22:18:07+08:00",
   "metaNotes": [],
   "weeks": [
     {
@@ -1520,7 +1521,7 @@
       "weekLabel": "第 14 週",
       "title": "圓面積公式與複合圓面積（11/30～12/04）",
       "schedule": "第七單元「圓面積與扇形面積」活動一：圓面積",
-      "goals": "用方格紙估算圓面積、透過切割拼湊成長方形理解圓面積公式（半徑 × 半徑 × 3.14）、正方形內最大圓與剩餘面積、同心圓環面積、由圓周長反推圓面積及複合圓形面積。",
+      "goals": "用方格紙估算圓面積、透過切割拼湊成長方形理解圓面積公式（半徑 × 半徑 × 3.14）、正方形內最大圓與剩餘面積、同心圓環面積、由圓周長反推圓面積及複合圓形面積。\n【進階深化】周長相等時圓與正方形的面積比較、圓環面積迷思診斷、兩圓半徑／直徑比與面積比的關係、圓內接最大正方形面積（對角線法）、等積異形轉換、最大公因數裁切圓盤剩餘面積，以及結合速率、比與比值的進階跨單元素養應用（本補充題完全不重複於既有第十四週基礎試題）。",
       "sections": [
         {
           "id": "w14_sec1",
@@ -1540,6 +1541,27 @@
           "id": "w14_sec3",
           "label": "參",
           "title": "應用題",
+          "scoreInfo": "",
+          "defaultType": "applied"
+        },
+        {
+          "id": "w14_sec4",
+          "label": "肆",
+          "title": "是非題（進階）",
+          "scoreInfo": "",
+          "defaultType": "true_false"
+        },
+        {
+          "id": "w14_sec5",
+          "label": "伍",
+          "title": "選擇題（進階）",
+          "scoreInfo": "",
+          "defaultType": "choice"
+        },
+        {
+          "id": "w14_sec6",
+          "label": "陸",
+          "title": "應用題（進階）",
           "scoreInfo": "",
           "defaultType": "applied"
         }
@@ -1645,7 +1667,7 @@
         {
           "id": "math_w14_q5",
           "number": 5,
-          "displayNumber": "7",
+          "displayNumber": "5",
           "sourceNumber": 7,
           "sectionId": "w14_sec2",
           "contextId": null,
@@ -1688,7 +1710,7 @@
         {
           "id": "math_w14_q6",
           "number": 6,
-          "displayNumber": "10",
+          "displayNumber": "6",
           "sourceNumber": 10,
           "sectionId": "w14_sec2",
           "contextId": null,
@@ -1741,7 +1763,7 @@
         {
           "id": "math_w14_q7",
           "number": 7,
-          "displayNumber": "11",
+          "displayNumber": "7",
           "sourceNumber": 11,
           "sectionId": "w14_sec3",
           "contextId": null,
@@ -1788,7 +1810,7 @@
         {
           "id": "math_w14_q8",
           "number": 8,
-          "displayNumber": "12",
+          "displayNumber": "8",
           "sourceNumber": 12,
           "sectionId": "w14_sec3",
           "contextId": null,
@@ -1836,7 +1858,7 @@
         {
           "id": "math_w14_q9",
           "number": 9,
-          "displayNumber": "13",
+          "displayNumber": "9",
           "sourceNumber": 13,
           "sectionId": "w14_sec3",
           "contextId": null,
@@ -1874,7 +1896,7 @@
         {
           "id": "math_w14_q10",
           "number": 10,
-          "displayNumber": "14",
+          "displayNumber": "10",
           "sourceNumber": 14,
           "sectionId": "w14_sec3",
           "contextId": null,
@@ -1913,7 +1935,7 @@
         {
           "id": "math_w14_q11",
           "number": 11,
-          "displayNumber": "15",
+          "displayNumber": "11",
           "sourceNumber": 15,
           "sectionId": "w14_sec3",
           "contextId": null,
@@ -1956,47 +1978,13 @@
           ],
           "explanation": "大圓廣場面積 = 10 × 10 × 3.14 = 314 (平方公尺)。\n每個小圓花圃半徑 = 10 ÷ 2 = 5 (公尺)；1 個小圓面積 = 5 × 5 × 3.14 = 78.5 (平方公尺)；2 個小圓總面積 = 78.5 × 2 = 157 (平方公尺)。\n剩餘灰色草皮面積 = 314 - 157 = 157 (平方公尺)。",
           "rubric": []
-        }
-      ]
-    },
-    {
-      "weekNumber": 14,
-      "weekKey": "14-adv",
-      "weekLabel": "第 14 週（進階）",
-      "title": "圓面積高階思考與跨單元應用（11/30～12/04）",
-      "schedule": "第七單元「圓面積與扇形面積」活動一：圓面積（進階深化）",
-      "goals": "周長相等時圓與正方形的面積比較、圓環面積迷思診斷、兩圓半徑／直徑比與面積比的關係、圓內接最大正方形面積（對角線法）、等積異形轉換、最大公因數裁切圓盤剩餘面積，以及結合速率、比與比值的進階跨單元素養應用（本補充題完全不重複於既有第十四週基礎試題）。",
-      "sections": [
-        {
-          "id": "w14_adv_sec1",
-          "label": "壹",
-          "title": "是非題",
-          "scoreInfo": "",
-          "defaultType": "true_false"
         },
         {
-          "id": "w14_adv_sec2",
-          "label": "貳",
-          "title": "選擇題",
-          "scoreInfo": "",
-          "defaultType": "choice"
-        },
-        {
-          "id": "w14_adv_sec3",
-          "label": "參",
-          "title": "應用題",
-          "scoreInfo": "",
-          "defaultType": "applied"
-        }
-      ],
-      "contexts": [],
-      "questions": [
-        {
-          "id": "math_w14_adv_q1",
-          "number": 1,
-          "displayNumber": "1",
+          "id": "math_w14_q12",
+          "number": 12,
+          "displayNumber": "12",
           "sourceNumber": 1,
-          "sectionId": "w14_adv_sec1",
+          "sectionId": "w14_sec4",
           "contextId": null,
           "type": "true_false",
           "points": null,
@@ -2016,11 +2004,11 @@
           "rubric": []
         },
         {
-          "id": "math_w14_adv_q2",
-          "number": 2,
-          "displayNumber": "2",
+          "id": "math_w14_q13",
+          "number": 13,
+          "displayNumber": "13",
           "sourceNumber": 2,
-          "sectionId": "w14_adv_sec1",
+          "sectionId": "w14_sec4",
           "contextId": null,
           "type": "true_false",
           "points": null,
@@ -2040,11 +2028,11 @@
           "rubric": []
         },
         {
-          "id": "math_w14_adv_q3",
-          "number": 3,
-          "displayNumber": "3",
+          "id": "math_w14_q14",
+          "number": 14,
+          "displayNumber": "14",
           "sourceNumber": 3,
-          "sectionId": "w14_adv_sec1",
+          "sectionId": "w14_sec4",
           "contextId": null,
           "type": "true_false",
           "points": null,
@@ -2064,11 +2052,11 @@
           "rubric": []
         },
         {
-          "id": "math_w14_adv_q4",
-          "number": 4,
-          "displayNumber": "4",
+          "id": "math_w14_q15",
+          "number": 15,
+          "displayNumber": "15",
           "sourceNumber": 4,
-          "sectionId": "w14_adv_sec1",
+          "sectionId": "w14_sec4",
           "contextId": null,
           "type": "true_false",
           "points": null,
@@ -2088,11 +2076,11 @@
           "rubric": []
         },
         {
-          "id": "math_w14_adv_q5",
-          "number": 5,
-          "displayNumber": "5",
+          "id": "math_w14_q16",
+          "number": 16,
+          "displayNumber": "16",
           "sourceNumber": 5,
-          "sectionId": "w14_adv_sec1",
+          "sectionId": "w14_sec4",
           "contextId": null,
           "type": "true_false",
           "points": null,
@@ -2112,11 +2100,11 @@
           "rubric": []
         },
         {
-          "id": "math_w14_adv_q6",
-          "number": 6,
-          "displayNumber": "6",
+          "id": "math_w14_q17",
+          "number": 17,
+          "displayNumber": "17",
           "sourceNumber": 6,
-          "sectionId": "w14_adv_sec2",
+          "sectionId": "w14_sec5",
           "contextId": null,
           "type": "choice",
           "points": null,
@@ -2129,7 +2117,7 @@
           "stancePrompt": "",
           "figures": [
             {
-              "id": "w14_adv_fig1",
+              "id": "w14_fig5",
               "caption": "第14週（進階） 第6題：12 吋晶圓與 8 吋晶圓面積差",
               "src": "assets/images/math/w14_adv_q6.png",
               "driveUrl": "",
@@ -2165,11 +2153,11 @@
           "rubric": []
         },
         {
-          "id": "math_w14_adv_q7",
-          "number": 7,
-          "displayNumber": "7",
+          "id": "math_w14_q18",
+          "number": 18,
+          "displayNumber": "18",
           "sourceNumber": 7,
-          "sectionId": "w14_adv_sec2",
+          "sectionId": "w14_sec5",
           "contextId": null,
           "type": "choice",
           "points": null,
@@ -2210,11 +2198,11 @@
           "rubric": []
         },
         {
-          "id": "math_w14_adv_q8",
-          "number": 8,
-          "displayNumber": "8",
+          "id": "math_w14_q19",
+          "number": 19,
+          "displayNumber": "19",
           "sourceNumber": 8,
-          "sectionId": "w14_adv_sec2",
+          "sectionId": "w14_sec5",
           "contextId": null,
           "type": "choice",
           "points": null,
@@ -2227,7 +2215,7 @@
           "stancePrompt": "",
           "figures": [
             {
-              "id": "w14_adv_fig2",
+              "id": "w14_fig6",
               "caption": "第14週（進階） 第8題：圓內接最大正方形與剩餘草皮面積",
               "src": "assets/images/math/w14_adv_q8.png",
               "driveUrl": "",
@@ -2263,11 +2251,11 @@
           "rubric": []
         },
         {
-          "id": "math_w14_adv_q9",
-          "number": 9,
-          "displayNumber": "9",
+          "id": "math_w14_q20",
+          "number": 20,
+          "displayNumber": "20",
           "sourceNumber": 9,
-          "sectionId": "w14_adv_sec2",
+          "sectionId": "w14_sec5",
           "contextId": null,
           "type": "choice",
           "points": null,
@@ -2307,11 +2295,11 @@
           "rubric": []
         },
         {
-          "id": "math_w14_adv_q10",
-          "number": 10,
-          "displayNumber": "10",
+          "id": "math_w14_q21",
+          "number": 21,
+          "displayNumber": "21",
           "sourceNumber": 10,
-          "sectionId": "w14_adv_sec2",
+          "sectionId": "w14_sec5",
           "contextId": null,
           "type": "choice",
           "points": null,
@@ -2324,7 +2312,7 @@
           "stancePrompt": "",
           "figures": [
             {
-              "id": "w14_adv_fig3",
+              "id": "w14_fig7",
               "caption": "第14週（進階） 第10題：潛盾隧道混凝土環片斷面",
               "src": "assets/images/math/w14_adv_q10.png",
               "driveUrl": "",
@@ -2358,11 +2346,11 @@
           "rubric": []
         },
         {
-          "id": "math_w14_adv_q11",
-          "number": 11,
-          "displayNumber": "11",
+          "id": "math_w14_q22",
+          "number": 22,
+          "displayNumber": "22",
           "sourceNumber": 11,
-          "sectionId": "w14_adv_sec3",
+          "sectionId": "w14_sec6",
           "contextId": null,
           "type": "applied",
           "points": null,
@@ -2397,11 +2385,11 @@
           "rubric": []
         },
         {
-          "id": "math_w14_adv_q12",
-          "number": 12,
-          "displayNumber": "12",
+          "id": "math_w14_q23",
+          "number": 23,
+          "displayNumber": "23",
           "sourceNumber": 12,
-          "sectionId": "w14_adv_sec3",
+          "sectionId": "w14_sec6",
           "contextId": null,
           "type": "applied",
           "points": null,
@@ -2425,7 +2413,7 @@
           "stancePrompt": "",
           "figures": [
             {
-              "id": "w14_adv_fig4",
+              "id": "w14_fig8",
               "caption": "第14週（進階） 第12題：市民噴水池步道",
               "src": "assets/images/math/w14_adv_q12.png",
               "driveUrl": "",
@@ -2444,11 +2432,11 @@
           "rubric": []
         },
         {
-          "id": "math_w14_adv_q13",
-          "number": 13,
-          "displayNumber": "13",
+          "id": "math_w14_q24",
+          "number": 24,
+          "displayNumber": "24",
           "sourceNumber": 13,
-          "sectionId": "w14_adv_sec3",
+          "sectionId": "w14_sec6",
           "contextId": null,
           "type": "applied",
           "points": null,
@@ -2472,7 +2460,7 @@
           "stancePrompt": "",
           "figures": [
             {
-              "id": "w14_adv_fig5",
+              "id": "w14_fig9",
               "caption": "第14週（進階） 第13題：太極造型生態水池",
               "src": "assets/images/math/w14_adv_q13.png",
               "driveUrl": "",
@@ -2490,11 +2478,11 @@
           "rubric": []
         },
         {
-          "id": "math_w14_adv_q14",
-          "number": 14,
-          "displayNumber": "14",
+          "id": "math_w14_q25",
+          "number": 25,
+          "displayNumber": "25",
           "sourceNumber": 14,
-          "sectionId": "w14_adv_sec3",
+          "sectionId": "w14_sec6",
           "contextId": null,
           "type": "applied",
           "points": null,
@@ -2529,11 +2517,11 @@
           "rubric": []
         },
         {
-          "id": "math_w14_adv_q15",
-          "number": 15,
-          "displayNumber": "15",
+          "id": "math_w14_q26",
+          "number": 26,
+          "displayNumber": "26",
           "sourceNumber": 15,
-          "sectionId": "w14_adv_sec3",
+          "sectionId": "w14_sec6",
           "contextId": null,
           "type": "applied",
           "points": null,
@@ -2572,30 +2560,51 @@
     },
     {
       "weekNumber": 15,
-      "weekKey": "15-adv",
-      "weekLabel": "第 15 週（進階）",
-      "title": "扇形面積高階推理與複合幾何應用（12/07～12/11）",
-      "schedule": "第七單元「圓面積與扇形面積」活動二：扇形面積（進階深化）",
-      "goals": "扇形半徑與圓心角複合變因分析、多邊形內角和與扇形面積合併（三角形 180° 與四邊形 360°）、由扇形弧長或周長反推扇形面積、比與比值結合扇形面積、等腰直角三角形與 45° 扇形複合面積、正三角形障礙物雙重轉角拴繩面積（本補充題完全不重複於既有第十五週基礎試題）。",
+      "weekKey": "15",
+      "weekLabel": "第 15 週",
+      "title": "扇形面積與複合扇形面積（12/07～12/11）",
+      "schedule": "第七單元「圓面積與扇形面積」活動二：扇形面積",
+      "goals": "計算 1/2 圓、1/4 圓、1/3 圓、1/6 圓、3/4 圓及任意圓心角扇形的面積、扇形環帶面積、正方形與扇形組合/重疊（葉片與死角）之複合面積、障礙物拴繩活動範圍面積。\n【進階深化】扇形半徑與圓心角複合變因分析、多邊形內角和與扇形面積合併（三角形 180° 與四邊形 360°）、由扇形弧長或周長反推扇形面積、比與比值結合扇形面積、等腰直角三角形與 45° 扇形複合面積、正三角形障礙物雙重轉角拴繩面積（本補充題完全不重複於既有第十五週基礎試題）。",
       "sections": [
         {
-          "id": "w15_adv_sec1",
+          "id": "w15_sec1",
           "label": "壹",
           "title": "是非題",
           "scoreInfo": "",
           "defaultType": "true_false"
         },
         {
-          "id": "w15_adv_sec2",
+          "id": "w15_sec2",
           "label": "貳",
           "title": "選擇題",
           "scoreInfo": "",
           "defaultType": "choice"
         },
         {
-          "id": "w15_adv_sec3",
+          "id": "w15_sec3",
           "label": "參",
           "title": "應用題",
+          "scoreInfo": "",
+          "defaultType": "applied"
+        },
+        {
+          "id": "w15_sec4",
+          "label": "肆",
+          "title": "是非題（進階）",
+          "scoreInfo": "",
+          "defaultType": "true_false"
+        },
+        {
+          "id": "w15_sec5",
+          "label": "伍",
+          "title": "選擇題（進階）",
+          "scoreInfo": "",
+          "defaultType": "choice"
+        },
+        {
+          "id": "w15_sec6",
+          "label": "陸",
+          "title": "應用題（進階）",
           "scoreInfo": "",
           "defaultType": "applied"
         }
@@ -2603,11 +2612,424 @@
       "contexts": [],
       "questions": [
         {
-          "id": "math_w15_adv_q1",
+          "id": "math_w15_q1",
           "number": 1,
           "displayNumber": "1",
+          "sourceNumber": 2,
+          "sectionId": "w15_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "扇形大小比較",
+          "prompt": "當兩個扇形的半徑都相等時，圓心角越大的扇形，面積就越大。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "半徑相同代表所在的原圓面積相同，圓心角佔全圓的比例越大，扇形面積就越大。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_q2",
+          "number": 2,
+          "displayNumber": "2",
+          "sourceNumber": 3,
+          "sectionId": "w15_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "倍數迷思判斷",
+          "prompt": "一個半徑 6 公分、圓心角 60 度的扇形面積是 18.84 平方公分；如果半徑保持 6 公分不變，只把圓心角放大 2 倍變成 120 度，它的面積會變成原來的 4 倍。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "半徑不變時，圓心角變成原來的 2 倍，扇形面積只會變成原來的 2 倍（即 18.84 × 2 = 37.68 平方公分）。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_q3",
+          "number": 3,
+          "displayNumber": "3",
+          "sourceNumber": 4,
+          "sectionId": "w15_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "生活鐘面比例",
+          "prompt": "時鐘的分針從數字 12 順時針走到數字 3，旋轉的角度是 90 度，掃過的鐘面面積佔整個圓形鐘面的 1/4。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "從 12 走到 3 經過 15 分鐘（3 大格），旋轉 360 × (15 ÷ 60) = 90 度，佔整個鐘面面積的 1/4。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_q4",
+          "number": 4,
+          "displayNumber": "4",
+          "sourceNumber": 5,
+          "sectionId": "w15_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "複合面積概念",
+          "prompt": "半徑 10 公分的 1/2 圓扇形面積，和直徑 10 公分的完整圓面積一樣大。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "半徑 10 公分的 1/2 圓面積 = 10 × 10 × 3.14 ÷ 2 = 157 (平方公分)；直徑 10 公分（半徑 5 公分）的完整圓面積 = 5 × 5 × 3.14 = 78.5 (平方公分)，兩者不相等。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_q5",
+          "number": 5,
+          "displayNumber": "5",
+          "sourceNumber": 7,
+          "sectionId": "w15_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "交通安全必要情境：大貨車右轉「內輪差」危險扇形環帶",
+          "prompt": "根據交通部公路局與168 交通安全入口網宣導，大貨車轉彎的內輪差可達 3.5～4.5 公尺。某輛大貨車在路口右轉 90 度時，前輪外側轉彎半徑為 8 公尺、後輪內側轉彎半徑為 4 公尺（內輪差為 4 公尺，如下圖斜線區域）。請問騎士與行人必須避開的這塊「內輪差危險區域」面積是多少平方公尺？（圓周率以 3.14 計算）",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w15_fig1",
+              "caption": "第15週 第7題：大貨車右轉「內輪差」危險扇形環帶",
+              "src": "assets/images/math/w15_q7.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "12.56 平方公尺"
+            },
+            {
+              "key": "B",
+              "text": "37.68 平方公尺"
+            },
+            {
+              "key": "C",
+              "text": "50.24 平方公尺"
+            },
+            {
+              "key": "D",
+              "text": "150.72 平方公尺"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [
+            "前輪 90 度大扇形面積 = 8 × 8 × 3.14 × (1/4) = 50.24 (平方公尺)。",
+            "後輪 90 度小扇形面積 = 4 × 4 × 3.14 × (1/4) = 12.56 (平方公尺)。",
+            "內輪差危險區面積 = 50.24 - 12.56 = 37.68 (平方公尺)（亦可簡算：(64 - 16) × 3.14 ÷ 4 = 12 × 3.14 = 37.68）。"
+          ],
+          "explanation": "前輪 90 度大扇形面積 = 8 × 8 × 3.14 × (1/4) = 50.24 (平方公尺)。\n後輪 90 度小扇形面積 = 4 × 4 × 3.14 × (1/4) = 12.56 (平方公尺)。\n內輪差危險區面積 = 50.24 - 12.56 = 37.68 (平方公尺)（亦可簡算：(64 - 16) × 3.14 ÷ 4 = 12 × 3.14 = 37.68）。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_q6",
+          "number": 6,
+          "displayNumber": "6",
+          "sourceNumber": 8,
+          "sectionId": "w15_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "節慶時事：2026 新北歡樂耶誕城扇形光雕投影區",
+          "prompt": "在2026 新北歡樂耶誕城主燈區活動現場，主辦單位在廣場規劃了一座半徑 12 公尺、圓心角 150 度的扇形光雕投影觀眾區。請問這塊扇形觀眾區的地面面積是多少平方公尺？（圓周率以 3.14 計算）",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "31.4 平方公尺"
+            },
+            {
+              "key": "B",
+              "text": "150.72 平方公尺"
+            },
+            {
+              "key": "C",
+              "text": "188.4 平方公尺"
+            },
+            {
+              "key": "D",
+              "text": "452.16 平方公尺"
+            }
+          ],
+          "answer": "C",
+          "answerText": "",
+          "steps": [
+            "圓心角 150 度佔全圓比例 = 150 ÷ 360 = 5/12。",
+            "扇形面積 = 12 × 12 × 3.14 × (5/12) = 144 × 3.14 × (5/12) = 60 × 3.14 = 188.4 (平方公尺)。"
+          ],
+          "explanation": "圓心角 150 度佔全圓比例 = 150 ÷ 360 = 5/12。\n扇形面積 = 12 × 12 × 3.14 × (5/12) = 144 × 3.14 × (5/12) = 60 × 3.14 = 188.4 (平方公尺)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_q7",
+          "number": 7,
+          "displayNumber": "7",
+          "sourceNumber": 11,
+          "sectionId": "w15_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "時鐘掃過面積：學校大時鐘分針 45 分鐘掃過區域",
+          "prompt": "學校穿堂的大時鐘分針長度（半徑）為 20 公分。從上午 10:00 走到 10:45（共經過 45 分鐘，圓周率以 3.14 計算）：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "分針旋轉了多少度？佔整個圓的幾分之幾？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "分針在鐘面上掃過的扇形面積是多少平方公分？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 270 度；佔整個圓的 3/4\n(2) 942 平方公分",
+          "steps": [
+            "45 分鐘佔 1 小時（60 分鐘）的 45 ÷ 60 = 3/4，旋轉角度 = 360 × (3/4) = 270 (度)。",
+            "掃過扇形面積 = 20 × 20 × 3.14 × (3/4) = 400 × 3.14 × (3/4) = 300 × 3.14 = 942 (平方公分)。"
+          ],
+          "explanation": "45 分鐘佔 1 小時（60 分鐘）的 45 ÷ 60 = 3/4，旋轉角度 = 360 × (3/4) = 270 (度)。\n掃過扇形面積 = 20 × 20 × 3.14 × (3/4) = 400 × 3.14 × (3/4) = 300 × 3.14 = 942 (平方公分)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_q8",
+          "number": 8,
+          "displayNumber": "8",
+          "sourceNumber": 12,
+          "sectionId": "w15_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "智慧家居情境：圓形掃地機器人牆角清掃死角",
+          "prompt": "一台半徑 10 公分的圓形智慧掃地機器人在室內清掃，當它緊貼互相垂直的兩面牆角轉彎時，在牆角邊長 10 公分的正方形角落中，機器人無法碰觸到的灰色區域即為「清掃死角」（如下圖示意圖，圓周率以 3.14 計算）：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "在邊長 10 公分的正方形角落內，掃地機器人圓形機身能碰觸到的區域是幾分之幾圓？面積是多少平方公分？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "無法清掃到的灰色「清掃死角」面積是多少平方公分？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w15_fig2",
+              "caption": "第15週 第12題：圓形掃地機器人牆角清掃死角",
+              "src": "assets/images/math/w15_q12.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 1/4 圓；面積為 78.5 平方公分\n(2) 21.5 平方公分",
+          "steps": [
+            "正方形角落面積 = 10 × 10 = 100 (平方公分)。",
+            "機身覆蓋的 1/4 圓扇形面積 = 10 × 10 × 3.14 × (1/4) = 78.5 (平方公分)。",
+            "灰色清掃死角面積 = 100 - 78.5 = 21.5 (平方公分)。"
+          ],
+          "explanation": "正方形角落面積 = 10 × 10 = 100 (平方公分)。\n機身覆蓋的 1/4 圓扇形面積 = 10 × 10 × 3.14 × (1/4) = 78.5 (平方公分)。\n灰色清掃死角面積 = 100 - 78.5 = 21.5 (平方公分)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_q9",
+          "number": 9,
+          "displayNumber": "9",
+          "sourceNumber": 13,
+          "sectionId": "w15_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "航太通訊時事：低軌衛星地面接收站扇形通聯區",
+          "prompt": "國家太空中心積極發展自主低軌通訊衛星。某地面接收站天線的理論最大通訊半徑為 12 公里，但因東側有高山地形阻擋，僅能在圓心角 240 度的無遮蔽扇形空域內進行穩定通聯（圓周率以 3.14 計算）：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "若無山脈阻擋，原本完整圓形的通訊覆蓋面積是多少平方公里？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "實際受山勢影響後，這塊圓心角 240 度的有效通訊扇形面積是多少平方公里？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 452.16 平方公里\n(2) 301.44 平方公里",
+          "steps": [
+            "完整圓形面積 = 12 × 12 × 3.14 = 452.16 (平方公里)。",
+            "240 度佔全圓比例 = 240 ÷ 360 = 2/3。",
+            "有效通訊扇形面積 = 452.16 × (2/3) = 301.44 (平方公里)。"
+          ],
+          "explanation": "完整圓形面積 = 12 × 12 × 3.14 = 452.16 (平方公里)。\n240 度佔全圓比例 = 240 ÷ 360 = 2/3。\n有效通訊扇形面積 = 452.16 × (2/3) = 301.44 (平方公里)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_q10",
+          "number": 10,
+          "displayNumber": "10",
+          "sourceNumber": 14,
+          "sectionId": "w15_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "生態農場情境：長方形羊舍牆角拴繩活動範圍",
+          "prompt": "休閒農場有一座長 8 公尺、寬 6 公尺的長方形羊舍圍欄，主人用一條長 10 公尺的繩子將小羊拴在羊舍外側的直角頂點 A 處（羊無法進入圍欄內部，如下圖示意圖，圓周率以 3.14 計算）：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "請說明小羊能走動的範圍是由哪三個不同半徑的扇形組合而成的？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "小羊在草地上能自由吃草的最大總面積是多少平方公尺？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w15_fig3",
+              "caption": "第15週 第14題：長方形羊舍牆角拴繩活動範圍",
+              "src": "assets/images/math/w15_q14.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 由半徑 10 公尺的 3/4 圓（270 度）、半徑 2 公尺的 1/4 圓（90 度）以及半徑 4 公尺的 1/4 圓（90 度）這三個扇形組合而成。\n(2) 251.2 平方公尺",
+          "steps": [
+            "主活動區（半徑 10m、270 度）：10 × 10 × 3.14 × (3/4) = 235.5 (平方公尺)。",
+            "長邊轉角區（剩餘繩長 10 - 8 = 2m、90 度）：2 × 2 × 3.14 × (1/4) = 3.14 (平方公尺)。",
+            "寬邊轉角區（剩餘繩長 10 - 6 = 4m、90 度）：4 × 4 × 3.14 × (1/4) = 12.56 (平方公尺)。",
+            "最大總活動面積 = 235.5 + 3.14 + 12.56 = 251.2 (平方公尺)。"
+          ],
+          "explanation": "主活動區（半徑 10m、270 度）：10 × 10 × 3.14 × (3/4) = 235.5 (平方公尺)。\n長邊轉角區（剩餘繩長 10 - 8 = 2m、90 度）：2 × 2 × 3.14 × (1/4) = 3.14 (平方公尺)。\n寬邊轉角區（剩餘繩長 10 - 6 = 4m、90 度）：4 × 4 × 3.14 × (1/4) = 12.56 (平方公尺)。\n最大總活動面積 = 235.5 + 3.14 + 12.56 = 251.2 (平方公尺)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_q11",
+          "number": 11,
+          "displayNumber": "11",
+          "sourceNumber": 15,
+          "sectionId": "w15_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "公共藝術情境：扇形彩虹光影拱門環帶面積",
+          "prompt": "公園藝術節打造了一座扇形彩虹光影地景拱門，外圓半徑 9 公尺、內圓半徑 6 公尺、圓心角為 120 度（如下圖灰色扇形環帶示意圖，圓周率以 3.14 計算）：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "外側半徑 9 公尺、圓心角 120 度的大扇形面積是多少平方公尺？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "扣除內側半徑 6 公尺的空白小扇形後，這片灰色扇形彩虹拱門地景的實際面積是多少平方公尺？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w15_fig4",
+              "caption": "第15週 第15題：扇形彩虹光影拱門環帶面積",
+              "src": "assets/images/math/w15_q15.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 84.78 平方公尺\n(2) 47.1 平方公尺",
+          "steps": [
+            "120 度佔全圓比例 = 120 ÷ 360 = 1/3。",
+            "外側大扇形面積 = 9 × 9 × 3.14 × (1/3) = 27 × 3.14 = 84.78 (平方公尺)。",
+            "內側小扇形面積 = 6 × 6 × 3.14 × (1/3) = 12 × 3.14 = 37.68 (平方公尺)。",
+            "灰色扇形環帶面積 = 84.78 - 37.68 = 47.1 (平方公尺)。"
+          ],
+          "explanation": "120 度佔全圓比例 = 120 ÷ 360 = 1/3。\n外側大扇形面積 = 9 × 9 × 3.14 × (1/3) = 27 × 3.14 = 84.78 (平方公尺)。\n內側小扇形面積 = 6 × 6 × 3.14 × (1/3) = 12 × 3.14 = 37.68 (平方公尺)。\n灰色扇形環帶面積 = 84.78 - 37.68 = 47.1 (平方公尺)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_q12",
+          "number": 12,
+          "displayNumber": "12",
           "sourceNumber": 1,
-          "sectionId": "w15_adv_sec1",
+          "sectionId": "w15_sec4",
           "contextId": null,
           "type": "true_false",
           "points": null,
@@ -2627,11 +3049,11 @@
           "rubric": []
         },
         {
-          "id": "math_w15_adv_q2",
-          "number": 2,
-          "displayNumber": "2",
+          "id": "math_w15_q13",
+          "number": 13,
+          "displayNumber": "13",
           "sourceNumber": 2,
-          "sectionId": "w15_adv_sec1",
+          "sectionId": "w15_sec4",
           "contextId": null,
           "type": "true_false",
           "points": null,
@@ -2651,11 +3073,11 @@
           "rubric": []
         },
         {
-          "id": "math_w15_adv_q3",
-          "number": 3,
-          "displayNumber": "3",
+          "id": "math_w15_q14",
+          "number": 14,
+          "displayNumber": "14",
           "sourceNumber": 3,
-          "sectionId": "w15_adv_sec1",
+          "sectionId": "w15_sec4",
           "contextId": null,
           "type": "true_false",
           "points": null,
@@ -2675,11 +3097,11 @@
           "rubric": []
         },
         {
-          "id": "math_w15_adv_q4",
-          "number": 4,
-          "displayNumber": "4",
+          "id": "math_w15_q15",
+          "number": 15,
+          "displayNumber": "15",
           "sourceNumber": 4,
-          "sectionId": "w15_adv_sec1",
+          "sectionId": "w15_sec4",
           "contextId": null,
           "type": "true_false",
           "points": null,
@@ -2699,11 +3121,11 @@
           "rubric": []
         },
         {
-          "id": "math_w15_adv_q5",
-          "number": 5,
-          "displayNumber": "5",
+          "id": "math_w15_q16",
+          "number": 16,
+          "displayNumber": "16",
           "sourceNumber": 5,
-          "sectionId": "w15_adv_sec1",
+          "sectionId": "w15_sec4",
           "contextId": null,
           "type": "true_false",
           "points": null,
@@ -2723,11 +3145,11 @@
           "rubric": []
         },
         {
-          "id": "math_w15_adv_q6",
-          "number": 6,
-          "displayNumber": "6",
+          "id": "math_w15_q17",
+          "number": 17,
+          "displayNumber": "17",
           "sourceNumber": 6,
-          "sectionId": "w15_adv_sec2",
+          "sectionId": "w15_sec5",
           "contextId": null,
           "type": "choice",
           "points": null,
@@ -2768,11 +3190,11 @@
           "rubric": []
         },
         {
-          "id": "math_w15_adv_q7",
-          "number": 7,
-          "displayNumber": "7",
+          "id": "math_w15_q18",
+          "number": 18,
+          "displayNumber": "18",
           "sourceNumber": 7,
-          "sectionId": "w15_adv_sec2",
+          "sectionId": "w15_sec5",
           "contextId": null,
           "type": "choice",
           "points": null,
@@ -2785,7 +3207,7 @@
           "stancePrompt": "",
           "figures": [
             {
-              "id": "w15_adv_fig1",
+              "id": "w15_fig5",
               "caption": "第15週（進階） 第7題：三角形頂點扇形花圃",
               "src": "assets/images/math/w15_adv_q7.png",
               "driveUrl": "",
@@ -2820,11 +3242,11 @@
           "rubric": []
         },
         {
-          "id": "math_w15_adv_q8",
-          "number": 8,
-          "displayNumber": "8",
+          "id": "math_w15_q19",
+          "number": 19,
+          "displayNumber": "19",
           "sourceNumber": 8,
-          "sectionId": "w15_adv_sec2",
+          "sectionId": "w15_sec5",
           "contextId": null,
           "type": "choice",
           "points": null,
@@ -2837,7 +3259,7 @@
           "stancePrompt": "",
           "figures": [
             {
-              "id": "w15_adv_fig2",
+              "id": "w15_fig6",
               "caption": "第15週（進階） 第8題：半圓內雙小半圓拱門圖案",
               "src": "assets/images/math/w15_adv_q8.png",
               "driveUrl": "",
@@ -2873,11 +3295,11 @@
           "rubric": []
         },
         {
-          "id": "math_w15_adv_q9",
-          "number": 9,
-          "displayNumber": "9",
+          "id": "math_w15_q20",
+          "number": 20,
+          "displayNumber": "20",
           "sourceNumber": 9,
-          "sectionId": "w15_adv_sec2",
+          "sectionId": "w15_sec5",
           "contextId": null,
           "type": "choice",
           "points": null,
@@ -2918,11 +3340,11 @@
           "rubric": []
         },
         {
-          "id": "math_w15_adv_q10",
-          "number": 10,
-          "displayNumber": "10",
+          "id": "math_w15_q21",
+          "number": 21,
+          "displayNumber": "21",
           "sourceNumber": 10,
-          "sectionId": "w15_adv_sec2",
+          "sectionId": "w15_sec5",
           "contextId": null,
           "type": "choice",
           "points": null,
@@ -2962,11 +3384,11 @@
           "rubric": []
         },
         {
-          "id": "math_w15_adv_q11",
-          "number": 11,
-          "displayNumber": "11",
+          "id": "math_w15_q22",
+          "number": 22,
+          "displayNumber": "22",
           "sourceNumber": 11,
-          "sectionId": "w15_adv_sec3",
+          "sectionId": "w15_sec6",
           "contextId": null,
           "type": "applied",
           "points": null,
@@ -2990,7 +3412,7 @@
           "stancePrompt": "",
           "figures": [
             {
-              "id": "w15_adv_fig3",
+              "id": "w15_fig7",
               "caption": "第15週（進階） 第11題：四邊形花台植栽區",
               "src": "assets/images/math/w15_adv_q11.png",
               "driveUrl": "",
@@ -3008,11 +3430,11 @@
           "rubric": []
         },
         {
-          "id": "math_w15_adv_q12",
-          "number": 12,
-          "displayNumber": "12",
+          "id": "math_w15_q23",
+          "number": 23,
+          "displayNumber": "23",
           "sourceNumber": 12,
-          "sectionId": "w15_adv_sec3",
+          "sectionId": "w15_sec6",
           "contextId": null,
           "type": "applied",
           "points": null,
@@ -3036,7 +3458,7 @@
           "stancePrompt": "",
           "figures": [
             {
-              "id": "w15_adv_fig4",
+              "id": "w15_fig8",
               "caption": "第15週（進階） 第12題：等腰直角三角形扣除 45° 扇形",
               "src": "assets/images/math/w15_adv_q12.png",
               "driveUrl": "",
@@ -3055,11 +3477,11 @@
           "rubric": []
         },
         {
-          "id": "math_w15_adv_q13",
-          "number": 13,
-          "displayNumber": "13",
+          "id": "math_w15_q24",
+          "number": 24,
+          "displayNumber": "24",
           "sourceNumber": 13,
-          "sectionId": "w15_adv_sec3",
+          "sectionId": "w15_sec6",
           "contextId": null,
           "type": "applied",
           "points": null,
@@ -3094,11 +3516,11 @@
           "rubric": []
         },
         {
-          "id": "math_w15_adv_q14",
-          "number": 14,
-          "displayNumber": "14",
+          "id": "math_w15_q25",
+          "number": 25,
+          "displayNumber": "25",
           "sourceNumber": 14,
-          "sectionId": "w15_adv_sec3",
+          "sectionId": "w15_sec6",
           "contextId": null,
           "type": "applied",
           "points": null,
@@ -3134,11 +3556,11 @@
           "rubric": []
         },
         {
-          "id": "math_w15_adv_q15",
-          "number": 15,
-          "displayNumber": "15",
+          "id": "math_w15_q26",
+          "number": 26,
+          "displayNumber": "26",
           "sourceNumber": 15,
-          "sectionId": "w15_adv_sec3",
+          "sectionId": "w15_sec6",
           "contextId": null,
           "type": "applied",
           "points": null,
@@ -3162,7 +3584,7 @@
           "stancePrompt": "",
           "figures": [
             {
-              "id": "w15_adv_fig5",
+              "id": "w15_fig9",
               "caption": "第15週（進階） 第15題：正三角形倉庫雙重轉角繞行",
               "src": "assets/images/math/w15_adv_q15.png",
               "driveUrl": "",
