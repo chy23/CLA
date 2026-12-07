@@ -5,9 +5,9 @@
   "subtitle": "本文件為 115 學年度新北市麗園國小六年級數學每週素養試題彙整，內容嚴格對應康軒版教材與課程計畫進度，深度融入真實時事、生活情境與安全必要情境，每週提供 15 題（5 題是非題＋5 題選擇題＋5 題應用題），格式統一為「題目－圖片－答案」，便於教師直接出題、投影教學與列印使用。",
   "sourceFiles": [
     "115學年-1每週時事數學試題.docx",
-    "115學年-1每週時事數學試題_第14週進階.docx"
+    "115學年-1每週時事數學試題_進階補充.docx"
   ],
-  "updatedAt": "2026-12-07T21:58:52+08:00",
+  "updatedAt": "2026-12-07T22:07:22+08:00",
   "metaNotes": [],
   "weeks": [
     {
@@ -2130,9 +2130,9 @@
           "figures": [
             {
               "id": "w14_adv_fig1",
-              "caption": "第十四週進階_第6題_12吋與8吋晶圓尺寸對照圖",
+              "caption": "第14週（進階） 第6題：12 吋晶圓與 8 吋晶圓面積差",
               "src": "assets/images/math/w14_adv_q6.png",
-              "driveUrl": "https://drive.google.com/file/d/1YrqvDqeaSsARosSuNnod7INmLCvwY_YY/view?usp=drivesdk",
+              "driveUrl": "",
               "sourceNote": ""
             }
           ],
@@ -2228,9 +2228,9 @@
           "figures": [
             {
               "id": "w14_adv_fig2",
-              "caption": "第十四週進階_第8題_圓形廣場與內接正方形舞台圖",
+              "caption": "第14週（進階） 第8題：圓內接最大正方形與剩餘草皮面積",
               "src": "assets/images/math/w14_adv_q8.png",
-              "driveUrl": "https://drive.google.com/file/d/1jbHi1MsjBvL9dyHvFTLtmnVwKZhmJyV9/view?usp=drivesdk",
+              "driveUrl": "",
               "sourceNote": ""
             }
           ],
@@ -2325,9 +2325,9 @@
           "figures": [
             {
               "id": "w14_adv_fig3",
-              "caption": "第十四週進階_第10題_潛盾隧道混凝土環片斷面圖",
+              "caption": "第14週（進階） 第10題：潛盾隧道混凝土環片斷面",
               "src": "assets/images/math/w14_adv_q10.png",
-              "driveUrl": "https://drive.google.com/file/d/1nvfve3Bh8wkzaKfP3Kd1HKDPOKjYb1-S/view?usp=drivesdk",
+              "driveUrl": "",
               "sourceNote": ""
             }
           ],
@@ -2426,9 +2426,9 @@
           "figures": [
             {
               "id": "w14_adv_fig4",
-              "caption": "第十四週進階_第12題_噴水池與環形防滑步道圖",
+              "caption": "第14週（進階） 第12題：市民噴水池步道",
               "src": "assets/images/math/w14_adv_q12.png",
-              "driveUrl": "https://drive.google.com/file/d/13mMEnYEks-K1rxESBQdTrmxINaj-5poL/view?usp=drivesdk",
+              "driveUrl": "",
               "sourceNote": ""
             }
           ],
@@ -2473,9 +2473,9 @@
           "figures": [
             {
               "id": "w14_adv_fig5",
-              "caption": "第十四週進階_第13題_太極陰陽生態水池示意圖",
+              "caption": "第14週（進階） 第13題：太極造型生態水池",
               "src": "assets/images/math/w14_adv_q13.png",
-              "driveUrl": "https://drive.google.com/file/d/1dj3IGdKve2kIBVUP9QssgBEozn78azWT/view?usp=drivesdk",
+              "driveUrl": "",
               "sourceNote": ""
             }
           ],
@@ -2566,6 +2566,619 @@
             "太陽能板面積 = 7,850 × (4/5) = 6,280 (平方公尺)。"
           ],
           "explanation": "圓周長 = 分速 × 時間 = 31.4 × 10 = 314 (公尺)。\n直徑 = 314 ÷ 3.14 = 100 (公尺)；半徑 = 100 ÷ 2 = 50 (公尺)。\n總面積 = 50 × 50 × 3.14 = 7,850 (平方公尺)。\n太陽能板面積 = 7,850 × (4/5) = 6,280 (平方公尺)。",
+          "rubric": []
+        }
+      ]
+    },
+    {
+      "weekNumber": 15,
+      "weekKey": "15-adv",
+      "weekLabel": "第 15 週（進階）",
+      "title": "扇形面積高階推理與複合幾何應用（12/07～12/11）",
+      "schedule": "第七單元「圓面積與扇形面積」活動二：扇形面積（進階深化）",
+      "goals": "扇形半徑與圓心角複合變因分析、多邊形內角和與扇形面積合併（三角形 180° 與四邊形 360°）、由扇形弧長或周長反推扇形面積、比與比值結合扇形面積、等腰直角三角形與 45° 扇形複合面積、正三角形障礙物雙重轉角拴繩面積（本補充題完全不重複於既有第十五週基礎試題）。",
+      "sections": [
+        {
+          "id": "w15_adv_sec1",
+          "label": "壹",
+          "title": "是非題",
+          "scoreInfo": "",
+          "defaultType": "true_false"
+        },
+        {
+          "id": "w15_adv_sec2",
+          "label": "貳",
+          "title": "選擇題",
+          "scoreInfo": "",
+          "defaultType": "choice"
+        },
+        {
+          "id": "w15_adv_sec3",
+          "label": "參",
+          "title": "應用題",
+          "scoreInfo": "",
+          "defaultType": "applied"
+        }
+      ],
+      "contexts": [],
+      "questions": [
+        {
+          "id": "math_w15_adv_q1",
+          "number": 1,
+          "displayNumber": "1",
+          "sourceNumber": 1,
+          "sectionId": "w15_adv_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "複合變因迷思",
+          "prompt": "甲扇形的半徑是乙扇形半徑的 2 倍，但甲扇形的圓心角只有乙扇形的 1/2，因此甲扇形的面積一定會和乙扇形一樣大。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "扇形面積與「半徑 × 半徑 × 圓心角」成正比。半徑變為 2 倍時，面積先變為 2 × 2 = 4 倍；圓心角再變為 1/2，最後甲扇形的面積會是乙扇形的 4 × (1/2) = 2 倍，不會一樣大。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_adv_q2",
+          "number": 2,
+          "displayNumber": "2",
+          "sourceNumber": 2,
+          "sectionId": "w15_adv_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "多邊形內角和 ＋ 扇形合併",
+          "prompt": "在一個任意三角形的三個頂點上，分別以 6 公分為半徑，向三角形內部各畫出一個扇形，這三個扇形合起來的總面積剛好等於一個半徑 6 公分的半圓面積。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "任意三角形的三個內角和固定是 180 度，180 ÷ 360 = 1/2，因此三個半徑相同的扇形合起來剛好是 1/2 圓（半圓）。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_adv_q3",
+          "number": 3,
+          "displayNumber": "3",
+          "sourceNumber": 3,
+          "sectionId": "w15_adv_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "弧長與面積正比概念",
+          "prompt": "已知兩個半徑相同的扇形，如果甲扇形的弧長是乙扇形弧長的 3 倍，那麼甲扇形的面積也會是乙扇形面積的 3 倍。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "當兩個扇形的半徑相等時，弧長與面積都跟圓心角成正比，因此弧長為 3 倍代表圓心角為 3 倍，面積也會是 3 倍。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_adv_q4",
+          "number": 4,
+          "displayNumber": "4",
+          "sourceNumber": 4,
+          "sectionId": "w15_adv_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "扇形周長與面積辨析",
+          "prompt": "已知一個圓心角 90 度（1/4 圓）扇形的半徑是 10 公分，若圓周率以 3.14 計算，則這個扇形的「周長」是 35.7 公分，「面積」是 78.5 平方公分。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "1/4 圓弧長 = (10 × 2) × 3.14 ÷ 4 = 15.7 (公分)，扇形周長 = 15.7 + 10 + 10 = 35.7 (公分)；扇形面積 = 10 × 10 × 3.14 ÷ 4 = 78.5 (平方公分)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_adv_q5",
+          "number": 5,
+          "displayNumber": "5",
+          "sourceNumber": 5,
+          "sectionId": "w15_adv_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "農業綠能時事",
+          "prompt": "根據農業部農業綠能知識中心研究，農地上「追日型太陽能板」會隨太陽方位轉動而產生遮蔭。若某座太陽能板轉動時在地面形成一個半徑 4 公尺、圓心角 90 度的扇形遮蔭區，該遮蔭區面積小於 15 平方公尺。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "遮蔭區面積 = 4 × 4 × 3.14 × (90 ÷ 360) = 16 × 3.14 ÷ 4 = 12.56 (平方公尺)，12.56 < 15。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_adv_q6",
+          "number": 6,
+          "displayNumber": "6",
+          "sourceNumber": 6,
+          "sectionId": "w15_adv_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "體育時事：2026 臺北馬拉松終點扇形休息區（由弧長反推面積）",
+          "prompt": "於 2026 年 12 月 20 日開跑的2026 臺北馬拉松，終點設於「臺北田徑場」。主辦單位在廣場旁規劃了一座圓心角 90 度（1/4 圓）的扇形選手休息區，測得該區域外圍圓弧邊長（弧長）剛好是 31.4 公尺。請問這塊扇形休息區的面積是多少平方公尺？（圓周率以 3.14 計算）",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "78.5 平方公尺"
+            },
+            {
+              "key": "B",
+              "text": "157 平方公尺"
+            },
+            {
+              "key": "C",
+              "text": "314 平方公尺"
+            },
+            {
+              "key": "D",
+              "text": "1,256 平方公尺"
+            }
+          ],
+          "answer": "C",
+          "answerText": "",
+          "steps": [
+            "1/4 圓的弧長是 31.4 公尺，代表完整圓周長 = 31.4 × 4 = 125.6 (公尺)。",
+            "圓直徑 = 125.6 ÷ 3.14 = 40 (公尺)，半徑 = 40 ÷ 2 = 20 (公尺)。",
+            "1/4 圓扇形面積 = 20 × 20 × 3.14 ÷ 4 = 314 (平方公尺)。"
+          ],
+          "explanation": "1/4 圓的弧長是 31.4 公尺，代表完整圓周長 = 31.4 × 4 = 125.6 (公尺)。\n圓直徑 = 125.6 ÷ 3.14 = 40 (公尺)，半徑 = 40 ÷ 2 = 20 (公尺)。\n1/4 圓扇形面積 = 20 × 20 × 3.14 ÷ 4 = 314 (平方公尺)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_adv_q7",
+          "number": 7,
+          "displayNumber": "7",
+          "sourceNumber": 7,
+          "sectionId": "w15_adv_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "多邊形內角和合併扇形：三角形頂點扇形花圃",
+          "prompt": "社區公園有一塊邊長分別為 12 公尺、16 公尺、20 公尺的直角三角形草坪，園藝師在三個頂點處各自以 5 公尺為半徑，向草坪內部劃出三個扇形花圃（如下圖灰色區域）。請問這三個灰色扇形花圃合起來的總面積是多少平方公尺？（圓周率以 3.14 計算）",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w15_adv_fig1",
+              "caption": "第15週（進階） 第7題：三角形頂點扇形花圃",
+              "src": "assets/images/math/w15_adv_q7.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "19.625 平方公尺"
+            },
+            {
+              "key": "B",
+              "text": "39.25 平方公尺"
+            },
+            {
+              "key": "C",
+              "text": "78.5 平方公尺"
+            },
+            {
+              "key": "D",
+              "text": "96 平方公尺"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [
+            "三個頂角（圓心角）加起來剛好是三角形的內角和 180 度，因此三個半徑 5 公尺的扇形合起來等於 1 個半徑 5 公尺的半圓（1/2 圓）。",
+            "總面積 = 5 × 5 × 3.14 ÷ 2 = 39.25 (平方公尺)。"
+          ],
+          "explanation": "三個頂角（圓心角）加起來剛好是三角形的內角和 180 度，因此三個半徑 5 公尺的扇形合起來等於 1 個半徑 5 公尺的半圓（1/2 圓）。\n總面積 = 5 × 5 × 3.14 ÷ 2 = 39.25 (平方公尺)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_adv_q8",
+          "number": 8,
+          "displayNumber": "8",
+          "sourceNumber": 8,
+          "sectionId": "w15_adv_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "複合扇形減法：半圓內雙小半圓拱門圖案",
+          "prompt": "景觀設計師在半徑 10 公分的大半圓造型板上，挖掉兩個直徑各為 10 公分的白色小半圓（如下圖灰色區域）。請問剩餘的灰色區域面積是多少平方公分？（圓周率以 3.14 計算）",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w15_adv_fig2",
+              "caption": "第15週（進階） 第8題：半圓內雙小半圓拱門圖案",
+              "src": "assets/images/math/w15_adv_q8.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "39.25 平方公分"
+            },
+            {
+              "key": "B",
+              "text": "78.5 平方公分"
+            },
+            {
+              "key": "C",
+              "text": "157 平方公分"
+            },
+            {
+              "key": "D",
+              "text": "235.5 平方公分"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [
+            "大半圓面積 = 10 × 10 × 3.14 ÷ 2 = 157 (平方公分)。",
+            "兩個直徑 10 公分（半徑 5 公分）的白色小半圓合起來，剛好是一個半徑 5 公分的完整圓，面積 = 5 × 5 × 3.14 = 78.5 (平方公分)。",
+            "灰色區域面積 = 157 - 78.5 = 78.5 (平方公分)。"
+          ],
+          "explanation": "大半圓面積 = 10 × 10 × 3.14 ÷ 2 = 157 (平方公分)。\n兩個直徑 10 公分（半徑 5 公分）的白色小半圓合起來，剛好是一個半徑 5 公分的完整圓，面積 = 5 × 5 × 3.14 = 78.5 (平方公分)。\n灰色區域面積 = 157 - 78.5 = 78.5 (平方公分)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_adv_q9",
+          "number": 9,
+          "displayNumber": "9",
+          "sourceNumber": 9,
+          "sectionId": "w15_adv_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "比與比值 ＋ 扇形面積：兩扇形面積最簡整數比",
+          "prompt": "甲扇形的半徑是 8 公分、圓心角是 90 度；乙扇形的半徑是 6 公分、圓心角是 120 度。請問「甲扇形面積」與「乙扇形面積」的最簡整數比是多少？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "4：3"
+            },
+            {
+              "key": "B",
+              "text": "3：4"
+            },
+            {
+              "key": "C",
+              "text": "16：9"
+            },
+            {
+              "key": "D",
+              "text": "1：1"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [
+            "甲扇形面積 = 8 × 8 × 3.14 × (90 ÷ 360) = 64 × 3.14 × (1/4) = 16 × 3.14。",
+            "乙扇形面積 = 6 × 6 × 3.14 × (120 ÷ 360) = 36 × 3.14 × (1/3) = 12 × 3.14。",
+            "甲面積：乙面積 = 16：12 = 4：3。"
+          ],
+          "explanation": "甲扇形面積 = 8 × 8 × 3.14 × (90 ÷ 360) = 64 × 3.14 × (1/4) = 16 × 3.14。\n乙扇形面積 = 6 × 6 × 3.14 × (120 ÷ 360) = 36 × 3.14 × (1/3) = 12 × 3.14。\n甲面積：乙面積 = 16：12 = 4：3。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_adv_q10",
+          "number": 10,
+          "displayNumber": "10",
+          "sourceNumber": 10,
+          "sectionId": "w15_adv_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "農業綠能時事：追日型太陽能板 135° 扇形遮蔭區",
+          "prompt": "根據農業部農業綠能知識中心資料，農地上架設高 7 公尺的追蹤型太陽能板會隨太陽方位轉動。若某座太陽能板從清晨到正午轉動時，在地面掃出一個半徑 6 公尺、圓心角 135 度的扇形遮蔭區，請問這塊遮蔭區的面積是多少平方公尺？（圓周率以 3.14 計算）",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "14.13 平方公尺"
+            },
+            {
+              "key": "B",
+              "text": "28.26 平方公尺"
+            },
+            {
+              "key": "C",
+              "text": "42.39 平方公尺"
+            },
+            {
+              "key": "D",
+              "text": "56.52 平方公尺"
+            }
+          ],
+          "answer": "C",
+          "answerText": "",
+          "steps": [
+            "圓心角 135 度佔全圓比例 = 135 ÷ 360 = 3/8。",
+            "扇形遮蔭區面積 = 6 × 6 × 3.14 × (3/8) = 36 × 3.14 × 3 ÷ 8 = 13.5 × 3.14 = 42.39 (平方公尺)。"
+          ],
+          "explanation": "圓心角 135 度佔全圓比例 = 135 ÷ 360 = 3/8。\n扇形遮蔭區面積 = 6 × 6 × 3.14 × (3/8) = 36 × 3.14 × 3 ÷ 8 = 13.5 × 3.14 = 42.39 (平方公尺)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_adv_q11",
+          "number": 11,
+          "displayNumber": "11",
+          "sourceNumber": 11,
+          "sectionId": "w15_adv_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "四邊形內角和 360° ＋ 扇形合併：四邊形花台植栽區",
+          "prompt": "社區環保園區有一座任意四邊形的水泥花台，四個內角分別為 80 度、100 度、70 度、110 度。園藝師在四個頂點分別以 4 公尺為半徑，向花台內部劃出四塊扇形植栽區（如下圖灰色區域，圓周率以 3.14 計算）：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "這四個扇形的圓心角合起來一共是多少度？相當於幾個完整圓？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "這四塊灰色扇形植栽區的總面積是多少平方公尺？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w15_adv_fig3",
+              "caption": "第15週（進階） 第11題：四邊形花台植栽區",
+              "src": "assets/images/math/w15_adv_q11.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 360 度；剛好等於 1 個完整圓\n(2) 50.24 平方公尺",
+          "steps": [
+            "四個內角總和 = 80 + 100 + 70 + 110 = 360 (度)，恰好組合成 1 個半徑 4 公尺的完整圓。",
+            "總面積 = 4 × 4 × 3.14 = 50.24 (平方公尺)。"
+          ],
+          "explanation": "四個內角總和 = 80 + 100 + 70 + 110 = 360 (度)，恰好組合成 1 個半徑 4 公尺的完整圓。\n總面積 = 4 × 4 × 3.14 = 50.24 (平方公尺)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_adv_q12",
+          "number": 12,
+          "displayNumber": "12",
+          "sourceNumber": 12,
+          "sectionId": "w15_adv_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "三角形與扇形複合面積：等腰直角三角形扣除 45° 扇形",
+          "prompt": "公園建置一座大型幾何藝術裝置，底邊與高都是 10 公尺的等腰直角三角形內，以左下角 45 度的頂點為圓心、10 公尺為半徑畫出一個空白的 45 度扇形（如下圖示意圖，圓周率以 3.14 計算）：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "這個等腰直角三角形的面積和空白 45 度扇形的面積各是多少平方公尺？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "扣除空白扇形後，右側剩餘的灰色區域面積是多少平方公尺？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w15_adv_fig4",
+              "caption": "第15週（進階） 第12題：等腰直角三角形扣除 45° 扇形",
+              "src": "assets/images/math/w15_adv_q12.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 三角形面積 50 平方公尺；空白扇形面積 39.25 平方公尺\n(2) 10.75 平方公尺",
+          "steps": [
+            "等腰直角三角形面積 = 10 × 10 ÷ 2 = 50 (平方公尺)。",
+            "45 度扇形佔全圓的 45 ÷ 360 = 1/8，面積 = 10 × 10 × 3.14 × (1/8) = 39.25 (平方公尺)。",
+            "灰色剩餘區面積 = 50 - 39.25 = 10.75 (平方公尺)。"
+          ],
+          "explanation": "等腰直角三角形面積 = 10 × 10 ÷ 2 = 50 (平方公尺)。\n45 度扇形佔全圓的 45 ÷ 360 = 1/8，面積 = 10 × 10 × 3.14 × (1/8) = 39.25 (平方公尺)。\n灰色剩餘區面積 = 50 - 39.25 = 10.75 (平方公尺)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_adv_q13",
+          "number": 13,
+          "displayNumber": "13",
+          "sourceNumber": 13,
+          "sectionId": "w15_adv_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "建築美學 ＋ 扇形環帶預算：生命樹圓弧閱讀角",
+          "prompt": "參考桃園市立圖書館新總館「生命樹」的環繞式圓弧空間概念，某校新建「圓弧閱讀角」，規劃為一個圓心角 120 度的扇形環帶地毯區，內圓弧半徑為 3 公尺，外圓弧半徑為 6 公尺（圓周率以 3.14 計算）：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "請問這塊 120 度扇形環帶地毯區的面積是多少平方公尺？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "若鋪設靜音環保地毯每平方公尺施工費為 1,500 元，鋪滿這塊閱讀角總共需要多少元？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 28.26 平方公尺\n(2) 42,390 元",
+          "steps": [
+            "120 度佔全圓的 120 ÷ 360 = 1/3。",
+            "扇形環帶面積 = (6 × 6 - 3 × 3) × 3.14 × (1/3) = (36 - 9) × 3.14 ÷ 3 = 9 × 3.14 = 28.26 (平方公尺)。",
+            "總施工經費 = 28.26 × 1,500 = 42,390 (元)。"
+          ],
+          "explanation": "120 度佔全圓的 120 ÷ 360 = 1/3。\n扇形環帶面積 = (6 × 6 - 3 × 3) × 3.14 × (1/3) = (36 - 9) × 3.14 ÷ 3 = 9 × 3.14 = 28.26 (平方公尺)。\n總施工經費 = 28.26 × 1,500 = 42,390 (元)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_adv_q14",
+          "number": 14,
+          "displayNumber": "14",
+          "sourceNumber": 14,
+          "sectionId": "w15_adv_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "扇形周長反推半徑與面積：鐵絲圍成 1/4 圓扇形",
+          "prompt": "小明用一條長 35.7 公分的鐵絲，剛好圍成一個圓心角 90 度（1/4 圓）的扇形框架（包含 1 條弧長與 2 條半徑，圓周率以 3.14 計算）：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "這個 1/4 圓扇形的半徑是多少公分？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "這個 1/4 圓扇形的面積是多少平方公分？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 10 公分\n(2) 78.5 平方公分",
+          "steps": [
+            "1/4 圓扇形弧長 = 半徑 × 2 × 3.14 ÷ 4 = 半徑 × 1.57。",
+            "扇形周長 = 弧長 + 2 條半徑 = 半徑 × 1.57 + 半徑 × 2 = 半徑 × 3.57。",
+            "半徑 = 35.7 ÷ 3.57 = 10 (公分)。",
+            "扇形面積 = 10 × 10 × 3.14 ÷ 4 = 78.5 (平方公分)。"
+          ],
+          "explanation": "1/4 圓扇形弧長 = 半徑 × 2 × 3.14 ÷ 4 = 半徑 × 1.57。\n扇形周長 = 弧長 + 2 條半徑 = 半徑 × 1.57 + 半徑 × 2 = 半徑 × 3.57。\n半徑 = 35.7 ÷ 3.57 = 10 (公分)。\n扇形面積 = 10 × 10 × 3.14 ÷ 4 = 78.5 (平方公分)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w15_adv_q15",
+          "number": 15,
+          "displayNumber": "15",
+          "sourceNumber": 15,
+          "sectionId": "w15_adv_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "障礙物拴繩進階：正三角形倉庫雙重轉角繞行",
+          "prompt": "農莊裡有一座邊長 6 公尺的正三角形（每個內角 60 度）倉庫，主人用一條長 12 公尺的繩子將看門狗拴在倉庫的一個頂點 A 處（狗無法進入倉庫內部，如下圖示意圖，圓周率以 3.14 計算）：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "在主活動區（繩子未碰到倉庫兩側牆壁時），小狗可以奔跑的扇形圓心角是多少度？面積是多少平方公尺？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "當小狗沿著兩側牆壁繞過另外兩個頂點時，各自形成兩個小扇形轉角區。請問這兩個轉角區合起來的面積是多少平方公尺？小狗活動的總面積是多少平方公尺？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w15_adv_fig5",
+              "caption": "第15週（進階） 第15題：正三角形倉庫雙重轉角繞行",
+              "src": "assets/images/math/w15_adv_q15.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 300 度；376.8 平方公尺\n(2) 兩個轉角區合起來為 75.36 平方公尺；總活動面積為 452.16 平方公尺",
+          "steps": [
+            "主活動區圓心角 = 360 - 60 = 300 (度)，佔全圓的 300 ÷ 360 = 5/6；面積 = 12 × 12 × 3.14 × (5/6) = 120 × 3.14 = 376.8 (平方公尺)。",
+            "繞過兩側牆壁後，剩餘繩長 = 12 - 6 = 6 (公尺)，因正三角形外角為 180 - 60 = 120 (度)，兩側各有 1 個半徑 6 公尺、圓心角 120 度的扇形，合起來共 240 度（即 2/3 圓）。",
+            "兩個轉角區面積和 = 6 × 6 × 3.14 × (2/3) = 24 × 3.14 = 75.36 (平方公尺)。",
+            "小狗總活動面積 = 376.8 + 75.36 = 452.16 (平方公尺)。"
+          ],
+          "explanation": "主活動區圓心角 = 360 - 60 = 300 (度)，佔全圓的 300 ÷ 360 = 5/6；面積 = 12 × 12 × 3.14 × (5/6) = 120 × 3.14 = 376.8 (平方公尺)。\n繞過兩側牆壁後，剩餘繩長 = 12 - 6 = 6 (公尺)，因正三角形外角為 180 - 60 = 120 (度)，兩側各有 1 個半徑 6 公尺、圓心角 120 度的扇形，合起來共 240 度（即 2/3 圓）。\n兩個轉角區面積和 = 6 × 6 × 3.14 × (2/3) = 24 × 3.14 = 75.36 (平方公尺)。\n小狗總活動面積 = 376.8 + 75.36 = 452.16 (平方公尺)。",
           "rubric": []
         }
       ]

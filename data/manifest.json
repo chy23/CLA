@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:58:52+08:00",
+  "generatedAt": "2026-12-07T22:07:22+08:00",
   "subjects": {
     "chinese": {
       "subject": "chinese",
@@ -12,7 +12,7 @@
         "115學年-1每週時事國語試題.pdf",
         "115學年-1每週時事國語試題_第15週.docx"
       ],
-      "updatedAt": "2026-12-07T21:58:52+08:00",
+      "updatedAt": "2026-12-07T22:07:22+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -60,14 +60,14 @@
       "subject": "math",
       "label": "數學",
       "title": "115學年-1每週時事數學試題",
-      "totalWeeks": 4,
-      "totalSets": 5,
-      "totalQuestions": 64,
+      "totalWeeks": 5,
+      "totalSets": 6,
+      "totalQuestions": 79,
       "sourceFiles": [
         "115學年-1每週時事數學試題.docx",
-        "115學年-1每週時事數學試題_第14週進階.docx"
+        "115學年-1每週時事數學試題_進階補充.docx"
       ],
-      "updatedAt": "2026-12-07T21:58:52+08:00",
+      "updatedAt": "2026-12-07T22:07:22+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -108,6 +108,14 @@
           "title": "圓面積高階思考與跨單元應用（11/30～12/04）",
           "schedule": "第七單元「圓面積與扇形面積」活動一：圓面積（進階深化）",
           "questionCount": 15
+        },
+        {
+          "weekNumber": 15,
+          "weekKey": "15-adv",
+          "weekLabel": "第 15 週（進階）",
+          "title": "扇形面積高階推理與複合幾何應用（12/07～12/11）",
+          "schedule": "第七單元「圓面積與扇形面積」活動二：扇形面積（進階深化）",
+          "questionCount": 15
         }
       ]
     },
@@ -122,7 +130,7 @@
         "115學年-1每週時事社會試題.docx",
         "115學年-1每週時事社會試題_第15週.docx"
       ],
-      "updatedAt": "2026-12-07T21:58:52+08:00",
+      "updatedAt": "2026-12-07T22:07:22+08:00",
       "weeks": [
         {
           "weekNumber": 11,

@@ -501,10 +501,18 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
     week_fig_counter = 0
     skipped_empty_by_week: Dict[int, List[int]] = {}
     CN_FIG_LABELS = ["", "一", "二", "三", "四", "五", "六", "七", "八", "九", "十"]
+    DOCX_WEEK_RE = re.compile(r"^第\s*([一二三四五六七八九十\d]+)\s*週\s*((?:進階|高階|補充)[^：:（(]{0,8})?\s*[：:]\s*(.+)$")
 
-    def save_embedded_image(media_key: str, wk_num: int, fig_idx: int) -> str:
+    def save_embedded_image(
+        media_key: str,
+        wk_num: int,
+        fig_idx: int,
+        is_adv: bool = False,
+        q_num: Optional[int] = None,
+    ) -> str:
         ext, raw_bytes = embedded_media_bytes[media_key]
-        fname = f"w{wk_num}_fig{fig_idx}{ext}"
+        prefix = f"w{wk_num}_adv" if is_adv else f"w{wk_num}"
+        fname = f"{prefix}_q{q_num}{ext}" if q_num is not None else f"{prefix}_fig{fig_idx}{ext}"
         out_path = ASSETS_IMG_DIR / subject / fname
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_bytes(raw_bytes)
@@ -712,7 +720,7 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
             in_toc_bullets = True
             continue
         if in_toc_bullets:
-            if not re.match(r"^第\s*[一二三四五六七八九十\d]+\s*週\s*[：:]\s*(.+)$", txt):
+            if not DOCX_WEEK_RE.match(txt):
                 continue
             in_toc_bullets = False
         if txt.startswith("班級："):
@@ -720,7 +728,7 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
 
         # 檔首標題與著作權準則說明（第一週開始前）
         if current_week is None:
-            m_wk_check = re.match(r"^第\s*([一二三四五六七八九十\d]+)\s*週\s*[：:]\s*(.+)$", txt)
+            m_wk_check = DOCX_WEEK_RE.match(txt)
             if not m_wk_check:
                 if not doc_title and txt:
                     doc_title = re.sub(r"^#\s*", "", txt).strip()
@@ -738,7 +746,7 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
                 continue
 
         # 週次標題
-        m_wk = re.match(r"^第\s*([一二三四五六七八九十\d]+)\s*週\s*[：:]\s*(.+)$", txt)
+        m_wk = DOCX_WEEK_RE.match(txt)
         if m_wk:
             finalize_question()
             finalize_context()
@@ -749,7 +757,8 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
                 "weekNumber": wk_num,
                 "weekKey": str(wk_num),
                 "weekLabel": f"第 {wk_num} 週",
-                "title": m_wk.group(2).strip(),
+                "title": m_wk.group(3).strip(),
+                "_variantHint": (m_wk.group(2) or "").strip(),
                 "schedule": "",
                 "goals": "",
                 "sections": [],
@@ -913,9 +922,17 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
         # 共享情境內容與內嵌圖片累積
         if in_context_body and current_context is not None:
             if imgs:
+                wk_is_adv = bool(
+                    detect_week_variant(
+                        f"{current_week['title']} {current_week.get('_variantHint', '')}",
+                        current_week.get("schedule", ""),
+                        current_week.get("goals", ""),
+                        path.name,
+                    )[0]
+                )
                 for img_key in imgs:
                     week_fig_counter += 1
-                    img_src = save_embedded_image(img_key, current_week["weekNumber"], week_fig_counter)
+                    img_src = save_embedded_image(img_key, current_week["weekNumber"], week_fig_counter, is_adv=wk_is_adv)
                     current_context["figures"].append(
                         {
                             "id": f"w{current_week['weekNumber']}_fig{week_fig_counter}",
@@ -974,19 +991,44 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
             continue
 
         if imgs:
+            wk_is_adv = bool(
+                detect_week_variant(
+                    f"{current_week['title']} {current_week.get('_variantHint', '')}",
+                    current_week.get("schedule", ""),
+                    current_week.get("goals", ""),
+                    path.name,
+                )[0]
+            )
             for img_key in imgs:
                 week_fig_counter += 1
                 wk_num = current_week["weekNumber"]
-                img_src = save_embedded_image(img_key, wk_num, week_fig_counter)
+                q_src_num = current_q.get("sourceNumber") if current_q.get("_math_fmt") else None
+                img_src = save_embedded_image(
+                    img_key,
+                    wk_num,
+                    week_fig_counter,
+                    is_adv=wk_is_adv,
+                    q_num=q_src_num,
+                )
                 stem_so_far = "\n".join(stem_chunks)
                 m_cap = re.search(r"下方「([^」]{4,45})」", stem_so_far)
                 if m_cap:
                     cap_core = m_cap.group(1).strip()
-                elif current_q.get("tag"):
-                    cap_core = re.sub(r"^[^：:]+[：:]\s*", "", current_q["tag"]).strip()
                 else:
-                    cap_core = ""
-                if cap_core:
+                    raw_tag = current_q.get("tag") or ""
+                    if not raw_tag:
+                        m_inline_tag = re.match(r"^【(.+?)】", stem_so_far)
+                        if m_inline_tag:
+                            raw_tag = m_inline_tag.group(1).strip()
+                    cap_core = re.sub(r"^[^：:]+[：:]\s*", "", raw_tag).strip()
+                if current_q.get("_math_fmt"):
+                    adv_lbl = "（進階）" if wk_is_adv else ""
+                    q_lbl = current_q.get("displayNumber") or current_q.get("number")
+                    if cap_core:
+                        caption = f"第{wk_num}週{adv_lbl} 第{q_lbl}題：{cap_core}"
+                    else:
+                        caption = f"第{wk_num}週{adv_lbl} 第{q_lbl}題配圖"
+                elif cap_core:
                     cn_idx = CN_FIG_LABELS[week_fig_counter] if week_fig_counter < len(CN_FIG_LABELS) else str(week_fig_counter)
                     caption = f"第{wk_num}週 圖{cn_idx}：{cap_core}"
                 else:
@@ -1000,7 +1042,7 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
                         "sourceNote": "",
                     }
                 )
-            if not txt:
+            if not txt or re.fullmatch(r"(?:圖片|配圖|附圖)[：:]?", txt):
                 continue
 
         if txt.startswith("圖片來源與查證說明："):
@@ -1064,8 +1106,9 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
     # 過濾掉沒有實質題目的空週（例如國語單週檔首舊副標）並清理暫存屬性與獨立進階週 ID
     weeks = [wk for wk in weeks if len(wk["questions"]) > 0]
     for wk in weeks:
+        variant_hint = wk.pop("_variantHint", "")
         key_suffix, label_suffix = detect_week_variant(
-            wk["title"], wk.get("schedule", ""), wk.get("goals", ""), path.name
+            f"{wk['title']} {variant_hint}", wk.get("schedule", ""), wk.get("goals", ""), path.name
         )
         wk_key = f"{wk['weekNumber']}{key_suffix}"
         wk["weekKey"] = wk_key
