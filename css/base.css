@@ -747,7 +747,7 @@ body.is-drawing .draw-canvas {
   :root,
   body,
   body[data-scale] {
-    --stage-scale: 1 !important;
+    --stage-scale: 0.625 !important;
   }
 
   body {

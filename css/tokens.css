@@ -70,8 +70,8 @@
   --radius-xl: 18px;
   --radius-pill: 999px;
 
-  /* 投影字級縮放倍率（標準 160% / 大字 180% / 特大 200%） */
-  --stage-scale: 1.6;
+  /* 投影字級縮放倍率（標準 100%／已為原字級 160% 基準，大字 115%，特大 130%） */
+  --stage-scale: 1;
 
   /* 動效曲線 */
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
@@ -100,9 +100,9 @@ body[data-subject="social"] {
 }
 
 body[data-scale="lg"] {
-  --stage-scale: 1.8;
+  --stage-scale: 1.15;
 }
 
 body[data-scale="xl"] {
-  --stage-scale: 2;
+  --stage-scale: 1.3;
 }
