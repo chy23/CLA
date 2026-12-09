@@ -10,9 +10,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
-  <link rel="stylesheet" href="css/tokens.css?v=20261209a">
-  <link rel="stylesheet" href="css/base.css?v=20261209a">
-  <link rel="stylesheet" href="css/assessment.css?v=20261209a">
+  <link rel="stylesheet" href="css/tokens.css?v=20261209b">
+  <link rel="stylesheet" href="css/base.css?v=20261209b">
+  <link rel="stylesheet" href="css/assessment.css?v=20261209b">
 </head>
 <body data-subject="chinese">
   <header class="podium-header">
@@ -57,6 +57,14 @@
               <button type="button" class="preset-btn" data-timer-preset="60">1分</button>
               <button type="button" class="preset-btn" data-timer-preset="120">2分</button>
               <button type="button" class="preset-btn" data-timer-preset="180">3分</button>
+            </div>
+            <div class="timer-custom-row">
+              <label class="timer-custom-label" for="timerMinInput">自訂</label>
+              <input class="timer-num-input" type="number" id="timerMinInput" min="0" max="99" value="1" aria-label="分鐘">
+              <span class="timer-unit">分</span>
+              <input class="timer-num-input" type="number" id="timerSecInput" min="0" max="59" value="0" aria-label="秒">
+              <span class="timer-unit">秒</span>
+              <button type="button" class="preset-btn timer-apply-btn" id="timerApplyBtn">套用</button>
             </div>
             <div class="action-row">
               <button type="button" class="tool-btn tool-btn--primary" id="timerStartBtn">開始倒數</button>
@@ -163,8 +171,8 @@
   </div>
 
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
-  <script src="js/format.js?v=20261209a"></script>
-  <script src="js/tools.js?v=20261209a"></script>
-  <script src="js/subject-page.js?v=20261209a"></script>
+  <script src="js/format.js?v=20261209b"></script>
+  <script src="js/tools.js?v=20261209b"></script>
+  <script src="js/subject-page.js?v=20261209b"></script>
 </body>
 </html>

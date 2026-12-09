@@ -10,6 +10,7 @@
 window.CLATools = (function () {
   const fmt = window.CLAFormat || {};
   const STORAGE_SCALE_KEY = "cla_stage_scale";
+  const COOKIE_TIMER_KEY = "cla_timer_sec";
   const COOKIE_PICKER_KEY = "cla_picker_v2";
   const DEFAULT_ROSTER_SIZE = 25;
 
@@ -19,6 +20,7 @@ window.CLATools = (function () {
   let timerRunning = false;
   let timerInterval = null;
   let timerMuted = false;
+  let sharedAudioCtx = null;
 
   let rosterSize = DEFAULT_ROSTER_SIZE;
   let vacantNumbers = new Set();
@@ -35,25 +37,64 @@ window.CLATools = (function () {
   let ctx = null;
   let drawDockEl = null;
 
+  function ensureAudioContext() {
+    if (typeof window === "undefined") return null;
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) return null;
+    try {
+      if (!sharedAudioCtx || sharedAudioCtx.state === "closed") {
+        sharedAudioCtx = new AudioCtx();
+      }
+      if (sharedAudioCtx.state === "suspended" && typeof sharedAudioCtx.resume === "function") {
+        sharedAudioCtx.resume().catch(() => {});
+      }
+      return sharedAudioCtx;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function playCountdownBeep(secLeft) {
+    if (timerMuted) return;
+    try {
+      const ac = ensureAudioContext();
+      if (!ac) return;
+      const now = ac.currentTime;
+      const freq = secLeft <= 2 ? 1046.5 : 880;
+      const osc = ac.createOscillator();
+      const gain = ac.createGain();
+      osc.type = "triangle";
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.exponentialRampToValueAtTime(0.22, now + 0.015);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.14);
+      osc.connect(gain);
+      gain.connect(ac.destination);
+      osc.start(now);
+      osc.stop(now + 0.15);
+    } catch (_) {
+      // 忽略自動播放權限受限
+    }
+  }
+
   function playGentleChime() {
     if (timerMuted) return;
     try {
-      const AudioCtx = window.AudioContext || window.webkitAudioContext;
-      if (!AudioCtx) return;
-      const ac = new AudioCtx();
+      const ac = ensureAudioContext();
+      if (!ac) return;
       const now = ac.currentTime;
-      [523.25, 659.25, 783.99].forEach((freq, idx) => {
+      [523.25, 659.25, 783.99, 1046.5].forEach((freq, idx) => {
         const osc = ac.createOscillator();
         const gain = ac.createGain();
         osc.type = "sine";
         osc.frequency.value = freq;
         gain.gain.setValueAtTime(0.001, now + idx * 0.14);
-        gain.gain.exponentialRampToValueAtTime(0.14, now + idx * 0.14 + 0.04);
-        gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.14 + 0.55);
+        gain.gain.exponentialRampToValueAtTime(0.24, now + idx * 0.14 + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.14 + 0.6);
         osc.connect(gain);
         gain.connect(ac.destination);
         osc.start(now + idx * 0.14);
-        osc.stop(now + idx * 0.14 + 0.6);
+        osc.stop(now + idx * 0.14 + 0.65);
       });
     } catch (_) {
       // 忽略自動播放權限受限
@@ -108,19 +149,49 @@ window.CLATools = (function () {
   /* --------------------------------------------------------------------------
      計時器與抽號器 Popover UI
      -------------------------------------------------------------------------- */
+  function loadTimerState() {
+    if (!fmt.getCookie) return;
+    const raw = fmt.getCookie(COOKIE_TIMER_KEY);
+    if (!raw) return;
+    const val = Number(raw);
+    if (Number.isInteger(val) && val >= 1 && val <= 5999) {
+      timerSeconds = val;
+      timerRemaining = val;
+    }
+  }
+
+  function saveTimerState() {
+    if (fmt.setCookie) fmt.setCookie(COOKIE_TIMER_KEY, String(timerSeconds));
+  }
+
   function updateTimerUI() {
     const badge = document.getElementById("headerTimerBadge");
     const display = document.getElementById("timerDisplay");
     const toggleBtn = document.getElementById("timerStartBtn");
+    const minEl = document.getElementById("timerMinInput");
+    const secEl = document.getElementById("timerSecInput");
 
-    if (display) display.textContent = formatMMSS(timerRemaining);
+    const isWarning = timerRunning && timerRemaining > 0 && timerRemaining <= 5;
+    const isDone = timerRemaining === 0 && !timerRunning;
+
+    if (display) {
+      display.textContent = formatMMSS(timerRemaining);
+      display.classList.toggle("is-warning", isWarning);
+      display.classList.toggle("is-done", isDone);
+    }
     if (toggleBtn) toggleBtn.textContent = timerRunning ? "暫停" : "開始倒數";
+
+    if (minEl && secEl && document.activeElement !== minEl && document.activeElement !== secEl) {
+      minEl.value = String(Math.floor(timerSeconds / 60));
+      secEl.value = String(timerSeconds % 60);
+    }
 
     if (badge) {
       const showBadge = timerRunning || timerRemaining !== timerSeconds;
       badge.hidden = !showBadge;
       badge.textContent = "⏱ " + formatMMSS(timerRemaining);
-      badge.classList.toggle("is-done", timerRemaining === 0 && !timerRunning);
+      badge.classList.toggle("is-warning", isWarning);
+      badge.classList.toggle("is-done", isDone);
     }
   }
 
@@ -133,9 +204,11 @@ window.CLATools = (function () {
   }
 
   function setTimerPreset(sec) {
+    const clamped = Math.min(5999, Math.max(1, Math.floor(Number(sec) || 60)));
     stopTimerInterval();
-    timerSeconds = sec;
-    timerRemaining = sec;
+    timerSeconds = clamped;
+    timerRemaining = clamped;
+    saveTimerState();
     updateTimerUI();
   }
 
@@ -145,6 +218,7 @@ window.CLATools = (function () {
       updateTimerUI();
       return;
     }
+    ensureAudioContext();
     if (timerRemaining <= 0) {
       timerRemaining = timerSeconds;
     }
@@ -152,7 +226,9 @@ window.CLATools = (function () {
     updateTimerUI();
     timerInterval = setInterval(() => {
       timerRemaining -= 1;
-      if (timerRemaining <= 0) {
+      if (timerRemaining > 0 && timerRemaining <= 5) {
+        playCountdownBeep(timerRemaining);
+      } else if (timerRemaining <= 0) {
         timerRemaining = 0;
         stopTimerInterval();
         playGentleChime();
@@ -512,6 +588,7 @@ window.CLATools = (function () {
   }
 
   function init() {
+    loadTimerState();
     loadPickerState();
     initScale();
     initDrawBoard();
@@ -532,10 +609,32 @@ window.CLATools = (function () {
       b.addEventListener("click", closePopovers);
     });
 
-    // 計時器按鈕
+    // 計時器按鈕與自訂時間
     document.querySelectorAll("[data-timer-preset]").forEach((b) => {
       b.addEventListener("click", () => setTimerPreset(Number(b.getAttribute("data-timer-preset"))));
     });
+    const tMinInput = document.getElementById("timerMinInput");
+    const tSecInput = document.getElementById("timerSecInput");
+    const tApplyBtn = document.getElementById("timerApplyBtn");
+    function applyCustomTimerInput() {
+      const mins = Math.min(99, Math.max(0, Math.floor(Number(tMinInput ? tMinInput.value : 0) || 0)));
+      const secs = Math.min(59, Math.max(0, Math.floor(Number(tSecInput ? tSecInput.value : 0) || 0)));
+      const total = Math.max(1, mins * 60 + secs);
+      setTimerPreset(total);
+    }
+    if (tApplyBtn) tApplyBtn.addEventListener("click", applyCustomTimerInput);
+    [tMinInput, tSecInput].forEach((inp) => {
+      if (!inp) return;
+      inp.addEventListener("change", applyCustomTimerInput);
+      inp.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          applyCustomTimerInput();
+          inp.blur();
+        }
+      });
+    });
+
     const tStart = document.getElementById("timerStartBtn");
     const tReset = document.getElementById("timerResetBtn");
     const tMute = document.getElementById("timerMuteBtn");
