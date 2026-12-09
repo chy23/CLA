@@ -93,7 +93,7 @@ input:focus-visible {
 }
 
 .podium-header-inner {
-  max-width: min(96vw, 1840px);
+  max-width: 96vw;
   margin: 0 auto;
   min-height: var(--nav-height);
   padding: 4px 18px;
