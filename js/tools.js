@@ -21,6 +21,9 @@ window.CLATools = (function () {
   let timerInterval = null;
   let timerMuted = false;
   let sharedAudioCtx = null;
+  let activeAlarmNodes = [];
+  let alarmEndTimeout = null;
+  let alarmRinging = false;
 
   let rosterSize = DEFAULT_ROSTER_SIZE;
   let vacantNumbers = new Set();
@@ -77,25 +80,66 @@ window.CLATools = (function () {
     }
   }
 
+  function stopAlarmSound() {
+    if (alarmEndTimeout) {
+      clearTimeout(alarmEndTimeout);
+      alarmEndTimeout = null;
+    }
+    if (activeAlarmNodes.length) {
+      activeAlarmNodes.forEach((node) => {
+        try {
+          if (node.osc && typeof node.osc.stop === "function") node.osc.stop();
+          if (node.osc && typeof node.osc.disconnect === "function") node.osc.disconnect();
+          if (node.gain && typeof node.gain.disconnect === "function") node.gain.disconnect();
+        } catch (_) {
+          // 忽略已結束之音源節點
+        }
+      });
+      activeAlarmNodes = [];
+    }
+    if (alarmRinging) {
+      alarmRinging = false;
+      updateTimerUI();
+    } else {
+      alarmRinging = false;
+    }
+  }
+
   function playGentleChime() {
+    stopAlarmSound();
     if (timerMuted) return;
     try {
       const ac = ensureAudioContext();
       if (!ac) return;
       const now = ac.currentTime;
-      [523.25, 659.25, 783.99, 1046.5].forEach((freq, idx) => {
-        const osc = ac.createOscillator();
-        const gain = ac.createGain();
-        osc.type = "sine";
-        osc.frequency.value = freq;
-        gain.gain.setValueAtTime(0.001, now + idx * 0.14);
-        gain.gain.exponentialRampToValueAtTime(0.24, now + idx * 0.14 + 0.03);
-        gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.14 + 0.6);
-        osc.connect(gain);
-        gain.connect(ac.destination);
-        osc.start(now + idx * 0.14);
-        osc.stop(now + idx * 0.14 + 0.65);
-      });
+      const melody = [523.25, 659.25, 783.99, 1046.5];
+      const offsets = [0.0, 0.22, 0.44, 0.68];
+      for (let cycle = 0; cycle < 4; cycle += 1) {
+        const base = now + cycle * 2.0;
+        melody.forEach((freq, idx) => {
+          const osc = ac.createOscillator();
+          const gain = ac.createGain();
+          const startAt = base + offsets[idx];
+          const dur = idx === melody.length - 1 ? 1.32 : 0.72;
+          osc.type = "sine";
+          osc.frequency.value = freq;
+          gain.gain.setValueAtTime(0.001, startAt);
+          gain.gain.exponentialRampToValueAtTime(0.24, startAt + 0.03);
+          gain.gain.exponentialRampToValueAtTime(0.0001, startAt + dur - 0.04);
+          osc.connect(gain);
+          gain.connect(ac.destination);
+          osc.start(startAt);
+          osc.stop(startAt + dur);
+          activeAlarmNodes.push({ osc: osc, gain: gain });
+        });
+      }
+      alarmRinging = true;
+      alarmEndTimeout = setTimeout(() => {
+        alarmEndTimeout = null;
+        alarmRinging = false;
+        activeAlarmNodes = [];
+        updateTimerUI();
+      }, 8050);
     } catch (_) {
       // 忽略自動播放權限受限
     }
@@ -187,9 +231,11 @@ window.CLATools = (function () {
     }
 
     if (badge) {
-      const showBadge = timerRunning || timerRemaining !== timerSeconds;
+      const showBadge = timerRunning || timerRemaining !== timerSeconds || alarmRinging;
       badge.hidden = !showBadge;
-      badge.textContent = "⏱ " + formatMMSS(timerRemaining);
+      badge.textContent = alarmRinging ? "🔔 時間到（點擊靜音）" : "⏱ " + formatMMSS(timerRemaining);
+      badge.title = alarmRinging ? "點擊停止鈴聲" : "點擊開啟計時器";
+      badge.style.cursor = "pointer";
       badge.classList.toggle("is-warning", isWarning);
       badge.classList.toggle("is-done", isDone);
     }
@@ -205,6 +251,7 @@ window.CLATools = (function () {
 
   function setTimerPreset(sec) {
     const clamped = Math.min(5999, Math.max(1, Math.floor(Number(sec) || 60)));
+    stopAlarmSound();
     stopTimerInterval();
     timerSeconds = clamped;
     timerRemaining = clamped;
@@ -214,10 +261,12 @@ window.CLATools = (function () {
 
   function toggleTimerRun() {
     if (timerRunning) {
+      stopAlarmSound();
       stopTimerInterval();
       updateTimerUI();
       return;
     }
+    stopAlarmSound();
     ensureAudioContext();
     if (timerRemaining <= 0) {
       timerRemaining = timerSeconds;
@@ -638,12 +687,21 @@ window.CLATools = (function () {
     const tStart = document.getElementById("timerStartBtn");
     const tReset = document.getElementById("timerResetBtn");
     const tMute = document.getElementById("timerMuteBtn");
+    const tBadge = document.getElementById("headerTimerBadge");
     if (tStart) tStart.addEventListener("click", toggleTimerRun);
     if (tReset) tReset.addEventListener("click", () => setTimerPreset(timerSeconds));
     if (tMute) {
       tMute.addEventListener("click", () => {
         timerMuted = !timerMuted;
         tMute.textContent = timerMuted ? "靜音" : "鈴聲";
+        if (timerMuted) stopAlarmSound();
+      });
+    }
+    if (tBadge) {
+      tBadge.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (alarmRinging) stopAlarmSound();
+        else togglePopover("timer");
       });
     }
 
