@@ -8,8 +8,10 @@
  * - 快捷鍵一覽 (?)
  */
 window.CLATools = (function () {
+  const fmt = window.CLAFormat || {};
   const STORAGE_SCALE_KEY = "cla_stage_scale";
-  const STORAGE_ROSTER_KEY = "cla_roster_size";
+  const COOKIE_PICKER_KEY = "cla_picker_v2";
+  const DEFAULT_ROSTER_SIZE = 25;
 
   let activePopover = null; // 'timer' | 'picker' | null
   let timerSeconds = 60;
@@ -18,9 +20,11 @@ window.CLATools = (function () {
   let timerInterval = null;
   let timerMuted = false;
 
-  let rosterSize = Number(localStorage.getItem(STORAGE_ROSTER_KEY)) || 28;
+  let rosterSize = DEFAULT_ROSTER_SIZE;
+  let vacantNumbers = new Set();
   let drawnNumbers = [];
   let lastDrawn = null;
+  let vacantGridOpen = false;
 
   // 畫筆狀態
   let drawEnabled = false;
@@ -73,15 +77,27 @@ window.CLATools = (function () {
     } else {
       document.body.setAttribute("data-scale", valid);
     }
-    localStorage.setItem(STORAGE_SCALE_KEY, valid);
+    if (fmt.setCookie) fmt.setCookie(STORAGE_SCALE_KEY, valid);
+    try {
+      localStorage.setItem(STORAGE_SCALE_KEY, valid);
+    } catch (_) {
+      // 忽略私密瀏覽模式限制
+    }
     document.querySelectorAll("[data-scale-choice]").forEach((btn) => {
       btn.classList.toggle("is-active", btn.getAttribute("data-scale-choice") === valid);
     });
   }
 
   function initScale() {
-    const saved = localStorage.getItem(STORAGE_SCALE_KEY) || "md";
-    applyScale(saved);
+    let saved = fmt.getCookie ? fmt.getCookie(STORAGE_SCALE_KEY) : null;
+    if (!saved) {
+      try {
+        saved = localStorage.getItem(STORAGE_SCALE_KEY);
+      } catch (_) {
+        saved = null;
+      }
+    }
+    applyScale(saved || "md");
     document.querySelectorAll("[data-scale-choice]").forEach((btn) => {
       btn.addEventListener("click", () => {
         applyScale(btn.getAttribute("data-scale-choice"));
@@ -145,41 +161,191 @@ window.CLATools = (function () {
     }, 1000);
   }
 
+  function parseVacantText(raw, maxN) {
+    const set = new Set();
+    if (!raw) return set;
+    const limit = Math.min(60, Math.max(1, Number(maxN) || DEFAULT_ROSTER_SIZE));
+    const tokens = String(raw).split(/[,，、\s;；]+/);
+    tokens.forEach((tok) => {
+      const s = tok.trim();
+      if (!s) return;
+      const rangeM = s.match(/^(\d+)\s*[-～~]\s*(\d+)$/);
+      if (rangeM) {
+        const a = Math.max(1, Math.min(limit, Number(rangeM[1])));
+        const b = Math.max(1, Math.min(limit, Number(rangeM[2])));
+        const lo = Math.min(a, b);
+        const hi = Math.max(a, b);
+        for (let k = lo; k <= hi; k += 1) set.add(k);
+        return;
+      }
+      if (/^\d+$/.test(s)) {
+        const num = Number(s);
+        if (num >= 1 && num <= limit) set.add(num);
+      }
+    });
+    return set;
+  }
+
+  function sortedVacantList() {
+    return Array.from(vacantNumbers).filter((n) => n >= 1 && n <= rosterSize).sort((a, b) => a - b);
+  }
+
+  function savePickerState() {
+    if (!fmt.setCookie) return;
+    const payload = {
+      n: rosterSize,
+      v: sortedVacantList(),
+      d: drawnNumbers.filter((n) => n >= 1 && n <= rosterSize && !vacantNumbers.has(n)),
+    };
+    fmt.setCookie(COOKIE_PICKER_KEY, JSON.stringify(payload));
+  }
+
+  function loadPickerState() {
+    rosterSize = DEFAULT_ROSTER_SIZE;
+    vacantNumbers = new Set();
+    drawnNumbers = [];
+    lastDrawn = null;
+    if (!fmt.getCookie) return;
+    const raw = fmt.getCookie(COOKIE_PICKER_KEY);
+    if (!raw) return;
+    try {
+      const data = JSON.parse(raw);
+      if (data && typeof data === "object") {
+        const nVal = Number(data.n);
+        if (Number.isInteger(nVal) && nVal >= 1 && nVal <= 60) {
+          rosterSize = nVal;
+        }
+        if (Array.isArray(data.v)) {
+          data.v.forEach((x) => {
+            const num = Number(x);
+            if (Number.isInteger(num) && num >= 1 && num <= rosterSize) vacantNumbers.add(num);
+          });
+        }
+        if (Array.isArray(data.d)) {
+          const seen = new Set();
+          data.d.forEach((x) => {
+            const num = Number(x);
+            if (Number.isInteger(num) && num >= 1 && num <= rosterSize && !vacantNumbers.has(num) && !seen.has(num)) {
+              seen.add(num);
+              drawnNumbers.push(num);
+            }
+          });
+          if (drawnNumbers.length) {
+            lastDrawn = drawnNumbers[drawnNumbers.length - 1];
+          }
+        }
+      }
+    } catch (_) {
+      // 忽略損毀的抽號 Cookie
+    }
+  }
+
+  function renderVacantGrid() {
+    const gridEl = document.getElementById("pickerVacantGrid");
+    const toggleBtn = document.getElementById("pickerVacantToggle");
+    if (!gridEl) return;
+    if (toggleBtn) {
+      toggleBtn.setAttribute("aria-expanded", vacantGridOpen ? "true" : "false");
+      toggleBtn.textContent = vacantGridOpen ? "收合 ▴" : "選號 ▾";
+    }
+    gridEl.hidden = !vacantGridOpen;
+    if (!vacantGridOpen) return;
+
+    gridEl.innerHTML = "";
+    for (let i = 1; i <= rosterSize; i += 1) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      const isVacant = vacantNumbers.has(i);
+      const isDrawn = drawnNumbers.includes(i);
+      btn.className = "picker-seat-btn" + (isVacant ? " is-vacant" : isDrawn ? " is-drawn" : "");
+      btn.textContent = String(i);
+      btn.title = isVacant ? `第 ${i} 號目前為空號（點擊恢復）` : `點擊將第 ${i} 號設為空號`;
+      btn.setAttribute("aria-pressed", isVacant ? "true" : "false");
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (vacantNumbers.has(i)) {
+          vacantNumbers.delete(i);
+        } else {
+          vacantNumbers.add(i);
+          drawnNumbers = drawnNumbers.filter((n) => n !== i);
+          if (lastDrawn === i) {
+            lastDrawn = drawnNumbers.length ? drawnNumbers[drawnNumbers.length - 1] : null;
+          }
+        }
+        savePickerState();
+        updatePickerUI();
+      });
+      gridEl.appendChild(btn);
+    }
+  }
+
   function updatePickerUI() {
     const numEl = document.getElementById("pickerNum");
     const subEl = document.getElementById("pickerSub");
     const histEl = document.getElementById("pickerHistory");
     const inputEl = document.getElementById("pickerRosterInput");
+    const vacantInputEl = document.getElementById("pickerVacantInput");
+
+    const vacList = sortedVacantList();
+    const validCount = Math.max(0, rosterSize - vacList.length);
 
     if (inputEl && Number(inputEl.value) !== rosterSize) {
       inputEl.value = String(rosterSize);
     }
+    if (vacantInputEl && document.activeElement !== vacantInputEl) {
+      vacantInputEl.value = vacList.join(", ");
+    }
     if (numEl) {
-      numEl.textContent = lastDrawn !== null ? String(lastDrawn) + " 號" : "--";
+      if (validCount === 0) {
+        numEl.textContent = "無";
+      } else {
+        numEl.textContent = lastDrawn !== null ? String(lastDrawn) + " 號" : "--";
+      }
     }
     if (subEl) {
-      const remain = Math.max(0, rosterSize - drawnNumbers.length);
-      subEl.textContent = `已抽 ${drawnNumbers.length} 位・尚餘 ${remain} 位`;
+      if (validCount === 0) {
+        subEl.textContent = "目前所有座號皆設為空號";
+      } else {
+        const remain = Math.max(0, validCount - drawnNumbers.length);
+        const vacSuffix = vacList.length ? `・空號 ${vacList.length} 位` : "";
+        subEl.textContent = `有效 ${validCount} 位・已抽 ${drawnNumbers.length} 位・尚餘 ${remain} 位${vacSuffix}`;
+      }
     }
     if (histEl) {
-      histEl.textContent = drawnNumbers.length
-        ? "已抽座號：" + drawnNumbers.join("、")
-        : "尚未抽出座號，點擊下方按鈕開始抽籤。";
+      const parts = [];
+      parts.push(
+        drawnNumbers.length
+          ? "已抽座號：" + drawnNumbers.join("、")
+          : "尚未抽出座號，點擊下方按鈕開始抽籤。"
+      );
+      if (vacList.length) {
+        parts.push("已略過空號：" + vacList.join("、"));
+      }
+      histEl.textContent = parts.join("\n");
+      histEl.style.whiteSpace = "pre-line";
     }
+    renderVacantGrid();
   }
 
   function drawNextStudent() {
-    const available = [];
-    for (let i = 1; i <= rosterSize; i++) {
-      if (!drawnNumbers.includes(i)) available.push(i);
+    const validSeats = [];
+    for (let i = 1; i <= rosterSize; i += 1) {
+      if (!vacantNumbers.has(i)) validSeats.push(i);
     }
+    if (!validSeats.length) {
+      lastDrawn = null;
+      updatePickerUI();
+      return;
+    }
+    let available = validSeats.filter((n) => !drawnNumbers.includes(n));
     if (!available.length) {
       drawnNumbers = [];
-      for (let i = 1; i <= rosterSize; i++) available.push(i);
+      available = validSeats.slice();
     }
     const pick = available[Math.floor(Math.random() * available.length)];
     drawnNumbers.push(pick);
     lastDrawn = pick;
+    savePickerState();
     updatePickerUI();
   }
 
@@ -346,6 +512,7 @@ window.CLATools = (function () {
   }
 
   function init() {
+    loadPickerState();
     initScale();
     initDrawBoard();
 
@@ -381,26 +548,61 @@ window.CLATools = (function () {
       });
     }
 
-    // 抽號器按鈕
+    // 抽號器按鈕與空號設定
     const pDraw = document.getElementById("pickerDrawBtn");
     const pReset = document.getElementById("pickerResetBtn");
     const pInput = document.getElementById("pickerRosterInput");
+    const pVacantInput = document.getElementById("pickerVacantInput");
+    const pVacantToggle = document.getElementById("pickerVacantToggle");
+
+    function applyVacantInput() {
+      if (!pVacantInput) return;
+      vacantNumbers = parseVacantText(pVacantInput.value, rosterSize);
+      drawnNumbers = drawnNumbers.filter((n) => !vacantNumbers.has(n));
+      if (lastDrawn !== null && vacantNumbers.has(lastDrawn)) {
+        lastDrawn = drawnNumbers.length ? drawnNumbers[drawnNumbers.length - 1] : null;
+      }
+      savePickerState();
+      updatePickerUI();
+    }
+
     if (pDraw) pDraw.addEventListener("click", drawNextStudent);
     if (pReset) {
       pReset.addEventListener("click", () => {
         drawnNumbers = [];
         lastDrawn = null;
+        savePickerState();
         updatePickerUI();
       });
     }
     if (pInput) {
       pInput.addEventListener("change", () => {
-        const val = Math.min(60, Math.max(2, Number(pInput.value) || 28));
+        const val = Math.min(60, Math.max(1, Number(pInput.value) || DEFAULT_ROSTER_SIZE));
         rosterSize = val;
-        localStorage.setItem(STORAGE_ROSTER_KEY, String(val));
-        drawnNumbers = drawnNumbers.filter((n) => n <= rosterSize);
-        if (lastDrawn && lastDrawn > rosterSize) lastDrawn = null;
+        vacantNumbers = new Set(Array.from(vacantNumbers).filter((n) => n <= rosterSize));
+        drawnNumbers = drawnNumbers.filter((n) => n <= rosterSize && !vacantNumbers.has(n));
+        if (lastDrawn && (lastDrawn > rosterSize || vacantNumbers.has(lastDrawn))) {
+          lastDrawn = drawnNumbers.length ? drawnNumbers[drawnNumbers.length - 1] : null;
+        }
+        savePickerState();
         updatePickerUI();
+      });
+    }
+    if (pVacantInput) {
+      pVacantInput.addEventListener("change", applyVacantInput);
+      pVacantInput.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          applyVacantInput();
+          pVacantInput.blur();
+        }
+      });
+    }
+    if (pVacantToggle) {
+      pVacantToggle.addEventListener("click", (e) => {
+        e.stopPropagation();
+        vacantGridOpen = !vacantGridOpen;
+        renderVacantGrid();
       });
     }
 

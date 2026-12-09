@@ -24,6 +24,91 @@
   const qStates = new Map();
   // 總覽模式個別展開紀錄
   const overviewOpenAnswers = new Set();
+  let showWeekMeta = false;
+
+  const VALID_SELECTED = new Set(["A", "B", "C", "D", "○", "✕"]);
+  const VALID_OPT_KEYS = new Set(["A", "B", "C", "D"]);
+
+  function weekCookieName(wk) {
+    const key = wk ? String(wk.weekKey || wk.weekNumber) : "";
+    return "cla_ans_" + SUBJECT + "_w" + key;
+  }
+
+  function saveWeekProgressCookie(wk) {
+    if (!wk || !fmt.setCookie || !fmt.deleteCookie) return;
+    const qMap = {};
+    const ovNums = [];
+    (wk.questions || []).forEach((q) => {
+      const qNum = String(q.number);
+      if (overviewOpenAnswers.has(q.id)) {
+        ovNums.push(q.number);
+      }
+      const st = qStates.get(q.id);
+      if (!st) return;
+      const entry = {};
+      if (st.selected !== null && VALID_SELECTED.has(st.selected)) entry.s = st.selected;
+      if (st.eliminated && st.eliminated.size > 0) {
+        entry.e = Array.from(st.eliminated).filter((k) => VALID_OPT_KEYS.has(k));
+      }
+      if (st.revealStage > 0) entry.r = st.revealStage;
+      if (st.revealedSteps > 1) entry.t = st.revealedSteps;
+      if (Object.keys(entry).length > 0) {
+        qMap[qNum] = entry;
+      }
+    });
+
+    if (Object.keys(qMap).length === 0 && ovNums.length === 0) {
+      fmt.deleteCookie(weekCookieName(wk));
+      return;
+    }
+    const payload = { q: qMap };
+    if (ovNums.length > 0) payload.o = ovNums;
+    fmt.setCookie(weekCookieName(wk), JSON.stringify(payload));
+  }
+
+  function loadWeekProgressCookie(wk) {
+    if (!wk || !fmt.getCookie) return;
+    const raw = fmt.getCookie(weekCookieName(wk));
+    if (!raw) return;
+    try {
+      const parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed !== "object") return;
+      const byNum = new Map();
+      (wk.questions || []).forEach((q) => byNum.set(String(q.number), q));
+
+      if (parsed.q && typeof parsed.q === "object") {
+        Object.keys(parsed.q).forEach((numKey) => {
+          const q = byNum.get(String(numKey));
+          if (!q) return;
+          const row = parsed.q[numKey];
+          if (!row || typeof row !== "object") return;
+          const st = {
+            selected: typeof row.s === "string" && VALID_SELECTED.has(row.s) ? row.s : null,
+            eliminated: new Set(
+              Array.isArray(row.e)
+                ? row.e.filter((k) => typeof k === "string" && VALID_OPT_KEYS.has(k))
+                : []
+            ),
+            revealStage: [0, 1, 2].includes(Number(row.r)) ? Number(row.r) : 0,
+            revealedSteps:
+              Number.isInteger(Number(row.t)) && Number(row.t) >= 1
+                ? Math.min(50, Number(row.t))
+                : 1,
+          };
+          qStates.set(q.id, st);
+        });
+      }
+
+      if (Array.isArray(parsed.o)) {
+        parsed.o.forEach((n) => {
+          const q = byNum.get(String(n));
+          if (q) overviewOpenAnswers.add(q.id);
+        });
+      }
+    } catch (_) {
+      // 忽略損毀的作答 Cookie
+    }
+  }
 
   function getQState(qId) {
     if (!qStates.has(qId)) {
@@ -139,20 +224,41 @@
     if (metaEl && wk) {
       const sched = wk.schedule ? "<div><strong>教學進度：</strong>" + fmt.escapeHtml(wk.schedule) + "</div>" : "";
       const goals = wk.goals ? "<div><strong>學習重點：</strong>" + fmt.escapeHtml(wk.goals) + "</div>" : "";
+      const hasSubmeta = Boolean(sched || goals);
+      const toggleMetaBtn = hasSubmeta
+        ? '<button type="button" class="tool-btn" id="btnToggleWeekMeta" aria-expanded="' + (showWeekMeta ? "true" : "false") + '">' + (showWeekMeta ? "課綱重點 ▴" : "課綱重點 ▾") + "</button>"
+        : "";
       metaEl.innerHTML =
-        "<div>" +
+        '<div style="flex:1;min-width:220px;">' +
         '  <h1 class="week-title-main">' + fmt.escapeHtml(wk.weekLabel + "：" + wk.title) + "</h1>" +
-        '  <div class="week-submeta">' + sched + goals + "</div>" +
         "</div>" +
         '<div class="week-actions-right no-print">' +
-        '  <button type="button" class="tool-btn" id="btnResetWeekState" title="清除本週課堂標記與已揭曉答案">↺ 重置課堂標記</button>' +
-        "</div>";
+        toggleMetaBtn +
+        '  <button type="button" class="tool-btn" id="btnResetWeekState" title="清除本週作答 Cookie、標記與已揭曉答案">↺ 重置本週紀錄</button>' +
+        "</div>" +
+        (hasSubmeta
+          ? '<div class="week-submeta" id="weekSubmeta" style="width:100%;"' + (showWeekMeta ? "" : " hidden") + ">" + sched + goals + "</div>"
+          : "");
+
+      const metaToggleBtn = document.getElementById("btnToggleWeekMeta");
+      const submetaEl = document.getElementById("weekSubmeta");
+      if (metaToggleBtn && submetaEl) {
+        metaToggleBtn.addEventListener("click", () => {
+          showWeekMeta = !showWeekMeta;
+          submetaEl.hidden = !showWeekMeta;
+          metaToggleBtn.setAttribute("aria-expanded", showWeekMeta ? "true" : "false");
+          metaToggleBtn.textContent = showWeekMeta ? "課綱重點 ▴" : "課綱重點 ▾";
+        });
+      }
 
       const resetBtn = document.getElementById("btnResetWeekState");
       if (resetBtn) {
         resetBtn.addEventListener("click", () => {
-          wk.questions.forEach((q) => qStates.delete(q.id));
-          overviewOpenAnswers.clear();
+          wk.questions.forEach((q) => {
+            qStates.delete(q.id);
+            overviewOpenAnswers.delete(q.id);
+          });
+          if (fmt.deleteCookie) fmt.deleteCookie(weekCookieName(wk));
           tools.clearBoardCanvas();
           renderAll();
         });
@@ -181,9 +287,11 @@
         const btns = secQs
           .map(({ q, idx }) => {
             const st = getQState(q.id);
+            const isAnswered = st.selected !== null || (st.eliminated && st.eliminated.size > 0);
             const cls = [
               "rail-num-btn",
               idx === currentQIdx ? "is-current" : "",
+              isAnswered ? "is-answered" : "",
               st.revealStage > 0 ? "is-revealed" : "",
             ]
               .filter(Boolean)
@@ -487,6 +595,8 @@
         const key = btn.getAttribute("data-select-opt");
         st.selected = st.selected === key ? null : key;
         st.eliminated.delete(key);
+        saveWeekProgressCookie(wk);
+        renderQuestionRail(wk);
         renderStage();
       });
     });
@@ -500,6 +610,8 @@
           st.eliminated.add(key);
           if (st.selected === key) st.selected = null;
         }
+        saveWeekProgressCookie(wk);
+        renderQuestionRail(wk);
         renderStage();
       });
     });
@@ -508,6 +620,8 @@
       btn.addEventListener("click", () => {
         const val = btn.getAttribute("data-select-tf");
         st.selected = st.selected === val ? null : val;
+        saveWeekProgressCookie(wk);
+        renderQuestionRail(wk);
         renderStage();
       });
     });
@@ -517,6 +631,7 @@
     if (b1) {
       b1.addEventListener("click", () => {
         st.revealStage = st.revealStage >= 1 ? 0 : 1;
+        saveWeekProgressCookie(wk);
         renderQuestionRail(wk);
         renderStage();
       });
@@ -525,6 +640,7 @@
       b2.addEventListener("click", () => {
         st.revealStage = st.revealStage === 2 ? 1 : 2;
         if (st.revealStage === 2 && q.steps) st.revealedSteps = q.steps.length;
+        saveWeekProgressCookie(wk);
         renderQuestionRail(wk);
         renderStage();
       });
@@ -535,12 +651,14 @@
     if (nextStepBtn) {
       nextStepBtn.addEventListener("click", () => {
         st.revealedSteps = Math.min((q.steps || []).length, st.revealedSteps + 1);
+        saveWeekProgressCookie(wk);
         renderStage();
       });
     }
     if (allStepBtn) {
       allStepBtn.addEventListener("click", () => {
         st.revealedSteps = (q.steps || []).length;
+        saveWeekProgressCookie(wk);
         renderStage();
       });
     }
@@ -722,12 +840,14 @@
     if (btnExp) {
       btnExp.addEventListener("click", () => {
         wk.questions.forEach((q) => overviewOpenAnswers.add(q.id));
+        saveWeekProgressCookie(wk);
         renderStage();
       });
     }
     if (btnCol) {
       btnCol.addEventListener("click", () => {
-        overviewOpenAnswers.clear();
+        wk.questions.forEach((q) => overviewOpenAnswers.delete(q.id));
+        saveWeekProgressCookie(wk);
         renderStage();
       });
     }
@@ -752,6 +872,7 @@
         const id = btn.getAttribute("data-ov-toggle");
         if (overviewOpenAnswers.has(id)) overviewOpenAnswers.delete(id);
         else overviewOpenAnswers.add(id);
+        saveWeekProgressCookie(wk);
         renderStage();
       });
     });
@@ -931,11 +1052,15 @@
         } else {
           st.revealStage = 0;
         }
+        saveWeekProgressCookie(currentWeek());
+        renderQuestionRail(currentWeek());
         renderStage();
       } else if (e.key === "e" || e.key === "E") {
         e.preventDefault();
         st.revealStage = st.revealStage === 2 ? 0 : 2;
         if (st.revealStage === 2 && q.steps) st.revealedSteps = q.steps.length;
+        saveWeekProgressCookie(currentWeek());
+        renderQuestionRail(currentWeek());
         renderStage();
       } else if (["1", "2", "3", "4"].includes(e.key)) {
         const idx = Number(e.key) - 1;
@@ -943,10 +1068,14 @@
           const k = q.options[idx].key;
           st.selected = st.selected === k ? null : k;
           st.eliminated.delete(k);
+          saveWeekProgressCookie(currentWeek());
+          renderQuestionRail(currentWeek());
           renderStage();
         } else if (q.type === "true_false" && (idx === 0 || idx === 1)) {
           const tf = idx === 0 ? "○" : "✕";
           st.selected = st.selected === tf ? null : tf;
+          saveWeekProgressCookie(currentWeek());
+          renderQuestionRail(currentWeek());
           renderStage();
         }
       }
@@ -966,6 +1095,11 @@
       const resp = await fetch("data/" + SUBJECT + ".json", { cache: "no-cache" });
       if (!resp.ok) throw new Error("HTTP " + resp.status);
       subjectData = await resp.json();
+
+      // 還原各週 Cookie 作答紀錄
+      if (Array.isArray(subjectData.weeks)) {
+        subjectData.weeks.forEach((w) => loadWeekProgressCookie(w));
+      }
 
       // 還原 URL query (?week=14-adv&q=7&mode=overview)
       const params = new URLSearchParams(window.location.search);

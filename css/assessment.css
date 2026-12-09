@@ -4,9 +4,9 @@
    ========================================================================== */
 
 .assessment-shell {
-  max-width: 1420px;
+  max-width: min(96vw, 1840px);
   margin: 0 auto;
-  padding: 18px 22px 48px;
+  padding: 10px 18px 28px;
 }
 
 /* --------------------------------------------------------------------------
@@ -17,8 +17,8 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px 18px;
-  margin-bottom: 14px;
+  gap: 8px 12px;
+  margin-bottom: 8px;
 }
 
 .week-selector-row {
@@ -29,13 +29,13 @@
 }
 
 .week-tab-btn {
-  min-height: 38px;
-  padding: 6px 14px;
+  min-height: 32px;
+  padding: 4px 12px;
   border-radius: var(--radius-pill);
   border: 1px solid var(--rule-hairline);
   background: var(--paper-sheet);
   color: var(--ink-secondary);
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 600;
   display: inline-flex;
   align-items: center;
@@ -63,25 +63,28 @@
 .week-meta-strip {
   background: var(--paper-sheet);
   border-radius: var(--radius-lg);
-  padding: 14px 20px;
+  padding: 8px 16px;
   box-shadow: var(--shadow-sheet);
-  margin-bottom: 16px;
+  margin-bottom: 10px;
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
-  gap: 12px 24px;
+  gap: 8px 16px;
 }
 
 .week-title-main {
-  font-size: 20px;
+  font-size: 16.5px;
   font-weight: 700;
+  line-height: 1.35;
   color: var(--ink-primary);
 }
 
 .week-submeta {
-  margin-top: 4px;
-  font-size: 13.5px;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--rule-soft);
+  font-size: 13px;
   color: var(--ink-secondary);
   display: flex;
   flex-direction: column;
@@ -102,18 +105,18 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px 16px;
-  padding: 10px 16px;
+  gap: 6px 12px;
+  padding: 7px 14px;
   border-radius: var(--radius-lg);
   background: var(--paper-sheet);
   box-shadow: var(--shadow-sheet);
-  margin-bottom: 18px;
+  margin-bottom: 12px;
 }
 
 .rail-section-group {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
   flex-wrap: wrap;
 }
 
@@ -127,15 +130,15 @@
 
 .rail-num-btn {
   position: relative;
-  min-width: 36px;
-  height: 36px;
-  padding: 0 8px;
-  border-radius: 8px;
+  min-width: 30px;
+  height: 30px;
+  padding: 0 6px;
+  border-radius: 7px;
   border: 1px solid var(--rule-hairline);
   background: var(--paper-canvas);
   color: var(--ink-secondary);
   font-family: var(--font-mono);
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   display: inline-flex;
@@ -155,56 +158,72 @@
   color: var(--subject-ink-on-accent);
 }
 
+.rail-num-btn.is-answered:not(.is-revealed)::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--eval-focus);
+}
+
 .rail-num-btn.is-revealed::after {
   content: "";
   position: absolute;
-  top: 4px;
-  right: 4px;
+  top: 3px;
+  right: 3px;
   width: 6px;
   height: 6px;
   border-radius: 50%;
   background: var(--eval-correct);
 }
 
+.rail-num-btn.is-current.is-answered:not(.is-revealed)::after,
 .rail-num-btn.is-current.is-revealed::after {
   background: #FFFFFF;
 }
 
 /* --------------------------------------------------------------------------
-   講台主舞台：非對稱雙欄講台板 (44% / 56%) 與獨立單欄 (max 920px)
+   講台主舞台：題目與解答佔約 80% 視窗版面（雙欄 34% / 66% 與單欄 88vw）
    -------------------------------------------------------------------------- */
 .podium-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 20px;
+  gap: 16px;
   align-items: start;
 }
 
 .podium-grid.is-single {
-  max-width: 920px;
+  width: 100%;
+  max-width: min(88vw, 1560px);
   margin: 0 auto;
 }
 
 .podium-grid.is-split {
-  grid-template-columns: minmax(320px, 44%) minmax(0, 56%);
+  grid-template-columns: minmax(300px, 34%) minmax(0, 66%);
 }
 
 .paper-card {
   background: var(--paper-sheet);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-sheet);
-  padding: calc(24px * var(--stage-scale));
+  padding: 24px 30px;
+  min-height: 74vh;
+  display: flex;
+  flex-direction: column;
 }
 
 .context-panel {
   position: sticky;
-  top: calc(var(--nav-height) + 16px);
-  max-height: calc(100vh - var(--nav-height) - 36px);
+  top: calc(var(--nav-height) + 10px);
+  max-height: calc(100vh - var(--nav-height) - 22px);
   overflow-y: auto;
   background: var(--paper-sheet);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-sheet);
-  padding: 22px;
+  padding: 18px 20px;
 }
 
 .context-badge {
@@ -257,9 +276,9 @@
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding-bottom: 14px;
+  padding-bottom: 10px;
   border-bottom: 1px solid var(--rule-soft);
-  margin-bottom: 18px;
+  margin-bottom: 14px;
 }
 
 .q-header-left {
@@ -324,7 +343,7 @@
 .q-prompt {
   font-size: calc(19.5px * var(--stage-scale));
   font-weight: 500;
-  line-height: 1.78;
+  line-height: 1.62;
   color: var(--ink-primary);
   white-space: pre-line;
 }
@@ -558,8 +577,8 @@
 
 .option-main-btn {
   flex: 1;
-  min-height: 54px;
-  padding: 12px 16px;
+  min-height: 60px;
+  padding: 12px 18px;
   border-radius: var(--radius-md);
   border: 1px solid var(--rule-hairline);
   background: var(--paper-canvas);
@@ -580,14 +599,14 @@
 }
 
 .option-key {
-  width: 32px;
-  height: 32px;
+  width: 38px;
+  height: 38px;
   border-radius: 8px;
   background: var(--paper-sheet);
   border: 1px solid var(--rule-strong);
   color: var(--ink-primary);
   font-family: var(--font-mono);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
   display: grid;
   place-items: center;
@@ -678,7 +697,7 @@
 }
 
 .tf-btn {
-  min-height: 76px;
+  min-height: 84px;
   padding: 16px 20px;
   border-radius: var(--radius-lg);
   border: 1.5px solid var(--rule-hairline);
@@ -925,7 +944,7 @@
    講台底部換題列
    -------------------------------------------------------------------------- */
 .podium-nav-bar {
-  margin-top: 18px;
+  margin-top: 12px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1101,6 +1120,9 @@
 }
 
 @media (max-width: 980px) {
+  body {
+    --stage-scale: 1.25;
+  }
   .podium-grid.is-split {
     grid-template-columns: 1fr;
   }
@@ -1111,8 +1133,11 @@
 }
 
 @media (max-width: 680px) {
+  body {
+    --stage-scale: 1.1;
+  }
   .assessment-shell {
-    padding: 14px 14px 36px;
+    padding: 12px 12px 32px;
   }
   .stances-grid,
   .tf-grid,
@@ -1120,6 +1145,7 @@
     grid-template-columns: 1fr;
   }
   .paper-card {
-    padding: 18px;
+    padding: 16px;
+    min-height: auto;
   }
 }

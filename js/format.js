@@ -89,9 +89,52 @@ window.CLAFormat = (function () {
     return "";
   }
 
+  function setCookie(name, value, maxAgeSeconds) {
+    if (typeof document === "undefined") return;
+    const ttl = typeof maxAgeSeconds === "number" ? maxAgeSeconds : 15552000;
+    const secure =
+      typeof window !== "undefined" &&
+      window.location &&
+      window.location.protocol === "https:"
+        ? "; Secure"
+        : "";
+    document.cookie =
+      encodeURIComponent(name) +
+      "=" +
+      encodeURIComponent(String(value)) +
+      "; path=/; max-age=" +
+      Math.max(0, Math.floor(ttl)) +
+      "; SameSite=Lax" +
+      secure;
+  }
+
+  function getCookie(name) {
+    if (typeof document === "undefined" || !document.cookie) return null;
+    const encodedPrefix = encodeURIComponent(name) + "=";
+    const parts = document.cookie.split(";");
+    for (let i = 0; i < parts.length; i += 1) {
+      const item = parts[i].trim();
+      if (item.indexOf(encodedPrefix) === 0) {
+        try {
+          return decodeURIComponent(item.slice(encodedPrefix.length));
+        } catch (_) {
+          return null;
+        }
+      }
+    }
+    return null;
+  }
+
+  function deleteCookie(name) {
+    setCookie(name, "", 0);
+  }
+
   return {
     escapeHtml: escapeHtml,
     renderRichText: renderRichText,
     sanitizeUrl: sanitizeUrl,
+    setCookie: setCookie,
+    getCookie: getCookie,
+    deleteCookie: deleteCookie,
   };
 })();

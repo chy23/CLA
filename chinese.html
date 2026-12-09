@@ -37,9 +37,9 @@
         </div>
 
         <div class="segmented-control" role="group" aria-label="投影字級">
-          <button type="button" class="segmented-btn is-active" data-scale-choice="md" title="標準字級">標準</button>
-          <button type="button" class="segmented-btn" data-scale-choice="lg" title="投影大字">大字</button>
-          <button type="button" class="segmented-btn" data-scale-choice="xl" title="後排特大">特大</button>
+          <button type="button" class="segmented-btn is-active" data-scale-choice="md" title="標準投影 (160%)">160%</button>
+          <button type="button" class="segmented-btn" data-scale-choice="lg" title="加大投影 (180%)">180%</button>
+          <button type="button" class="segmented-btn" data-scale-choice="xl" title="特大投影 (200%)">200%</button>
         </div>
 
         <span class="timer-badge" id="headerTimerBadge" hidden>⏱ 01:00</span>
@@ -79,8 +79,14 @@
             </div>
             <div class="picker-settings">
               <label for="pickerRosterInput">班級人數（1～N號）</label>
-              <input class="picker-input" type="number" id="pickerRosterInput" min="2" max="60" value="28">
+              <input class="picker-input" type="number" id="pickerRosterInput" min="1" max="60" value="25">
             </div>
+            <div class="picker-vacant-row">
+              <label for="pickerVacantInput">空號／略過</label>
+              <input class="picker-vacant-input" type="text" id="pickerVacantInput" placeholder="如 4, 13, 18" autocomplete="off">
+              <button type="button" class="picker-vacant-toggle" id="pickerVacantToggle" aria-expanded="false">選號 ▾</button>
+            </div>
+            <div class="picker-vacant-grid" id="pickerVacantGrid" hidden aria-label="點擊座號設定空號"></div>
             <div class="action-row">
               <button type="button" class="tool-btn tool-btn--primary" id="pickerDrawBtn">抽出一位</button>
               <button type="button" class="tool-btn" id="pickerResetBtn">重洗</button>
