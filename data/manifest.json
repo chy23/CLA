@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:18:07+08:00",
+  "generatedAt": "2026-12-12T20:11:52+08:00",
   "subjects": {
     "chinese": {
       "subject": "chinese",
@@ -7,12 +7,11 @@
       "title": "115學年-1每週時事國語試題",
       "totalWeeks": 5,
       "totalSets": 5,
-      "totalQuestions": 65,
+      "totalQuestions": 85,
       "sourceFiles": [
-        "115學年-1每週時事國語試題.pdf",
-        "115學年-1每週時事國語試題_第15週.docx"
+        "115學年-1每週時事國語試題.pdf"
       ],
-      "updatedAt": "2026-12-07T22:18:07+08:00",
+      "updatedAt": "2026-12-12T20:11:52+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -20,7 +19,7 @@
           "weekLabel": "第 11 週",
           "title": "第七課〈跟著公共藝術去旅行〉",
           "schedule": "第十一冊第參單元「生活好藝術」第七課〈跟著公共藝術去旅行〉（翰林版）",
-          "questionCount": 10
+          "questionCount": 17
         },
         {
           "weekNumber": 12,
@@ -28,7 +27,7 @@
           "weekLabel": "第 12 週",
           "title": "第八課〈街頭藝術家〉",
           "schedule": "第十一冊第參單元「生活好藝術」第八課〈街頭藝術家〉（翰林版，作者：桂文亞）",
-          "questionCount": 10
+          "questionCount": 17
         },
         {
           "weekNumber": 13,
@@ -36,7 +35,7 @@
           "weekLabel": "第 13 週",
           "title": "第九課〈孫翠鳳和歌仔戲〉",
           "schedule": "第十一冊第參單元「生活好藝術」第九課〈孫翠鳳和歌仔戲〉（翰林版）",
-          "questionCount": 15
+          "questionCount": 17
         },
         {
           "weekNumber": 14,
@@ -44,7 +43,7 @@
           "weekLabel": "第 14 週",
           "title": "第十課〈過故人莊〉",
           "schedule": "第十一冊第肆單元 第十課〈過故人莊〉（翰林版，作者：唐・孟浩然）",
-          "questionCount": 15
+          "questionCount": 17
         },
         {
           "weekNumber": 15,
@@ -52,7 +51,7 @@
           "weekLabel": "第 15 週",
           "title": "第十一課〈走一段海岸〉",
           "schedule": "第十一冊第肆單元 第十一課〈走一段海岸〉（翰林版，作者：廖鴻基）",
-          "questionCount": 15
+          "questionCount": 17
         }
       ]
     },
@@ -64,11 +63,9 @@
       "totalSets": 5,
       "totalQuestions": 90,
       "sourceFiles": [
-        "115學年-1每週時事數學試題.docx",
-        "115學年-1每週時事數學試題_第15週.docx",
-        "115學年-1每週時事數學試題_進階補充.docx"
+        "115學年-1每週時事數學試題.docx"
       ],
-      "updatedAt": "2026-12-07T22:18:07+08:00",
+      "updatedAt": "2026-12-12T20:11:52+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -123,7 +120,7 @@
         "115學年-1每週時事社會試題.docx",
         "115學年-1每週時事社會試題_第15週.docx"
       ],
-      "updatedAt": "2026-12-07T22:18:07+08:00",
+      "updatedAt": "2026-12-12T20:11:52+08:00",
       "weeks": [
         {
           "weekNumber": 11,

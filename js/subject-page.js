@@ -223,7 +223,7 @@
     const metaEl = document.getElementById("weekMetaStrip");
     if (metaEl && wk) {
       const sched = wk.schedule ? "<div><strong>教學進度：</strong>" + fmt.escapeHtml(wk.schedule) + "</div>" : "";
-      const goals = wk.goals ? "<div><strong>學習重點：</strong>" + fmt.escapeHtml(wk.goals) + "</div>" : "";
+      const goals = wk.goals ? "<div><strong>學習重點：</strong>" + fmt.renderRichText(wk.goals) + "</div>" : "";
       const hasSubmeta = Boolean(sched || goals);
       const toggleMetaBtn = hasSubmeta
         ? '<button type="button" class="tool-btn" id="btnToggleWeekMeta" aria-expanded="' + (showWeekMeta ? "true" : "false") + '">' + (showWeekMeta ? "課綱重點 ▴" : "課綱重點 ▾") + "</button>"
@@ -369,7 +369,7 @@
     const dispNum = q.displayNumber || String(q.number);
     const numLabel = "第 " + dispNum + " 題";
     const ptsHtml = q.points ? '<span class="q-points">' + q.points + " 分</span>" : "";
-    const tagHtml = q.tag ? '<span class="q-tag-pill">' + fmt.escapeHtml(q.tag) + "</span>" : "";
+    const tagHtml = q.tag ? '<span class="q-tag-pill">' + fmt.renderRichText(q.tag) + "</span>" : "";
 
     let bodyHtml =
       '<div class="q-header">' +
@@ -738,7 +738,7 @@
           '<div class="q-header">' +
           '  <div class="q-header-left">' +
           '    <span class="q-num-badge">第 ' + fmt.escapeHtml(dispNum) + " 題</span>" +
-          (q.tag ? '<span class="q-tag-pill">' + fmt.escapeHtml(q.tag) + "</span>" : "") +
+          (q.tag ? '<span class="q-tag-pill">' + fmt.renderRichText(q.tag) + "</span>" : "") +
           (q.points ? '<span class="q-points">' + q.points + " 分</span>" : "") +
           "  </div>" +
           '  <div class="overview-q-actions no-print">' +

@@ -803,6 +803,40 @@ body.is-drawing .draw-canvas {
 }
 
 /* --------------------------------------------------------------------------
+   直式分數排版（取代 1/4、1/25 橫向斜線寫法）
+   -------------------------------------------------------------------------- */
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  line-height: 1.05;
+  margin: 0 0.16em;
+  font-size: 0.78em;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-indent: 0;
+}
+
+.math-frac-num,
+.math-frac-den {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 0 0.2em;
+}
+
+.math-frac-num {
+  padding-bottom: 0.08em;
+  border-bottom: max(1.5px, 0.09em) solid currentColor;
+}
+
+.math-frac-den {
+  padding-top: 0.1em;
+}
+
+/* --------------------------------------------------------------------------
    列印專用樣式（支援空白學習單與教師解答卷）
    -------------------------------------------------------------------------- */
 @media print {

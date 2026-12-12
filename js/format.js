@@ -29,6 +29,42 @@ window.CLAFormat = (function () {
       .trim();
   }
 
+  function buildFractionHtml(num, den) {
+    return (
+      '<span class="math-frac" aria-label="' + den + '分之' + num + '">' +
+      '<span class="math-frac-num">' + num + "</span>" +
+      '<span class="math-frac-den">' + den + "</span>" +
+      "</span>"
+    );
+  }
+
+  function formatInlineFractions(safeText) {
+    if (!safeText || safeText.indexOf("/") === -1) return safeText || "";
+
+    // 1. 先將運算子後方如 × (1/4) 的括號分數轉為直式分數
+    safeText = safeText.replace(
+      /([×÷+\-=＝]\s*)\(\s*([1-9]\d{0,3})\s*\/\s*([1-9]\d{0,3})\s*\)/g,
+      function (_, op, num, den) {
+        return op + buildFractionHtml(num, den);
+      }
+    );
+
+    // 2. 再將其餘獨立分數轉為直式分數（排除 11/09、11/30～12/04、YYYY/MM/DD 與小數比例）
+    safeText = safeText.replace(
+      /(^|[^\d/\\.:])([1-9]\d{0,3})\s*\/\s*([1-9]\d{0,3})(?![\d/\\.:])/g,
+      function (full, prefix, num, den, offset, str) {
+        const before = str.slice(Math.max(0, offset - 4), offset + prefix.length);
+        const after = str.slice(offset + full.length, offset + full.length + 4);
+        if (/[～~]/.test(before) || /[～~月日]/.test(after)) {
+          return full;
+        }
+        return prefix + buildFractionHtml(num, den);
+      }
+    );
+
+    return safeText;
+  }
+
   function renderTex(tex, displayMode) {
     if (window.katex && typeof window.katex.renderToString === "function") {
       try {
@@ -38,10 +74,10 @@ window.CLAFormat = (function () {
           strict: false,
         });
       } catch (_) {
-        return '<span class="math-fallback">' + escapeHtml(fallbackMathToText(tex)) + "</span>";
+        return '<span class="math-fallback">' + formatInlineFractions(escapeHtml(fallbackMathToText(tex))) + "</span>";
       }
     }
-    return '<span class="math-fallback">' + escapeHtml(fallbackMathToText(tex)) + "</span>";
+    return '<span class="math-fallback">' + formatInlineFractions(escapeHtml(fallbackMathToText(tex))) + "</span>";
   }
 
   function renderRichText(raw) {
@@ -65,8 +101,9 @@ window.CLAFormat = (function () {
       return "\u0000MATH" + idx + "\u0000";
     });
 
-    // 3. 安全跳脫 HTML，再轉 **粗體** 與換行
+    // 3. 安全跳脫 HTML，轉直式分數、**粗體** 與換行
     let safe = escapeHtml(text);
+    safe = formatInlineFractions(safe);
     safe = safe.replace(/\*\*([^*]+?)\*\*/g, "<strong>$1</strong>");
     safe = safe.replace(/\n/g, "<br>");
 

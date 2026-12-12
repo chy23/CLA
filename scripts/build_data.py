@@ -1149,6 +1149,7 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
         for idx, q in enumerate(wk["questions"], start=1):
             q.pop("_math_fmt", None)
             q["number"] = idx
+            q["displayNumber"] = str(idx)
             q["id"] = f"{subject}_w{id_prefix}_q{idx}"
             if q.get("sectionId") in sec_id_map:
                 q["sectionId"] = sec_id_map[q["sectionId"]]
@@ -1157,6 +1158,12 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
             for fig in q.get("figures", []):
                 fig_counter += 1
                 fig["id"] = f"w{id_prefix}_fig{fig_counter}"
+                if fig.get("caption"):
+                    fig["caption"] = re.sub(
+                        r"(第\d+週(?:（進階）)?\s*第)\d+(題)",
+                        rf"\g<1>{idx}\g<2>",
+                        fig["caption"],
+                    )
 
         skipped_nums = skipped_empty_by_week.get(wk["weekNumber"])
         if skipped_nums:
@@ -1195,6 +1202,7 @@ HARD_BREAK_RE = re.compile(
     r"|(?:\d+\.\s*){1,2}[（(]\s*[）)]"
     r"|題目\s*\d+\s*[：:]"
     r"|\d+\.\s*【"
+    r"|\d+\.\s+[^\n]{2,50}[（(]\d+\s*分[）)]\s*$"
     r"|\([A-D]\)"
     r"|\(\d+\)"
     r"|[●•]\s+"
@@ -1290,6 +1298,9 @@ def extract_pdf_stream(pdf_path: Path, subject: str) -> List[Dict[str, Any]]:
             merged.append(ent)
             continue
         if re.match(r"^題目\s*\d+\s*[：:]", prev_txt):
+            merged.append(ent)
+            continue
+        if re.match(r"^\d+\.\s+[^\n]{2,50}[（(]\d+\s*分[）)]\s*$", prev_txt):
             merged.append(ent)
             continue
         if re.match(r"^(?:第\s*[一二三四五六七八九十\d]+\s*週\s*[：:]|[壹貳參肆伍陸]、|【情境|各週目錄與試題導覽|班級[：:]|請回答[：:]?$|參考範例[：:]?$)", prev_txt):
@@ -1568,12 +1579,13 @@ def parse_pdf(path: Path, subject: str, subject_label: str, local_map: Dict[str,
             ctx_range = None
             continue
 
-        # 題目開頭（含修復 Google Docs PDF `7. 1. （ ）...`、`4. （ ）...`、`題目 7：...`）
+        # 題目開頭（含修復 Google Docs PDF `7. 1. （ ）...`、`4. （ ）...`、`題目 7：...`、`16. 標題（15 分）`）
         m_q_mc = re.match(r"^(?:\d+\.\s*){1,2}[（(]\s*[）)]\s*(.+)$", txt)
         m_q_app = re.match(r"^題目\s*(\d+)\s*[：:]\s*(.+?)(?:[（(](\d+)\s*分[）)])?$", txt)
         m_q_dx = re.match(r"^(\d+)\.\s*【(.+?)】(?:[（(](\d+)\s*分[）)])?(.*)$", txt)
+        m_q_num_pts = re.match(r"^(\d+)\.\s*(.+?)\s*[（(](\d+)\s*分[）)]\s*$", txt)
 
-        if m_q_mc or m_q_app or m_q_dx:
+        if m_q_mc or m_q_app or m_q_dx or m_q_num_pts:
             finalize_question()
             if in_context_body:
                 finalize_context()
@@ -1602,10 +1614,13 @@ def parse_pdf(path: Path, subject: str, subject_label: str, local_map: Dict[str,
             elif m_q_app:
                 q_tag = m_q_app.group(2).strip()
                 q_pts = int(m_q_app.group(3)) if m_q_app.group(3) else None
+            elif m_q_dx:
+                q_tag = m_q_dx.group(2).strip()
+                q_pts = int(m_q_dx.group(3)) if m_q_dx.group(3) else None
+                inline_rest = m_q_dx.group(4).strip()
             else:
-                q_tag = m_q_dx.group(2).strip()  # type: ignore[union-attr]
-                q_pts = int(m_q_dx.group(3)) if m_q_dx.group(3) else None  # type: ignore[union-attr]
-                inline_rest = m_q_dx.group(4).strip()  # type: ignore[union-attr]
+                q_tag = m_q_num_pts.group(2).strip()  # type: ignore[union-attr]
+                q_pts = int(m_q_num_pts.group(3))  # type: ignore[union-attr]
 
             if q_pts is None:
                 q_pts = extract_points_from_score_info(current_section["scoreInfo"])
@@ -1701,13 +1716,16 @@ def parse_pdf(path: Path, subject: str, subject_label: str, local_map: Dict[str,
     finalize_question()
     finalize_context()
 
-    # 清理暫存欄位與二度確認含圖情境只綁定確實參考圖表的題目
+    # 清理暫存欄位、依實際順序重編題號，並二度確認含圖情境只綁定確實參考圖表的題目
     for wk in weeks:
         ctx_by_id = {c["id"]: c for c in wk["contexts"]}
         for c in wk["contexts"]:
             c.pop("_assigned_count", None)
             c.pop("_expected_count", None)
-        for q in wk["questions"]:
+        for idx, q in enumerate(wk["questions"], start=1):
+            q["number"] = idx
+            q["displayNumber"] = str(idx)
+            q["id"] = f"{subject}_w{wk['weekNumber']}_q{idx}"
             if q["contextId"] and q["contextId"] in ctx_by_id:
                 ctx = ctx_by_id[q["contextId"]]
                 if ctx.get("figures") and not ctx.get("excerpt"):
@@ -2015,6 +2033,17 @@ def merge_week_variants(
 ) -> Dict[str, Any]:
     """將同一週次的基礎試卷與進階補充試卷合併為單一週次（基礎段落優先，進階段落接續並加上（進階）標示）。"""
     if base_wk is not None and adv_wk is None:
+        for idx, q in enumerate(base_wk.get("questions", []), start=1):
+            q["number"] = idx
+            q["displayNumber"] = str(idx)
+            q["id"] = f"{subject}_w{base_wk['weekNumber']}_q{idx}"
+            for fig in q.get("figures", []):
+                if fig.get("caption"):
+                    fig["caption"] = re.sub(
+                        r"(第\d+週(?:（進階）)?\s*第)\d+(題)",
+                        rf"\g<1>{idx}\g<2>",
+                        fig["caption"],
+                    )
         return base_wk
 
     src_list = [w for w in (base_wk, adv_wk) if w is not None]
@@ -2091,6 +2120,12 @@ def merge_week_variants(
                 fig_counter += 1
                 f_copy = dict(fig)
                 f_copy["id"] = f"w{wk_num}_fig{fig_counter}"
+                if f_copy.get("caption"):
+                    f_copy["caption"] = re.sub(
+                        r"(第\d+週(?:（進階）)?\s*第)\d+(題)",
+                        rf"\g<1>{q_counter}\g<2>",
+                        f_copy["caption"],
+                    )
                 new_q_figs.append(f_copy)
             q_copy["figures"] = new_q_figs
             merged["questions"].append(q_copy)

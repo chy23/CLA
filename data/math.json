@@ -4,11 +4,9 @@
   "title": "115學年-1每週時事數學試題",
   "subtitle": "本文件為 115 學年度新北市麗園國小六年級數學每週素養試題彙整，內容嚴格對應康軒版教材與課程計畫進度，深度融入真實時事、生活情境與安全必要情境，每週提供 15 題（5 題是非題＋5 題選擇題＋5 題應用題），格式統一為「題目－圖片－答案」，便於教師直接出題、投影教學與列印使用。",
   "sourceFiles": [
-    "115學年-1每週時事數學試題.docx",
-    "115學年-1每週時事數學試題_第15週.docx",
-    "115學年-1每週時事數學試題_進階補充.docx"
+    "115學年-1每週時事數學試題.docx"
   ],
-  "updatedAt": "2026-12-07T22:18:07+08:00",
+  "updatedAt": "2026-12-12T20:11:52+08:00",
   "metaNotes": [],
   "weeks": [
     {
@@ -52,7 +50,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "幾何概念辨析",
+          "tag": "",
           "prompt": "大圓的圓周長比小圓長，所以大圓的圓周率也比小圓的圓周率大。",
           "material": "",
           "subQuestions": [],
@@ -76,8 +74,8 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "建築防災時事",
-          "prompt": "根據台北 101 官方學習單，台北 101 88 樓風阻尼球直徑為 5.5 公尺。若工程人員實測這顆阻尼球最大圓周長後，再除以它的直徑 5.5 公尺，得到的數值大約是 3.14。",
+          "tag": "",
+          "prompt": "台北 101 大樓 88 樓的風阻尼球直徑為 5.5 公尺。若工程人員實測這顆阻尼球最大圓周長後，再除以它的直徑 5.5 公尺，得到的數值大約是 3.14。",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -88,19 +86,19 @@
           "answer": "○",
           "answerText": "",
           "steps": [],
-          "explanation": "圓周長 ÷ 直徑 = 圓周率 ≈ 3.14。",
+          "explanation": "圓周長 ÷ 直徑 = 圓周率 ≈ 3.14。（資料來源：台北 101 官方學習單）",
           "rubric": []
         },
         {
           "id": "math_w11_q3",
           "number": 3,
-          "displayNumber": "4",
+          "displayNumber": "3",
           "sourceNumber": 4,
           "sectionId": "w11_sec1",
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "實測方法判斷",
+          "tag": "",
           "prompt": "測量圓形光碟片時，只要用直尺量出光碟片的「半徑」，再把半徑乘以 3.14，就能算出這片光碟片的圓周長。",
           "material": "",
           "subQuestions": [],
@@ -118,14 +116,14 @@
         {
           "id": "math_w11_q4",
           "number": 4,
-          "displayNumber": "5",
+          "displayNumber": "4",
           "sourceNumber": 5,
           "sectionId": "w11_sec1",
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "氣象科普時事",
-          "prompt": "根據交通部中央氣象署數位導覽，新北市五分山氣象雷達站圓球狀天線罩的直徑為 11.6 公尺，因此這顆天線罩的最大圓周長必定超過 30 公尺。",
+          "tag": "",
+          "prompt": "新北市五分山氣象雷達站圓球狀天線罩的直徑為 11.6 公尺，因此這顆天線罩的最大圓周長必定超過 30 公尺。",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -136,20 +134,20 @@
           "answer": "○",
           "answerText": "",
           "steps": [],
-          "explanation": "圓周長 ≈ 11.6 × 3.14 = 36.424 (公尺)，確實超過 30 公尺（甚至不用精算，光用 11.6 × 3 = 34.8 就已大於 30）。",
+          "explanation": "圓周長 ≈ 11.6 × 3.14 = 36.424 (公尺)，確實超過 30 公尺。（資料來源：交通部中央氣象署數位導覽）",
           "rubric": []
         },
         {
           "id": "math_w11_q5",
           "number": 5,
-          "displayNumber": "7",
+          "displayNumber": "5",
           "sourceNumber": 7,
           "sectionId": "w11_sec2",
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "建築防災時事：台北 101 抗震風阻尼球",
-          "prompt": "台灣位於環太平洋地震帶且常有颱風侵襲，台北 101 大樓在 88 樓設置了重達 660 公噸的圓球形「調諧質量阻尼器」（風阻尼球）來減緩大樓搖晃。根據台北 101 官方學習單資料，這顆阻尼球的直徑為 5.5 公尺（如下圖示意圖）。若工程人員要用皮尺測量阻尼球最寬處（水平赤道圈）的圓周長，長度大約是多少公尺？（圓周率以 3.14 計算）",
+          "tag": "",
+          "prompt": "台灣位於環太平洋地震帶且常有颱風侵襲，台北 101 大樓在 88 樓設置了重達 660 公噸的圓球形防震「風阻尼球」來減緩大樓搖晃。根據台北 101 官方學習單資料，這顆阻尼球的直徑為 5.5 公尺（如下圖示意圖）。若工程人員要用皮尺測量阻尼球最寬處的一圈的圓周長，長度大約是多少公尺？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -158,7 +156,7 @@
           "figures": [
             {
               "id": "w11_fig1",
-              "caption": "第十一週_第7題_台北101風阻尼球示意圖",
+              "caption": "第11週 第5題配圖",
               "src": "assets/images/math/w11_q7.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -194,13 +192,13 @@
         {
           "id": "math_w11_q6",
           "number": 6,
-          "displayNumber": "8",
+          "displayNumber": "6",
           "sourceNumber": 8,
           "sectionId": "w11_sec2",
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "綠色交通情境：YouBike 2.0 前後輪的圓周率比較",
+          "tag": "",
           "prompt": "根據臺北市政府第二代 YouBike 設備規格，為了讓民眾起步更輕巧好騎，YouBike 2.0 採用「前小後大」的輪徑設計（前輪 24 吋，直徑約 61 公分；後輪 26 吋，直徑約 66 公分）。關於前輪和後輪「圓周長 ÷ 直徑」的結果，下列敘述何者正確？",
           "material": "",
           "subQuestions": [],
@@ -237,13 +235,13 @@
         {
           "id": "math_w11_q7",
           "number": 7,
-          "displayNumber": "9",
+          "displayNumber": "7",
           "sourceNumber": 9,
           "sectionId": "w11_sec2",
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "氣象科普時事：新北市五分山氣象雷達站天線罩",
+          "tag": "",
           "prompt": "矗立於新北市瑞芳五分山山頂的氣象雷達站，外型是一顆巨大的白色圓球。根據交通部中央氣象署數位導覽介紹，該圓球形雷達天線罩直徑為 11.6 公尺，可抵抗 17 級強風。若測得該天線罩最大圓周長約為 36.424 公尺，將此圓周長除以直徑 11.6 公尺，所得的數值代表什麼意義？",
           "material": "",
           "subQuestions": [],
@@ -280,13 +278,13 @@
         {
           "id": "math_w11_q8",
           "number": 8,
-          "displayNumber": "10",
+          "displayNumber": "8",
           "sourceNumber": 10,
           "sectionId": "w11_sec2",
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "實驗判讀情境：圓形瓶蓋實測數據除錯",
+          "tag": "",
           "prompt": "四位同學各自拿不同的圓形瓶蓋進行「認識圓周率」實測活動，並將直徑與圓周長記錄在下表中（如下圖紀錄表）。依據「圓周長大約是直徑的 3.14 倍」判斷，哪一位同學的測量結果最可能出現明顯錯誤？",
           "material": "",
           "subQuestions": [],
@@ -296,7 +294,7 @@
           "figures": [
             {
               "id": "w11_fig2",
-              "caption": "第十一週_第10題_圓形瓶蓋實測紀錄表",
+              "caption": "第11週 第8題配圖",
               "src": "assets/images/math/w11_q10.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -335,13 +333,13 @@
         {
           "id": "math_w11_q9",
           "number": 9,
-          "displayNumber": "11",
+          "displayNumber": "9",
           "sourceNumber": 11,
           "sectionId": "w11_sec3",
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "天文科普情境：地球與月球的圓周率比較",
+          "tag": "",
           "prompt": "科學博物館的太空特展展示地球與月球的模型與真實數據：地球赤道直徑約 12,742 公里，月球赤道直徑約 3,474 公里。",
           "material": "",
           "subQuestions": [
@@ -372,13 +370,13 @@
         {
           "id": "math_w11_q10",
           "number": 10,
-          "displayNumber": "12",
+          "displayNumber": "10",
           "sourceNumber": 12,
           "sectionId": "w11_sec3",
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "校園生態實測：測量校園老榕樹樹幹直徑",
+          "tag": "",
           "prompt": "自然課進行校園植物踏查，六年級同學想測量校園老榕樹樹幹的直徑，但無法直接把直尺穿過樹幹內部。於是小美拿軟皮尺繞著樹幹水平圍了一圈，量出樹圍剛好是 314 公分。",
           "material": "",
           "subQuestions": [
@@ -409,13 +407,13 @@
         {
           "id": "math_w11_q11",
           "number": 11,
-          "displayNumber": "13",
+          "displayNumber": "11",
           "sourceNumber": 13,
           "sectionId": "w11_sec3",
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "生活實驗情境：滾動鋁罐實測圓周長",
+          "tag": "",
           "prompt": "小明在書桌上做實驗，將一罐圓柱形運動飲料鋁罐平放，在接觸桌面的邊緣貼上小貼紙作為記號，對齊直尺的 0 公分刻度線後，筆直向前滾動整整 1 圈，記號點剛好再次回到桌面並停在直尺的 20.41 公分處（如下圖示意圖）。",
           "material": "",
           "subQuestions": [
@@ -436,7 +434,7 @@
           "figures": [
             {
               "id": "w11_fig3",
-              "caption": "第十一週_第13題_鋁罐滾動測圓周長示意圖",
+              "caption": "第11週 第11題配圖",
               "src": "assets/images/math/w11_q13.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -455,13 +453,13 @@
         {
           "id": "math_w11_q12",
           "number": 12,
-          "displayNumber": "14",
+          "displayNumber": "12",
           "sourceNumber": 14,
           "sectionId": "w11_sec3",
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "居家節能情境：電風扇安全保護網估算",
+          "tag": "",
           "prompt": "台灣夏季炎熱，家中常使用節能電風扇搭配冷氣省電。一款 14 吋立扇外圍圓形保護網的直徑為 40 公分（圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -493,14 +491,14 @@
         {
           "id": "math_w11_q13",
           "number": 13,
-          "displayNumber": "15",
+          "displayNumber": "13",
           "sourceNumber": 15,
           "sectionId": "w11_sec3",
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "藝文展覽時事：草間彌生巨型圓點南瓜雕塑",
-          "prompt": "2026 年 11 月藝文展覽展出日本藝術家草間彌生的巨型南瓜雕塑，根據新聞報導，這座雕塑的最大水平橫切面直徑達 8 公尺（圓周率以 3.14 計算）：",
+          "tag": "",
+          "prompt": "2026 年 11 月藝文展覽展出日本藝術家草間彌生的巨型南瓜雕塑，根據新聞報導，參考該展覽設計概念，假設這座展示底座的最大直徑為 8 公尺（圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
             {
@@ -571,7 +569,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "生活計算判斷",
+          "tag": "",
           "prompt": "已知一個圓形牆壁掛鐘的半徑是 15 公分，它的圓周長大約是 15 × 3.14 = 47.1 公分。",
           "material": "",
           "subQuestions": [],
@@ -595,7 +593,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "創客美勞情境",
+          "tag": "",
           "prompt": "在一張邊長 20 公分的正方形色紙裡，剪出一個最大的圓，這個圓的直徑是 20 公分，圓周長大約是 62.8 公分。",
           "material": "",
           "subQuestions": [],
@@ -619,7 +617,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "社區營造情境",
+          "tag": "",
           "prompt": "社區公園有一座圓周長為 31.4 公尺的圓形花圃，若圓周率以 3.14 計算，這座花圃的直徑大約是 10 公尺，半徑大約是 5 公尺。",
           "material": "",
           "subQuestions": [],
@@ -643,7 +641,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "綠色交通情境",
+          "tag": "",
           "prompt": "YouBike 2.0 的前輪直徑（24 吋）比後輪（26 吋）小，因此騎乘同一段路程時，前輪轉動的圈數會比後輪「少」。",
           "material": "",
           "subQuestions": [],
@@ -667,7 +665,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "校園體育情境",
+          "tag": "",
           "prompt": "將田徑操場兩端、半徑都是 10 公尺的兩個半圓形彎道合起來，它們的曲線弧長總和剛好等於一個直徑 20 公尺的完整圓的圓周長。",
           "material": "",
           "subQuestions": [],
@@ -685,14 +683,14 @@
         {
           "id": "math_w12_q6",
           "number": 6,
-          "displayNumber": "8",
+          "displayNumber": "6",
           "sourceNumber": 8,
           "sectionId": "w12_sec2",
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "公共工程時事：捷運環狀線地下段潛盾隧道",
-          "prompt": "根據新北市政府工程資訊，台北捷運環狀線地下段潛盾隧道的圓形外徑為 6.1 公尺。若工程團隊沿著該隧道圓形斷面的外圓周鋪設一圈防水止水環帶，這圈環帶的長度大約是多少公尺？（圓周率以 3.14 計算）",
+          "tag": "",
+          "prompt": "根據新北市政府工程資訊，台北捷運環狀線地下段圓形地下隧道的圓形外徑為 6.1 公尺。若工程團隊沿著該隧道圓形斷面的外圓周鋪設一圈防水環帶，這圈環帶的長度大約是多少公尺？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -728,13 +726,13 @@
         {
           "id": "math_w12_q7",
           "number": 7,
-          "displayNumber": "9",
+          "displayNumber": "7",
           "sourceNumber": 9,
           "sectionId": "w12_sec2",
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "綠色通勤情境：YouBike 2.0 騎乘距離計算",
+          "tag": "",
           "prompt": "小華每天騎 YouBike 2.0 上學，已知 YouBike 2.0 後輪為 26 吋（直徑約 66 公分）。某天小華從家裡騎到學校時，後輪總共向前轉動了 500 圈（輪胎未打滑，圓周率以 3.14 計算），請問這段路程大約是多少公尺？",
           "material": "",
           "subQuestions": [],
@@ -772,13 +770,13 @@
         {
           "id": "math_w12_q8",
           "number": 8,
-          "displayNumber": "10",
+          "displayNumber": "8",
           "sourceNumber": 10,
           "sectionId": "w12_sec2",
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "幾何概念辨析：兩圓半徑倍數與圓周長關係",
+          "tag": "",
           "prompt": "已知甲圓的半徑是乙圓半徑的 3 倍，關於甲、乙兩個圓的敘述，下列何者「錯誤」？",
           "material": "",
           "subQuestions": [],
@@ -813,13 +811,13 @@
         {
           "id": "math_w12_q9",
           "number": 9,
-          "displayNumber": "11",
+          "displayNumber": "9",
           "sourceNumber": 11,
           "sectionId": "w12_sec3",
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "單車賽事時事：2026 輪轉台灣單車挑戰賽",
+          "tag": "",
           "prompt": "2026 年 11 月登場的「輪轉台灣百 K 單車挑戰賽」，選手騎乘的標準公路車車輪外直徑約為 70 公分（圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -851,13 +849,13 @@
         {
           "id": "math_w12_q10",
           "number": 10,
-          "displayNumber": "12",
+          "displayNumber": "10",
           "sourceNumber": 12,
           "sectionId": "w12_sec3",
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "生活烘焙情境：正方形蛋糕盒與圓形蛋糕圍邊紙",
+          "tag": "",
           "prompt": "烘焙坊製作一款直徑 20 公分的圓形草莓蛋糕，剛好可以緊貼放進一個正方形紙盒內（如下圖俯視圖，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -878,7 +876,7 @@
           "figures": [
             {
               "id": "w12_fig1",
-              "caption": "第十二週_第12題_正方形蛋糕盒俯視圖",
+              "caption": "第12週 第10題配圖",
               "src": "assets/images/math/w12_q12.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -898,13 +896,13 @@
         {
           "id": "math_w12_q11",
           "number": 11,
-          "displayNumber": "13",
+          "displayNumber": "11",
           "sourceNumber": 13,
           "sectionId": "w12_sec3",
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "社區營造情境：圓形生態池圓周長反推半徑與地燈配置",
+          "tag": "",
           "prompt": "社區公園中央有一座圓形噴水生態池，管理員伯伯拿長捲尺沿著水池最外緣繞一圈，測得圓周長是 37.68 公尺（圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -915,7 +913,7 @@
             },
             {
               "label": "(2)",
-              "text": "若要在生態池外圍每隔 3.14 公尺安裝一盞太陽能景觀地燈（封閉圓形間隔數等於地燈數），一共需要安裝幾盞地燈？",
+              "text": "若想讓水池外圍擴大，使半徑比原本增加 1 公尺，新的生態池外圍圓周長大約是多少公尺？",
               "points": null
             }
           ],
@@ -925,24 +923,24 @@
           "figures": [],
           "options": [],
           "answer": "",
-          "answerText": "(1) 直徑 12 公尺；半徑 6 公尺\n(2) 12 盞",
+          "answerText": "(1) 直徑 12 公尺；半徑 6 公尺\n(2) 43.96 公尺",
           "steps": [
             "直徑 = 圓周長 ÷ 3.14 = 37.68 ÷ 3.14 = 12 (公尺)；半徑 = 12 ÷ 2 = 6 (公尺)。",
-            "封閉圓周上安裝地燈：地燈數量 = 圓周長 ÷ 間隔長 = 37.68 ÷ 3.14 = 12 (盞)。"
+            "新半徑 = 6 + 1 = 7 (公尺)，新直徑 = 7 × 2 = 14 (公尺)，新圓周長 = 14 × 3.14 = 43.96 (公尺)。"
           ],
-          "explanation": "直徑 = 圓周長 ÷ 3.14 = 37.68 ÷ 3.14 = 12 (公尺)；半徑 = 12 ÷ 2 = 6 (公尺)。\n封閉圓周上安裝地燈：地燈數量 = 圓周長 ÷ 間隔長 = 37.68 ÷ 3.14 = 12 (盞)。",
+          "explanation": "直徑 = 圓周長 ÷ 3.14 = 37.68 ÷ 3.14 = 12 (公尺)；半徑 = 12 ÷ 2 = 6 (公尺)。\n新半徑 = 6 + 1 = 7 (公尺)，新直徑 = 7 × 2 = 14 (公尺)，新圓周長 = 14 × 3.14 = 43.96 (公尺)。",
           "rubric": []
         },
         {
           "id": "math_w12_q12",
           "number": 12,
-          "displayNumber": "14",
+          "displayNumber": "12",
           "sourceNumber": 14,
           "sectionId": "w12_sec3",
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "校園體育情境：200 公尺田徑跑道內緣總長計算",
+          "tag": "",
           "prompt": "學校 200 公尺田徑場是由兩條長 37.2 公尺的直線跑道，以及左右兩端各一個半徑 20 公尺的半圓形彎道所組成（如下圖示意圖，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -963,7 +961,7 @@
           "figures": [
             {
               "id": "w12_fig2",
-              "caption": "第十二週_第14題_學校跑道內緣示意圖",
+              "caption": "第12週 第12題配圖",
               "src": "assets/images/math/w12_q14.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -983,13 +981,13 @@
         {
           "id": "math_w12_q13",
           "number": 13,
-          "displayNumber": "15",
+          "displayNumber": "13",
           "sourceNumber": 15,
           "sectionId": "w12_sec3",
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "機電工程情境：大小捲線盤收納網路線",
+          "tag": "",
           "prompt": "資訊組進行校園網路線整理，現場有兩個不同尺寸的圓形捲線盤：大捲線盤直徑 50 公分，小捲線盤直徑 30 公分（圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -1000,7 +998,7 @@
             },
             {
               "label": "(2)",
-              "text": "若要將一條長 15.7 公尺（即 1,570 公分）的網路線分別完整繞在兩個捲線盤上，大捲線盤和小捲線盤各需要轉動幾圈？",
+              "text": "若要將一條長 47.1 公尺（即 4,710 公分）的網路線分別完整繞在兩個捲線盤上，大捲線盤和小捲線盤各需要轉動幾圈？",
               "points": null
             }
           ],
@@ -1010,14 +1008,14 @@
           "figures": [],
           "options": [],
           "answer": "",
-          "answerText": "(1) 相差 62.8 公分\n(2) 大捲線盤需轉 10 圈；小捲線盤需轉 16 又 2/3 圈（或約 17 圈，若需整數圈完全收完則至少轉 17 圈）",
+          "answerText": "(1) 相差 62.8 公分\n(2) 大捲線盤需轉 30 圈；小捲線盤需轉 50 圈",
           "steps": [
             "大捲線盤 1 圈長度 = 50 × 3.14 = 157 (公分)；小捲線盤 1 圈長度 = 30 × 3.14 = 94.2 (公分)。",
             "1 圈線長差 = 157 - 94.2 = 62.8 (公分)（亦可利用直徑差計算：(50 - 30) × 3.14 = 20 × 3.14 = 62.8 公分）。",
-            "大捲線盤圈數 = 1,570 ÷ 157 = 10 (圈)。",
-            "小捲線盤圈數 = 1,570 ÷ 94.2 = 16.666... (圈) = 16 又 2/3 圈，故需轉動 17 圈才能將線完全收完。"
+            "大捲線盤圈數 = 4,710 ÷ 157 = 30 (圈)。",
+            "小捲線盤圈數 = 4,710 ÷ 94.2 = 50 (圈)。"
           ],
-          "explanation": "大捲線盤 1 圈長度 = 50 × 3.14 = 157 (公分)；小捲線盤 1 圈長度 = 30 × 3.14 = 94.2 (公分)。\n1 圈線長差 = 157 - 94.2 = 62.8 (公分)（亦可利用直徑差計算：(50 - 30) × 3.14 = 20 × 3.14 = 62.8 公分）。\n大捲線盤圈數 = 1,570 ÷ 157 = 10 (圈)。\n小捲線盤圈數 = 1,570 ÷ 94.2 = 16.666... (圈) = 16 又 2/3 圈，故需轉動 17 圈才能將線完全收完。",
+          "explanation": "大捲線盤 1 圈長度 = 50 × 3.14 = 157 (公分)；小捲線盤 1 圈長度 = 30 × 3.14 = 94.2 (公分)。\n1 圈線長差 = 157 - 94.2 = 62.8 (公分)（亦可利用直徑差計算：(50 - 30) × 3.14 = 20 × 3.14 = 62.8 公分）。\n大捲線盤圈數 = 4,710 ÷ 157 = 30 (圈)。\n小捲線盤圈數 = 4,710 ÷ 94.2 = 50 (圈)。",
           "rubric": []
         }
       ]
@@ -1063,7 +1061,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "幾何概念辨析",
+          "tag": "",
           "prompt": "一個半徑 10 公分的 1/2 圓（半圓）扇形，它的周長只要算出半圓弧長 20 × 3.14 ÷ 2 = 31.4 公分就可以了，不用再加上直徑。",
           "material": "",
           "subQuestions": [],
@@ -1087,7 +1085,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "扇形比例概念",
+          "tag": "",
           "prompt": "圓心角為 90 度的扇形，它的圓弧邊長（弧長）剛好是同半徑完整圓周長的 1/4。",
           "material": "",
           "subQuestions": [],
@@ -1111,7 +1109,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "生活消費情境",
+          "tag": "",
           "prompt": "把一個圓形大披薩平分成 6 等份，其中 1 份扇形披薩外圍的「餅皮弧線長度」，是原本整個大披薩圓周長的 1/6。",
           "material": "",
           "subQuestions": [],
@@ -1129,13 +1127,13 @@
         {
           "id": "math_w13_q4",
           "number": 4,
-          "displayNumber": "5",
+          "displayNumber": "4",
           "sourceNumber": 5,
           "sectionId": "w13_sec1",
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "交通安全情境",
+          "tag": "",
           "prompt": "汽車前擋風玻璃上的單支雨刷長 45 公分，刷過一次擺動 120 度，雨刷最外端點在玻璃上劃出的弧線長度相當於半徑 45 公分圓周長的 1/3。",
           "material": "",
           "subQuestions": [],
@@ -1153,13 +1151,13 @@
         {
           "id": "math_w13_q5",
           "number": 5,
-          "displayNumber": "6",
+          "displayNumber": "5",
           "sourceNumber": 6,
           "sectionId": "w13_sec2",
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "時事情境：2026 新北歡樂耶誕城圓弧星光舞台",
+          "tag": "",
           "prompt": "根據新北市觀光旅遊網活動資訊，2026 年 11 月 13 日盛大開城的「2026 新北歡樂耶誕城」在主燈區規劃了奇幻互動舞台。假設其中一座「半圓星光舞台」為半徑 10 公尺、圓心角 180 度的扇形（如下圖示意圖）。若工作人員要沿著舞台的「完整外圍邊界」（包含半圓弧線與一條直線舞台邊緣）圍上防撞警示燈條，共需要多長的燈條？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
@@ -1169,7 +1167,7 @@
           "figures": [
             {
               "id": "w13_fig1",
-              "caption": "第十三週_第6題_新北耶誕城半圓舞台示意圖",
+              "caption": "第13週 第5題配圖",
               "src": "assets/images/math/w13_q6.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -1205,13 +1203,13 @@
         {
           "id": "math_w13_q6",
           "number": 6,
-          "displayNumber": "8",
+          "displayNumber": "6",
           "sourceNumber": 8,
           "sectionId": "w13_sec2",
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "交通工程：臺北捷運路線圓弧轉彎段",
+          "tag": "",
           "prompt": "根據臺北市政府捷運工程局路網規劃資料，捷運一般路線最小曲率半徑定為 200 公尺。假設某段捷運高架路線通過一個半徑 200 公尺、圓心角 45 度的圓弧轉彎段（如下圖示意圖），請問這段轉彎軌道的弧長是多少公尺？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
@@ -1221,7 +1219,7 @@
           "figures": [
             {
               "id": "w13_fig2",
-              "caption": "第十三週_第8題_捷運圓弧轉彎段示意圖",
+              "caption": "第13週 第6題配圖",
               "src": "assets/images/math/w13_q8.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -1257,13 +1255,13 @@
         {
           "id": "math_w13_q7",
           "number": 7,
-          "displayNumber": "9",
+          "displayNumber": "7",
           "sourceNumber": 9,
           "sectionId": "w13_sec2",
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "生活工藝情境：摺疊圓扇展開周長",
+          "tag": "",
           "prompt": "一把摺疊圓扇完全打開後，剛好是一個半徑 12 公分、圓心角 120 度的扇形。請問這把扇子張開後的「整個扇形周長」是多少公分？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
@@ -1302,13 +1300,13 @@
         {
           "id": "math_w13_q8",
           "number": 8,
-          "displayNumber": "10",
+          "displayNumber": "8",
           "sourceNumber": 10,
           "sectionId": "w13_sec2",
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "幾何反推：已知扇形弧長求半徑",
+          "tag": "",
           "prompt": "社區公園裡有一個圓心角 60 度的扇形小花圃，園丁量出這個花圃的圓弧邊長（弧長）是 15.7 公尺。請問這個扇形花圃的「半徑」是多少公尺？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
@@ -1346,13 +1344,13 @@
         {
           "id": "math_w13_q9",
           "number": 9,
-          "displayNumber": "11",
+          "displayNumber": "9",
           "sourceNumber": 11,
           "sectionId": "w13_sec3",
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "時鐘幾何情境：教室掛鐘分針針尖移動距離",
+          "tag": "",
           "prompt": "教室牆上的圓形掛鐘，分針長度（半徑）為 15 公分。從上午 8:00 上課鐘響到 8:40 下課（共經過 40 分鐘，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -1384,13 +1382,13 @@
         {
           "id": "math_w13_q10",
           "number": 10,
-          "displayNumber": "12",
+          "displayNumber": "10",
           "sourceNumber": 12,
           "sectionId": "w13_sec3",
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "安全警示情境：社區停車場反光凸面鏡扇形防護框",
+          "tag": "",
           "prompt": "社區地下停車場出口轉彎處裝設了一面圓形廣角安全凸面鏡，半徑為 40 公分。為了提醒駕駛人注意視線死角，管委會在鏡面上劃出圓心角 270 度（3/4 圓）的反光警示扇形區域（如下圖示意圖，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -1411,7 +1409,7 @@
           "figures": [
             {
               "id": "w13_fig3",
-              "caption": "第十三週_第12題_凸面鏡扇形警示區示意圖",
+              "caption": "第13週 第10題配圖",
               "src": "assets/images/math/w13_q12.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -1430,13 +1428,13 @@
         {
           "id": "math_w13_q11",
           "number": 11,
-          "displayNumber": "13",
+          "displayNumber": "11",
           "sourceNumber": 13,
           "sectionId": "w13_sec3",
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "建築美學情境：正方形花窗內的 1/4 圓弧鐵藝周長",
+          "tag": "",
           "prompt": "老街文創園區修復傳統建築，在邊長 20 公分的正方形窗框內，以左下角為圓心、邊長 20 公分為半徑，設計了一道 1/4 圓弧形鍛鐵裝飾條，將花窗分成「陰影部分（扇形）」與「空白部分」（如下圖示意圖，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -1457,7 +1455,7 @@
           "figures": [
             {
               "id": "w13_fig4",
-              "caption": "第十三週_第13題_正方形花窗扇形示意圖",
+              "caption": "第13週 第11題配圖",
               "src": "assets/images/math/w13_q13.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -1477,13 +1475,13 @@
         {
           "id": "math_w13_q12",
           "number": 12,
-          "displayNumber": "14",
+          "displayNumber": "12",
           "sourceNumber": 14,
           "sectionId": "w13_sec3",
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "穿戴科技情境：智慧手錶圓形錶面電量進度條",
+          "tag": "",
           "prompt": "爸爸配戴的智慧運動手錶為直徑 4 公分（40 毫米）的圓形錶面，螢幕最外圍有一圈電量環形進度條。當電力剩下 75% 時，進度條顯示為圓心角 270 度的圓弧（圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -1572,36 +1570,12 @@
           "id": "math_w14_q1",
           "number": 1,
           "displayNumber": "1",
-          "sourceNumber": 1,
-          "sectionId": "w14_sec1",
-          "contextId": null,
-          "type": "true_false",
-          "points": null,
-          "tag": "公式推導概念",
-          "prompt": "把一個圓平分成許多等份的扇形後，交錯拼成一個近似長方形的圖形，這個近似長方形的「長」大約是原來圓的「圓周長的一半」，「寬」大約是原來圓的「半徑」。",
-          "material": "",
-          "subQuestions": [],
-          "bulletPrompts": [],
-          "stances": [],
-          "stancePrompt": "",
-          "figures": [],
-          "options": [],
-          "answer": "○",
-          "answerText": "",
-          "steps": [],
-          "explanation": "拼成的近似長方形面積等於圓面積，其長 = 圓周長 ÷ 2 = 半徑 × 3.14，寬 = 半徑，因此圓面積 = 半徑 × 3.14 × 半徑。",
-          "rubric": []
-        },
-        {
-          "id": "math_w14_q2",
-          "number": 2,
-          "displayNumber": "2",
           "sourceNumber": 2,
           "sectionId": "w14_sec1",
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "計算迷思判斷",
+          "tag": "",
           "prompt": "已知一個圓形餐墊的直徑是 20 公分，它的圓面積大約是 20 × 20 × 3.14 = 1,256 平方公分。",
           "material": "",
           "subQuestions": [],
@@ -1617,15 +1591,15 @@
           "rubric": []
         },
         {
-          "id": "math_w14_q3",
-          "number": 3,
-          "displayNumber": "3",
+          "id": "math_w14_q2",
+          "number": 2,
+          "displayNumber": "2",
           "sourceNumber": 3,
           "sectionId": "w14_sec1",
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "倍數變化概念",
+          "tag": "",
           "prompt": "當一個圓的半徑變成原來的 2 倍時，它的圓面積也會變成原來的 2 倍。",
           "material": "",
           "subQuestions": [],
@@ -1641,15 +1615,15 @@
           "rubric": []
         },
         {
-          "id": "math_w14_q4",
-          "number": 4,
-          "displayNumber": "4",
+          "id": "math_w14_q3",
+          "number": 3,
+          "displayNumber": "3",
           "sourceNumber": 4,
           "sectionId": "w14_sec1",
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "度量衡概念辨析",
+          "tag": "",
           "prompt": "一個半徑 2 公分的圓，算出的圓周長是 12.56 公分，圓面積是 12.56 平方公分，雖然數字都是 12.56，但兩者的單位與意義完全不同，不能互相比較大小。",
           "material": "",
           "subQuestions": [],
@@ -1665,15 +1639,15 @@
           "rubric": []
         },
         {
-          "id": "math_w14_q5",
-          "number": 5,
-          "displayNumber": "5",
+          "id": "math_w14_q4",
+          "number": 4,
+          "displayNumber": "4",
           "sourceNumber": 7,
           "sectionId": "w14_sec2",
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "綠能時事：台電離岸風機葉片掃風圓面積",
+          "tag": "",
           "prompt": "根據台電月刊《圖解電未來》介紹，台電離岸一期風力發電機的單片葉片長度（即旋轉半徑）達 62 公尺，相當於 19 層樓高。當這座風機的葉片迎風旋轉一整圈時，葉片在空中掃過的圓形面積大約是多少平方公尺？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
@@ -1708,6 +1682,50 @@
           "rubric": []
         },
         {
+          "id": "math_w14_q5",
+          "number": 5,
+          "displayNumber": "5",
+          "sourceNumber": 9,
+          "sectionId": "w14_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "根據交通部中央氣象署雷達回波說明，現行降雨雷達的「理想觀測半徑」為 75 公里，「較佳觀測半徑」為 150 公里。請問「較佳觀測範圍（半徑 150 公里）」的圓形涵蓋面積，是「理想觀測範圍（半徑 75 公里）」圓形面積的幾倍？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "2 倍"
+            },
+            {
+              "key": "B",
+              "text": "3 倍"
+            },
+            {
+              "key": "C",
+              "text": "4 倍"
+            },
+            {
+              "key": "D",
+              "text": "6.28 倍"
+            }
+          ],
+          "answer": "C",
+          "answerText": "",
+          "steps": [
+            "較佳觀測半徑是理想觀測半徑的 150 ÷ 75 = 2 (倍)。",
+            "半徑變為 2 倍時，圓面積變為原來的 2 × 2 = 4 倍。"
+          ],
+          "explanation": "較佳觀測半徑是理想觀測半徑的 150 ÷ 75 = 2 (倍)。\n半徑變為 2 倍時，圓面積變為原來的 2 × 2 = 4 倍。",
+          "rubric": []
+        },
+        {
           "id": "math_w14_q6",
           "number": 6,
           "displayNumber": "6",
@@ -1716,7 +1734,7 @@
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "創客製造情境：正方形壓克力板裁切最大圓飛盤",
+          "tag": "",
           "prompt": "學校創客教室有一塊邊長 20 公分的正方形壓克力板，學生使用雷射切割機在正中央切出一個最大的圓形飛盤（如下圖示意圖）。請問切完之後，四個角落剩下的灰色邊料總面積是多少平方公分？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
@@ -1726,7 +1744,7 @@
           "figures": [
             {
               "id": "w14_fig1",
-              "caption": "第十四週_第10題_正方形裁切最大圓示意圖",
+              "caption": "第14週 第6題配圖",
               "src": "assets/images/math/w14_q10.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -1769,7 +1787,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "方格紙估算情境：社區圓形生態池面積估算",
+          "tag": "",
           "prompt": "六年級學生進行社區踏查，在地圖方格紙上畫出社區圓形生態池的形狀（每一小格的邊長代表實際 1 公尺，面積為 1 平方公尺，如下圖示意圖）。",
           "material": "",
           "subQuestions": [
@@ -1790,7 +1808,7 @@
           "figures": [
             {
               "id": "w14_fig2",
-              "caption": "第十四週_第11題_方格紙估算生態池面積圖",
+              "caption": "第14週 第7題配圖",
               "src": "assets/images/math/w14_q11.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -1816,7 +1834,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "海綿校園情境：圓形生態池環形透水步道",
+          "tag": "",
           "prompt": "學校配合「海綿校園」政策，在直徑 10 公尺的圓形雨水生態池外圍，鋪設一圈寬度為 2 公尺的環形透水磚步道（如下圖示意圖，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -1837,7 +1855,7 @@
           "figures": [
             {
               "id": "w14_fig3",
-              "caption": "第十四週_第12題_生態池與環形步道示意圖",
+              "caption": "第14週 第8題配圖",
               "src": "assets/images/math/w14_q12.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -1864,7 +1882,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "社區設施翻新：由圓周長反推直排輪溜冰場面積",
+          "tag": "",
           "prompt": "市公所準備重新鋪設社區公園圓形直排輪溜冰場的彩色 PU 地坪。工務人員用長捲尺沿著溜冰場外圍繞一圈，測得圓周長剛好為 62.8 公尺（圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -1902,7 +1920,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "智慧農業情境：自動旋轉噴灌系統涵蓋面積比較",
+          "tag": "",
           "prompt": "桃園有機蔬菜示範農園在菜畦中央安裝了一座 360 度自動旋轉噴水器，水柱最遠可噴灑半徑 6 公尺的圓形菜園（圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -1941,7 +1959,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "公園景觀設計：大圓形廣場內的雙圓玫瑰花圃",
+          "tag": "",
           "prompt": "文化公園有一座半徑 10 公尺的大圓形廣場，景觀設計師在廣場內部規劃了 2 個並排、直徑各為 10 公尺的圓形玫瑰花圃，其餘灰色區域則鋪設綠地草皮（如下圖示意圖，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -1962,7 +1980,7 @@
           "figures": [
             {
               "id": "w14_fig4",
-              "caption": "第十四週_第15題_大圓廣場與雙圓花圃示意圖",
+              "caption": "第14週 第11題配圖",
               "src": "assets/images/math/w14_q15.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -1988,7 +2006,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "周長相等比面積迷思",
+          "tag": "",
           "prompt": "用兩條一樣長（都是 62.8 公分）的鐵絲，分別圍成一個正方形和一個圓形。因為兩條鐵絲一樣長，所以圍出來的正方形面積和圓形面積一樣大。",
           "material": "",
           "subQuestions": [],
@@ -2012,7 +2030,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "圓環面積公式迷思",
+          "tag": "",
           "prompt": "有一個外圓半徑 10 公分、內圓半徑 6 公分的圓環（甜甜圈形狀），它的面積只要算 (10 - 6) × (10 - 6) × 3.14 = 50.24 平方公分就可以了。",
           "material": "",
           "subQuestions": [],
@@ -2036,7 +2054,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "比與比值 ＋ 圓面積",
+          "tag": "",
           "prompt": "已知大圓直徑與小圓直徑的比是 5：2，那麼大圓面積與小圓面積的比值就是 25/4（即 6.25）。",
           "material": "",
           "subQuestions": [],
@@ -2060,7 +2078,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "等積異形概念",
+          "tag": "",
           "prompt": "把一個半徑 8 公分的圓沿著直徑剪成兩個半圓，將這兩個半圓重新拼成一排波浪狀圖形（未重疊），這兩個半圓合起來的「總面積」依然等於原本完整圓的面積，但「總周長」變長了。",
           "material": "",
           "subQuestions": [],
@@ -2084,7 +2102,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "觀光地標時事比較",
+          "tag": "",
           "prompt": "根據義大遊樂世界資料，高雄義大摩天輪直徑為 80 公尺；而台北美麗華百樂園摩天輪直徑為 70 公尺。義大摩天輪輪面所圍成的圓面積比美麗華摩天輪多了 (40 × 40 - 35 × 35) × 3.14 = 1,177.5 平方公尺。",
           "material": "",
           "subQuestions": [],
@@ -2108,7 +2126,7 @@
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "半導體科技時事：12 吋晶圓與 8 吋晶圓面積差",
+          "tag": "",
           "prompt": "台灣半導體晶圓代工領先全球（參考格羅方德晶圓廠規格），廠區常使用「12 吋晶圓（直徑約 300 毫米，即 30 公分）」與「8 吋晶圓（直徑約 200 毫米，即 20 公分）」進行晶片製造（如下圖對照圖）。請問一片 12 吋晶圓的表面積大約比一片 8 吋晶圓多了多少平方公分？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
@@ -2118,7 +2136,7 @@
           "figures": [
             {
               "id": "w14_fig5",
-              "caption": "第14週（進階） 第6題：12 吋晶圓與 8 吋晶圓面積差",
+              "caption": "第14週（進階） 第17題配圖",
               "src": "assets/images/math/w14_adv_q6.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -2161,7 +2179,7 @@
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "幾何極限思考：相同周長圍出的正方形與圓形面積差",
+          "tag": "",
           "prompt": "創客社團要用兩條長度都是 125.6 公分的軟性發光燈條，分別圍成一個「正方形」和一個「圓形」展示框。請問圍出來的「圓形」面積比「正方形」面積大約多了多少平方公分？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
@@ -2206,7 +2224,7 @@
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "經典進階幾何：圓內接最大正方形與剩餘草皮面積",
+          "tag": "",
           "prompt": "公園裡有一座直徑 20 公尺的圓形石板廣場，設計師在圓形廣場正中央鋪設一塊「四個頂點剛好都落在圓周上」的最大正方形花崗岩舞台（如下圖示意圖）。請問剩餘鋪設草皮的「灰色區域」總面積是多少平方公尺？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
@@ -2216,7 +2234,7 @@
           "figures": [
             {
               "id": "w14_fig6",
-              "caption": "第14週（進階） 第8題：圓內接最大正方形與剩餘草皮面積",
+              "caption": "第14週（進階） 第19題配圖",
               "src": "assets/images/math/w14_adv_q8.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -2259,7 +2277,7 @@
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "分數乘法 ＋ 圓面積：台北 101 阻尼球縮尺切面面積",
+          "tag": "",
           "prompt": "根據台北 101 官方學習單，台北 101 88 樓風阻尼球的直徑為 5.5 公尺（半徑 2.75 公尺）。工程團隊在地板上畫了一個半徑只有這顆阻尼球半徑 2/5 倍的檢修參考圓。請問這個檢修參考圓的面積大約是多少平方公尺？（圓周率以 3.14 計算，四捨五入取至小數點後第二位）",
           "material": "",
           "subQuestions": [],
@@ -2303,8 +2321,8 @@
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "公共工程 ＋ 小數圓環面積：潛盾隧道混凝土環片斷面",
-          "prompt": "捷運潛盾隧道採用圓形混凝土環片支撐地層。假設某段地下圓形隧道的外半徑為 3 公尺，內壁混凝土環片厚度為 0.5 公尺（即內半徑為 2.5 公尺，如下圖環狀斷面示意圖）。請問混凝土環片斷面（斜線區域）的面積是多少平方公尺？（圓周率以 3.14 計算）",
+          "tag": "",
+          "prompt": "捷運圓形地下隧道採用混凝土環片支撐地層。假設某段地下圓形隧道的外半徑為 3 公尺，內壁混凝土環片厚度為 0.5 公尺（即內半徑為 2.5 公尺，如下圖環狀斷面示意圖）。請問圓形地下隧道內壁結構（斜線區域）的面積是多少平方公尺？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -2313,7 +2331,7 @@
           "figures": [
             {
               "id": "w14_fig7",
-              "caption": "第14週（進階） 第10題：潛盾隧道混凝土環片斷面",
+              "caption": "第14週（進階） 第21題配圖",
               "src": "assets/images/math/w14_adv_q10.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -2354,7 +2372,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "圓面積 ＋ 比與比值 ＋ 經費分攤：雙圓廣場整修工程",
+          "tag": "",
           "prompt": "社區活動中心前方有大、小兩座圓形廣場，小圓廣場的直徑是 10 公尺，大圓廣場的直徑是 20 公尺（圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -2393,7 +2411,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "圓周長反推半徑 ＋ 圓環面積 ＋ 工程預算：市民噴水池步道",
+          "tag": "",
           "prompt": "市政府整建市民廣場的圓形噴水池，測得噴水池的圓周長是 37.68 公尺，周圍要鋪設一圈寬 2 公尺的環形防滑步道（如下圖示意圖，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -2414,7 +2432,7 @@
           "figures": [
             {
               "id": "w14_fig8",
-              "caption": "第14週（進階） 第12題：市民噴水池步道",
+              "caption": "第14週（進階） 第23題配圖",
               "src": "assets/images/math/w14_adv_q12.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -2440,7 +2458,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "等積轉換 ＋ 複合圓面積：太極造型生態水池",
+          "tag": "",
           "prompt": "農村再生社區打造了一座「太極陰陽魚」造型的生態水池，整體是一個直徑 12 公尺的大圓，內部以兩個直徑 6 公尺的半圓弧線平分為「深水區（灰色）」與「淺水區（白色）」（如下圖示意圖，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -2461,7 +2479,7 @@
           "figures": [
             {
               "id": "w14_fig9",
-              "caption": "第14週（進階） 第13題：太極造型生態水池",
+              "caption": "第14週（進階） 第24題配圖",
               "src": "assets/images/math/w14_adv_q13.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -2486,7 +2504,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "最大公因數 ＋ 圓面積 ＋ 剩餘廢料：創客木工坊裁切圓盤",
+          "tag": "",
           "prompt": "學校創客木工坊有一塊長 90 公分、寬 60 公分的長方形木板，老師要將它全部裁切成大小相同且「邊長最大」的正方形，再從每個正方形裡各自切出一個最大的圓形木盤（圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -2525,8 +2543,8 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "速率 ＋ 圓周長 ＋ 圓面積綜合：無人機巡檢太陽能光電場",
-          "prompt": "配合綠能發展，某縣市建置了一座圓形水面型太陽能光電場。巡檢無人機沿著光電場最外圍邊界以「分速 31.4 公尺」飛行，飛完整整一圈剛好花費 10 分鐘（圓周率以 3.14 計算）：",
+          "tag": "",
+          "prompt": "配合綠能發展，某縣市建置了一座圓形水面型太陽能光電場。巡檢無人機沿著光電場最外圍邊界以「分速 157 公尺」飛行，飛完整整一圈剛好花費 2 分鐘（圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
             {
@@ -2548,12 +2566,12 @@
           "answer": "",
           "answerText": "(1) 圓周長 314 公尺；半徑 50 公尺\n(2) 總面積 7,850 平方公尺；太陽能板鋪設面積 6,280 平方公尺",
           "steps": [
-            "圓周長 = 分速 × 時間 = 31.4 × 10 = 314 (公尺)。",
+            "圓周長 = 分速 × 時間 = 157 × 2 = 314 (公尺)。",
             "直徑 = 314 ÷ 3.14 = 100 (公尺)；半徑 = 100 ÷ 2 = 50 (公尺)。",
             "總面積 = 50 × 50 × 3.14 = 7,850 (平方公尺)。",
             "太陽能板面積 = 7,850 × (4/5) = 6,280 (平方公尺)。"
           ],
-          "explanation": "圓周長 = 分速 × 時間 = 31.4 × 10 = 314 (公尺)。\n直徑 = 314 ÷ 3.14 = 100 (公尺)；半徑 = 100 ÷ 2 = 50 (公尺)。\n總面積 = 50 × 50 × 3.14 = 7,850 (平方公尺)。\n太陽能板面積 = 7,850 × (4/5) = 6,280 (平方公尺)。",
+          "explanation": "圓周長 = 分速 × 時間 = 157 × 2 = 314 (公尺)。\n直徑 = 314 ÷ 3.14 = 100 (公尺)；半徑 = 100 ÷ 2 = 50 (公尺)。\n總面積 = 50 × 50 × 3.14 = 7,850 (平方公尺)。\n太陽能板面積 = 7,850 × (4/5) = 6,280 (平方公尺)。",
           "rubric": []
         }
       ]
@@ -2620,7 +2638,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "扇形大小比較",
+          "tag": "",
           "prompt": "當兩個扇形的半徑都相等時，圓心角越大的扇形，面積就越大。",
           "material": "",
           "subQuestions": [],
@@ -2644,7 +2662,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "倍數迷思判斷",
+          "tag": "",
           "prompt": "一個半徑 6 公分、圓心角 60 度的扇形面積是 18.84 平方公分；如果半徑保持 6 公分不變，只把圓心角放大 2 倍變成 120 度，它的面積會變成原來的 4 倍。",
           "material": "",
           "subQuestions": [],
@@ -2668,7 +2686,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "生活鐘面比例",
+          "tag": "",
           "prompt": "時鐘的分針從數字 12 順時針走到數字 3，旋轉的角度是 90 度，掃過的鐘面面積佔整個圓形鐘面的 1/4。",
           "material": "",
           "subQuestions": [],
@@ -2692,7 +2710,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "複合面積概念",
+          "tag": "",
           "prompt": "半徑 10 公分的 1/2 圓扇形面積，和直徑 10 公分的完整圓面積一樣大。",
           "material": "",
           "subQuestions": [],
@@ -2716,7 +2734,7 @@
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "交通安全必要情境：大貨車右轉「內輪差」危險扇形環帶",
+          "tag": "",
           "prompt": "根據交通部公路局與168 交通安全入口網宣導，大貨車轉彎的內輪差可達 3.5～4.5 公尺。某輛大貨車在路口右轉 90 度時，前輪外側轉彎半徑為 8 公尺、後輪內側轉彎半徑為 4 公尺（內輪差為 4 公尺，如下圖斜線區域）。請問騎士與行人必須避開的這塊「內輪差危險區域」面積是多少平方公尺？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
@@ -2726,7 +2744,7 @@
           "figures": [
             {
               "id": "w15_fig1",
-              "caption": "第15週 第7題：大貨車右轉「內輪差」危險扇形環帶",
+              "caption": "第15週 第5題配圖",
               "src": "assets/images/math/w15_q7.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -2769,7 +2787,7 @@
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "節慶時事：2026 新北歡樂耶誕城扇形光雕投影區",
+          "tag": "",
           "prompt": "在2026 新北歡樂耶誕城主燈區活動現場，主辦單位在廣場規劃了一座半徑 12 公尺、圓心角 150 度的扇形光雕投影觀眾區。請問這塊扇形觀眾區的地面面積是多少平方公尺？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
@@ -2813,7 +2831,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "時鐘掃過面積：學校大時鐘分針 45 分鐘掃過區域",
+          "tag": "",
           "prompt": "學校穿堂的大時鐘分針長度（半徑）為 20 公分。從上午 10:00 走到 10:45（共經過 45 分鐘，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -2851,7 +2869,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "智慧家居情境：圓形掃地機器人牆角清掃死角",
+          "tag": "",
           "prompt": "一台半徑 10 公分的圓形智慧掃地機器人在室內清掃，當它緊貼互相垂直的兩面牆角轉彎時，在牆角邊長 10 公分的正方形角落中，機器人無法碰觸到的灰色區域即為「清掃死角」（如下圖示意圖，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -2872,7 +2890,7 @@
           "figures": [
             {
               "id": "w15_fig2",
-              "caption": "第15週 第12題：圓形掃地機器人牆角清掃死角",
+              "caption": "第15週 第8題配圖",
               "src": "assets/images/math/w15_q12.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -2898,7 +2916,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "航太通訊時事：低軌衛星地面接收站扇形通聯區",
+          "tag": "",
           "prompt": "國家太空中心積極發展自主低軌通訊衛星。某地面接收站天線的理論最大通訊半徑為 12 公里，但因東側有高山地形阻擋，僅能在圓心角 240 度的無遮蔽扇形空域內進行穩定通聯（圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -2937,7 +2955,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "生態農場情境：長方形羊舍牆角拴繩活動範圍",
+          "tag": "",
           "prompt": "休閒農場有一座長 8 公尺、寬 6 公尺的長方形羊舍圍欄，主人用一條長 10 公尺的繩子將小羊拴在羊舍外側的直角頂點 A 處（羊無法進入圍欄內部，如下圖示意圖，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -2958,7 +2976,7 @@
           "figures": [
             {
               "id": "w15_fig3",
-              "caption": "第15週 第14題：長方形羊舍牆角拴繩活動範圍",
+              "caption": "第15週 第10題配圖",
               "src": "assets/images/math/w15_q14.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -2985,7 +3003,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "公共藝術情境：扇形彩虹光影拱門環帶面積",
+          "tag": "",
           "prompt": "公園藝術節打造了一座扇形彩虹光影地景拱門，外圓半徑 9 公尺、內圓半徑 6 公尺、圓心角為 120 度（如下圖灰色扇形環帶示意圖，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -3006,7 +3024,7 @@
           "figures": [
             {
               "id": "w15_fig4",
-              "caption": "第15週 第15題：扇形彩虹光影拱門環帶面積",
+              "caption": "第15週 第11題配圖",
               "src": "assets/images/math/w15_q15.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -3033,7 +3051,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "複合變因迷思",
+          "tag": "",
           "prompt": "甲扇形的半徑是乙扇形半徑的 2 倍，但甲扇形的圓心角只有乙扇形的 1/2，因此甲扇形的面積一定會和乙扇形一樣大。",
           "material": "",
           "subQuestions": [],
@@ -3057,7 +3075,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "多邊形內角和 ＋ 扇形合併",
+          "tag": "",
           "prompt": "在一個任意三角形的三個頂點上，分別以 6 公分為半徑，向三角形內部各畫出一個扇形，這三個扇形合起來的總面積剛好等於一個半徑 6 公分的半圓面積。",
           "material": "",
           "subQuestions": [],
@@ -3081,7 +3099,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "弧長與面積正比概念",
+          "tag": "",
           "prompt": "已知兩個半徑相同的扇形，如果甲扇形的弧長是乙扇形弧長的 3 倍，那麼甲扇形的面積也會是乙扇形面積的 3 倍。",
           "material": "",
           "subQuestions": [],
@@ -3105,7 +3123,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "扇形周長與面積辨析",
+          "tag": "",
           "prompt": "已知一個圓心角 90 度（1/4 圓）扇形的半徑是 10 公分，若圓周率以 3.14 計算，則這個扇形的「周長」是 35.7 公分，「面積」是 78.5 平方公分。",
           "material": "",
           "subQuestions": [],
@@ -3129,7 +3147,7 @@
           "contextId": null,
           "type": "true_false",
           "points": null,
-          "tag": "農業綠能時事",
+          "tag": "",
           "prompt": "根據農業部農業綠能知識中心研究，農地上「追日型太陽能板」會隨太陽方位轉動而產生遮蔭。若某座太陽能板轉動時在地面形成一個半徑 4 公尺、圓心角 90 度的扇形遮蔭區，該遮蔭區面積小於 15 平方公尺。",
           "material": "",
           "subQuestions": [],
@@ -3153,7 +3171,7 @@
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "體育時事：2026 臺北馬拉松終點扇形休息區（由弧長反推面積）",
+          "tag": "",
           "prompt": "於 2026 年 12 月 20 日開跑的2026 臺北馬拉松，終點設於「臺北田徑場」。主辦單位在廣場旁規劃了一座圓心角 90 度（1/4 圓）的扇形選手休息區，測得該區域外圍圓弧邊長（弧長）剛好是 31.4 公尺。請問這塊扇形休息區的面積是多少平方公尺？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
@@ -3198,7 +3216,7 @@
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "多邊形內角和合併扇形：三角形頂點扇形花圃",
+          "tag": "",
           "prompt": "社區公園有一塊邊長分別為 12 公尺、16 公尺、20 公尺的直角三角形草坪，園藝師在三個頂點處各自以 5 公尺為半徑，向草坪內部劃出三個扇形花圃（如下圖灰色區域）。請問這三個灰色扇形花圃合起來的總面積是多少平方公尺？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
@@ -3208,7 +3226,7 @@
           "figures": [
             {
               "id": "w15_fig5",
-              "caption": "第15週（進階） 第7題：三角形頂點扇形花圃",
+              "caption": "第15週（進階） 第18題配圖",
               "src": "assets/images/math/w15_adv_q7.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -3250,7 +3268,7 @@
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "複合扇形減法：半圓內雙小半圓拱門圖案",
+          "tag": "",
           "prompt": "景觀設計師在半徑 10 公分的大半圓造型板上，挖掉兩個直徑各為 10 公分的白色小半圓（如下圖灰色區域）。請問剩餘的灰色區域面積是多少平方公分？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
@@ -3260,7 +3278,7 @@
           "figures": [
             {
               "id": "w15_fig6",
-              "caption": "第15週（進階） 第8題：半圓內雙小半圓拱門圖案",
+              "caption": "第15週（進階） 第19題配圖",
               "src": "assets/images/math/w15_adv_q8.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -3303,7 +3321,7 @@
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "比與比值 ＋ 扇形面積：兩扇形面積最簡整數比",
+          "tag": "",
           "prompt": "甲扇形的半徑是 8 公分、圓心角是 90 度；乙扇形的半徑是 6 公分、圓心角是 120 度。請問「甲扇形面積」與「乙扇形面積」的最簡整數比是多少？",
           "material": "",
           "subQuestions": [],
@@ -3348,7 +3366,7 @@
           "contextId": null,
           "type": "choice",
           "points": null,
-          "tag": "農業綠能時事：追日型太陽能板 135° 扇形遮蔭區",
+          "tag": "",
           "prompt": "根據農業部農業綠能知識中心資料，農地上架設高 7 公尺的追蹤型太陽能板會隨太陽方位轉動。若某座太陽能板從清晨到正午轉動時，在地面掃出一個半徑 6 公尺、圓心角 135 度的扇形遮蔭區，請問這塊遮蔭區的面積是多少平方公尺？（圓周率以 3.14 計算）",
           "material": "",
           "subQuestions": [],
@@ -3392,7 +3410,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "四邊形內角和 360° ＋ 扇形合併：四邊形花台植栽區",
+          "tag": "",
           "prompt": "社區環保園區有一座任意四邊形的水泥花台，四個內角分別為 80 度、100 度、70 度、110 度。園藝師在四個頂點分別以 4 公尺為半徑，向花台內部劃出四塊扇形植栽區（如下圖灰色區域，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -3413,7 +3431,7 @@
           "figures": [
             {
               "id": "w15_fig7",
-              "caption": "第15週（進階） 第11題：四邊形花台植栽區",
+              "caption": "第15週（進階） 第22題配圖",
               "src": "assets/images/math/w15_adv_q11.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -3438,7 +3456,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "三角形與扇形複合面積：等腰直角三角形扣除 45° 扇形",
+          "tag": "",
           "prompt": "公園建置一座大型幾何藝術裝置，底邊與高都是 10 公尺的等腰直角三角形內，以左下角 45 度的頂點為圓心、10 公尺為半徑畫出一個空白的 45 度扇形（如下圖示意圖，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -3459,7 +3477,7 @@
           "figures": [
             {
               "id": "w15_fig8",
-              "caption": "第15週（進階） 第12題：等腰直角三角形扣除 45° 扇形",
+              "caption": "第15週（進階） 第23題配圖",
               "src": "assets/images/math/w15_adv_q12.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -3485,7 +3503,7 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "建築美學 ＋ 扇形環帶預算：生命樹圓弧閱讀角",
+          "tag": "",
           "prompt": "參考桃園市立圖書館新總館「生命樹」的環繞式圓弧空間概念，某校新建「圓弧閱讀角」，規劃為一個圓心角 120 度的扇形環帶地毯區，內圓弧半徑為 3 公尺，外圓弧半徑為 6 公尺（圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
@@ -3524,13 +3542,13 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "扇形周長反推半徑與面積：鐵絲圍成 1/4 圓扇形",
+          "tag": "",
           "prompt": "小明用一條長 35.7 公分的鐵絲，剛好圍成一個圓心角 90 度（1/4 圓）的扇形框架（包含 1 條弧長與 2 條半徑，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
             {
               "label": "(1)",
-              "text": "這個 1/4 圓扇形的半徑是多少公分？",
+              "text": "這個 1/4 圓扇形的半徑是多少公分？（提示：1/4 圓的弧長大約是半徑的 1.57 倍）",
               "points": null
             },
             {
@@ -3564,8 +3582,8 @@
           "contextId": null,
           "type": "applied",
           "points": null,
-          "tag": "障礙物拴繩進階：正三角形倉庫雙重轉角繞行",
-          "prompt": "農莊裡有一座邊長 6 公尺的正三角形（每個內角 60 度）倉庫，主人用一條長 12 公尺的繩子將看門狗拴在倉庫的一個頂點 A 處（狗無法進入倉庫內部，如下圖示意圖，圓周率以 3.14 計算）：",
+          "tag": "",
+          "prompt": "農莊裡有一座邊長 6 公尺的正三角形（每個內角 60 度）倉庫，主人用一條長 9 公尺的繩子將看門狗拴在倉庫的一個頂點 A 處（狗無法進入倉庫內部，如下圖示意圖，圓周率以 3.14 計算）：",
           "material": "",
           "subQuestions": [
             {
@@ -3585,7 +3603,7 @@
           "figures": [
             {
               "id": "w15_fig9",
-              "caption": "第15週（進階） 第15題：正三角形倉庫雙重轉角繞行",
+              "caption": "第15週（進階） 第26題配圖",
               "src": "assets/images/math/w15_adv_q15.png",
               "driveUrl": "",
               "sourceNote": ""
@@ -3593,14 +3611,14 @@
           ],
           "options": [],
           "answer": "",
-          "answerText": "(1) 300 度；376.8 平方公尺\n(2) 兩個轉角區合起來為 75.36 平方公尺；總活動面積為 452.16 平方公尺",
+          "answerText": "(1) 300 度；211.95 平方公尺\n(2) 兩個轉角區合起來為 18.84 平方公尺；總活動面積為 230.79 平方公尺",
           "steps": [
-            "主活動區圓心角 = 360 - 60 = 300 (度)，佔全圓的 300 ÷ 360 = 5/6；面積 = 12 × 12 × 3.14 × (5/6) = 120 × 3.14 = 376.8 (平方公尺)。",
-            "繞過兩側牆壁後，剩餘繩長 = 12 - 6 = 6 (公尺)，因正三角形外角為 180 - 60 = 120 (度)，兩側各有 1 個半徑 6 公尺、圓心角 120 度的扇形，合起來共 240 度（即 2/3 圓）。",
-            "兩個轉角區面積和 = 6 × 6 × 3.14 × (2/3) = 24 × 3.14 = 75.36 (平方公尺)。",
-            "小狗總活動面積 = 376.8 + 75.36 = 452.16 (平方公尺)。"
+            "主活動區圓心角 = 360 - 60 = 300 (度)，佔全圓的 300 ÷ 360 = 5/6；面積 = 9 × 9 × 3.14 × (5/6) = 211.95 (平方公尺)。",
+            "繞過兩側牆壁後，剩餘繩長 = 9 - 6 = 3 (公尺)，因正三角形外角為 180 - 60 = 120 (度)，兩側各有 1 個半徑 3 公尺、圓心角 120 度的扇形，合起來共 240 度（即 2/3 圓）。",
+            "兩個轉角區面積和 = 3 × 3 × 3.14 × (2/3) = 18.84 (平方公尺)。",
+            "小狗總活動面積 = 211.95 + 18.84 = 230.79 (平方公尺)。"
           ],
-          "explanation": "主活動區圓心角 = 360 - 60 = 300 (度)，佔全圓的 300 ÷ 360 = 5/6；面積 = 12 × 12 × 3.14 × (5/6) = 120 × 3.14 = 376.8 (平方公尺)。\n繞過兩側牆壁後，剩餘繩長 = 12 - 6 = 6 (公尺)，因正三角形外角為 180 - 60 = 120 (度)，兩側各有 1 個半徑 6 公尺、圓心角 120 度的扇形，合起來共 240 度（即 2/3 圓）。\n兩個轉角區面積和 = 6 × 6 × 3.14 × (2/3) = 24 × 3.14 = 75.36 (平方公尺)。\n小狗總活動面積 = 376.8 + 75.36 = 452.16 (平方公尺)。",
+          "explanation": "主活動區圓心角 = 360 - 60 = 300 (度)，佔全圓的 300 ÷ 360 = 5/6；面積 = 9 × 9 × 3.14 × (5/6) = 211.95 (平方公尺)。\n繞過兩側牆壁後，剩餘繩長 = 9 - 6 = 3 (公尺)，因正三角形外角為 180 - 60 = 120 (度)，兩側各有 1 個半徑 3 公尺、圓心角 120 度的扇形，合起來共 240 度（即 2/3 圓）。\n兩個轉角區面積和 = 3 × 3 × 3.14 × (2/3) = 18.84 (平方公尺)。\n小狗總活動面積 = 211.95 + 18.84 = 230.79 (平方公尺)。",
           "rubric": []
         }
       ]

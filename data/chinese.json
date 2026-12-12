@@ -4,10 +4,9 @@
   "title": "115學年-1每週時事國語試題",
   "subtitle": "",
   "sourceFiles": [
-    "115學年-1每週時事國語試題.pdf",
-    "115學年-1每週時事國語試題_第15週.docx"
+    "115學年-1每週時事國語試題.pdf"
   ],
-  "updatedAt": "2026-12-07T22:18:07+08:00",
+  "updatedAt": "2026-12-12T20:11:52+08:00",
   "metaNotes": [],
   "weeks": [
     {
@@ -21,15 +20,22 @@
         {
           "id": "w11_sec1",
           "label": "壹",
-          "title": "單選題與解答",
-          "scoreInfo": "每題 6 分，共 36 分",
-          "defaultType": "choice"
+          "title": "是非題",
+          "scoreInfo": "每題 4 分，共 20 分",
+          "defaultType": "true_false"
         },
         {
           "id": "w11_sec2",
           "label": "貳",
-          "title": "應用與情境題",
-          "scoreInfo": "共 4 題，共 64 分",
+          "title": "單選題",
+          "scoreInfo": "每題 5 分，共 50 分",
+          "defaultType": "choice"
+        },
+        {
+          "id": "w11_sec3",
+          "label": "參",
+          "title": "情境應用題",
+          "scoreInfo": "每題 15 分，共 30 分",
           "defaultType": "applied"
         }
       ],
@@ -37,24 +43,24 @@
         {
           "id": "w11_ctx1",
           "sectionId": "w11_sec1",
-          "title": "【情境一：捷運新線公共藝術巡禮】",
-          "intro": "為了迎接即將全線通車的新型大眾捷運系統，捷運工程局特別在沿線車站規劃「移動的美術館」公共藝術展，並發行了導覽手冊。請閱讀後回答第 1～3 題：",
-          "excerptTitle": "捷運導覽摺頁節錄：",
-          "excerpt": "「漫步在嶄新的車站大廳，穿過冷冽晨風的旅客，目光總會被中央一座以不鏽鋼鍛造、散發柔和光澤的巨型雕塑吸引。這件作品取名為《時空之印》，基座巧妙拓印了在地早期蕨類化石的紋理；另一側綠意盎然的戶外廣場上，花團錦簇之中佇立著幾隻神態自若的青銅梅花鹿，彷彿向來往行人眨眨眼。策展人表示，公共藝術的價值一方面在於活化冰冷的鋼筋水泥空間，另一方面更能喚起市民對土地歷史更迭的深層記憶。」",
+          "title": "【情境一：捷運新線公共藝術巡禮與生活中的 1% 魔法】",
+          "intro": "為了迎接即將全線通車的新型大眾捷運系統，捷運工程局特別在沿線車站規劃「移動的美術館」公共藝術展，並發行了導覽手冊。依據我國《文化藝術獎助及促進條例》規定，公有建築物應設置公共藝術，美化環境，其價值不得少於該建築物造價百分之一。請閱讀相關背景並判斷第 1～5 題是否正確（正確打 ○，錯誤打 ×）：",
+          "excerptTitle": "",
+          "excerpt": "",
           "figures": []
         },
         {
           "id": "w11_ctx2",
-          "sectionId": "w11_sec1",
-          "title": "【情境二：跨領域公共藝術法規與公共生活】",
-          "intro": "請閱讀以下取自《文化藝術獎助及促進條例》與當前公共政策報導的整理摘要，回答第 4～6題：",
-          "excerptTitle": "資訊閱讀站：生活中的 1% 魔法",
-          "excerpt": "依據我國《文化藝術獎助及促進條例》第 15 條規定：「公有建築物應設置公共藝術，美化環境，其價值不得少於該建築物造價百分之一。」這意味著不管是新建的市立圖書館、公立學校活動中心，還是高鐵與捷運站體，都必須將藝術融入民眾日常行走的動線中。然而，近年多座城市的公共藝術作品引發了熱烈討論：有民眾反映部分作品「只可遠觀不可褻玩」，缺乏互動性；也有地方團體指出部分設置廠商僅採購現成量產雕塑，失去與在地人文特色的連結。文化部為此修訂辦法，要求未來的公共藝術設置小組必須納入在地居民代表與藝術專業人士，加強民眾參與機制。",
+          "sectionId": "w11_sec2",
+          "title": "【情境二：捷運導覽摺頁與法規生活判讀】",
+          "intro": "請閱讀捷運導覽摺頁節錄：「漫步在嶄新的車站大廳，穿過冷冽晨風的旅客，目光總會被中央一座以不鏽鋼鍛造、散發柔和光澤的巨型雕塑吸引。這件作品取名為《時空之印》，基座巧妙拓印了在地早期蕨類化石的紋理；另一側綠意盎然的戶外廣場上，花團錦簇之中佇立著幾隻神態自若的青銅梅花鹿，彷彿向來往行人眨眨眼。策展人表示，公共藝術的價值一方面在於活化冰冷的鋼筋水泥空間，另一方面更能喚起市民對土地歷史更迭的深層記憶。」並回答第 6～15題：",
+          "excerptTitle": "",
+          "excerpt": "",
           "figures": []
         },
         {
           "id": "w11_ctx3",
-          "sectionId": "w11_sec2",
+          "sectionId": "w11_sec3",
           "title": "【情境三：探訪園區中的《大地之書》】",
           "intro": "學校六年級舉辦戶外教育踏查，小組來到市立藝文園區進行「公共藝術尋寶踏查活動」。現場有一件與課文介紹的《大地之書》相仿的戶外複合媒材裝置藝術，如下圖所示：",
           "excerptTitle": "",
@@ -63,7 +69,7 @@
             {
               "id": "w11_fig1",
               "caption": "情境三：探訪園區中的《大地之書》",
-              "src": "assets/images/chinese/w11_fig1.png",
+              "src": "assets/images/chinese/w11_fig1.jpg",
               "driveUrl": "",
               "sourceNote": ""
             }
@@ -77,8 +83,123 @@
           "displayNumber": "1",
           "sectionId": "w11_sec1",
           "contextId": "w11_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "課文〈跟著公共藝術去旅行〉是一篇記敘文，作者以自身走訪各地公共藝術的經\n驗，說明公共藝術能美化環境並拉近人與土地的距離。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "本課透過旅行視角介紹臺灣與日本的公共藝術作品，展現藝術融入日常生活的魅力。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w11_q2",
+          "number": 2,
+          "displayNumber": "2",
+          "sectionId": "w11_sec1",
+          "contextId": "w11_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "依據我國《文化藝術獎助及促進條例》，公有建築物及重大公共工程應設置公共藝\n術，且設置經費不得少於該建築物造價的十分之一。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "法定比例為不得少於該建築物造價的「百分之一（1%）」，而非十分之一。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w11_q3",
+          "number": 3,
+          "displayNumber": "3",
+          "sectionId": "w11_sec1",
+          "contextId": "w11_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "課文中介紹的《大地之書》結合了「翻開的書本」與「蕨類植物」造形，象徵向大\n自然學習與旺盛的生命力。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "作品以書籍與蕨類意象，傳達知識與自然生態共存共榮的理念。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w11_q4",
+          "number": 4,
+          "displayNumber": "4",
+          "sectionId": "w11_sec1",
+          "contextId": "w11_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "在青銅與不鏽鋼這兩種常見公共藝術材質中，青銅會隨著時間與空氣接觸而產生溫\n潤的色澤變化，不鏽鋼則具有堅固耐腐蝕、能反映周遭景物的特性。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "不同材質能呈現截然不同的視覺效果與時間對話感。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w11_q5",
+          "number": 5,
+          "displayNumber": "5",
+          "sectionId": "w11_sec1",
+          "contextId": "w11_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "公共藝術為了避免遭到風吹日曬或民眾觸碰損壞，應該一律鎖在博物館玻璃櫃中展\n示，禁止任何人靠近。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "公共藝術的核心精神在於走出展覽館，設置於街道、車站、廣場等開放空間與大眾互動。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w11_q6",
+          "number": 6,
+          "displayNumber": "6",
+          "sectionId": "w11_sec2",
+          "contextId": "w11_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "字音與字形辨析",
           "prompt": "小華閱讀導覽摺頁時標記了四個語詞，請選出字音或字形完全正確的選項：",
           "material": "",
@@ -108,17 +229,17 @@
           "answer": "B",
           "answerText": "",
           "steps": [],
-          "explanation": "(A) 冷「冽」音ㄌㄧㄝˋ；(C) 花團錦「簇」音ㄘㄨˋ；(D) 「佇」立音ㄓㄨˋ。",
+          "explanation": "依教育部《國語辭典簡編本》，「拓」印音ㄊㄚˋ；冷「冽」音ㄌㄧㄝˋ；花團錦「簇」音ㄘㄨˋ；「佇」立音ㄓㄨˋ。",
           "rubric": []
         },
         {
-          "id": "chinese_w11_q2",
-          "number": 2,
-          "displayNumber": "2",
-          "sectionId": "w11_sec1",
-          "contextId": "w11_ctx1",
+          "id": "chinese_w11_q7",
+          "number": 7,
+          "displayNumber": "7",
+          "sectionId": "w11_sec2",
+          "contextId": "w11_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "語境詞義置換",
           "prompt": "摺頁中提到「公共藝術喚起市民對土地歷史『更迭』的深層記憶」，若要替換句中的「更迭」一詞，且文意保持最通順適切，下列何者最適當？",
           "material": "",
@@ -152,13 +273,13 @@
           "rubric": []
         },
         {
-          "id": "chinese_w11_q3",
-          "number": 3,
-          "displayNumber": "3",
-          "sectionId": "w11_sec1",
-          "contextId": "w11_ctx1",
+          "id": "chinese_w11_q8",
+          "number": 8,
+          "displayNumber": "8",
+          "sectionId": "w11_sec2",
+          "contextId": "w11_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "句型與語意關係",
           "prompt": "文末提及：「公共藝術的價值一方面在於活化冰冷的鋼筋水泥空間，另一方面更能喚起市民對土地歷史更迭的深層記憶。」這句話在邏輯句型上屬於下列何者？",
           "material": "",
@@ -192,15 +313,15 @@
           "rubric": []
         },
         {
-          "id": "chinese_w11_q4",
-          "number": 4,
-          "displayNumber": "4",
-          "sectionId": "w11_sec1",
+          "id": "chinese_w11_q9",
+          "number": 9,
+          "displayNumber": "9",
+          "sectionId": "w11_sec2",
           "contextId": "w11_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "文本推論與理解",
-          "prompt": "根據上文與課文〈跟著公共藝術去旅行〉的敘述，下列哪一項最符合臺灣設置「公共藝術」的核心精神？",
+          "prompt": "根據導覽與課文〈跟著公共藝術去旅行〉的敘述，下列哪一項最符合臺灣設置「公共藝術」的核心精神？",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -232,15 +353,15 @@
           "rubric": []
         },
         {
-          "id": "chinese_w11_q5",
-          "number": 5,
-          "displayNumber": "5",
-          "sectionId": "w11_sec1",
+          "id": "chinese_w11_q10",
+          "number": 10,
+          "displayNumber": "10",
+          "sectionId": "w11_sec2",
           "contextId": "w11_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "素養生活應用：預算試算",
-          "prompt": "某市政府斥資新臺幣 8 億元興建全新的市立兒童科學圖書館。依據法定「不得少於建築物造價 1%」的規定，該工程至少應編列多少公共藝術設置經費？",
+          "prompt": "某市政府斥資新臺幣 8 億元興建全新的市立兒童科學圖書館。依據法定「不得少於建築物造價1%」的規定，該工程至少應編列多少公共藝術設置經費？",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -272,13 +393,13 @@
           "rubric": []
         },
         {
-          "id": "chinese_w11_q6",
-          "number": 6,
-          "displayNumber": "6",
-          "sectionId": "w11_sec1",
+          "id": "chinese_w11_q11",
+          "number": 11,
+          "displayNumber": "11",
+          "sectionId": "w11_sec2",
           "contextId": "w11_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "批判思考與公共議題判讀",
           "prompt": "某社區活動中心落成時，設置了一座名為《童年記憶》的青銅溜滑梯公共藝術。啟用半年後，管理委員會因擔心孩童攀爬造成銅雕磨損與安全疑慮，在作品周圍架設紅色塑膠警示帶與「嚴禁攀爬觸碰」告示牌。依據課文〈跟著公共藝術去旅行〉作者與公共藝術互動的觀點，下列評述何者最中肯？",
           "material": "",
@@ -312,15 +433,175 @@
           "rubric": []
         },
         {
-          "id": "chinese_w11_q7",
-          "number": 7,
-          "displayNumber": "7",
+          "id": "chinese_w11_q12",
+          "number": 12,
+          "displayNumber": "12",
           "sectionId": "w11_sec2",
+          "contextId": "w11_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：藝術家的創作理念",
+          "prompt": "根據課文〈跟著公共藝術去旅行〉對《大地之書》的介紹，作者為什麼說這件作品能帶領大家「向大地學習」？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "因為作品直接把學校課本埋在土裡"
+            },
+            {
+              "key": "B",
+              "text": "因為作品結合「翻開的書」與「蕨類植物」造形，象徵知識累積與大自然旺盛的生命力"
+            },
+            {
+              "key": "C",
+              "text": "因為作品旁邊設有大型的戶外補習班廣告"
+            },
+            {
+              "key": "D",
+              "text": "因為作品規定參觀者必須現場寫完一份考卷"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "《大地之書》以書本與蕨類象徵人文智慧與自然生態的結合。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w11_q13",
+          "number": 13,
+          "displayNumber": "13",
+          "sectionId": "w11_sec2",
+          "contextId": "w11_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：材質與空間意涵",
+          "prompt": "課文中提到楊英風的作品《分合隨緣》採用「不鏽鋼」材質製作，其鏡面反射特性與周邊環境產生什麼樣的互動效果？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "反射出周遭的天空、樹木與行人影像，讓作品隨時間與四季景色更迭而呈現不同風貌"
+            },
+            {
+              "key": "B",
+              "text": "故意刺傷路過行人的眼睛，提醒大家不要靠近"
+            },
+            {
+              "key": "C",
+              "text": "為了讓夜晚的街道完全變暗而設計"
+            },
+            {
+              "key": "D",
+              "text": "證明不鏽鋼比青銅更便宜"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [],
+          "explanation": "鏡面不鏽鋼能映照天光雲影與來往人群，使自然與人文風景融入雕塑之中。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w11_q14",
+          "number": 14,
+          "displayNumber": "14",
+          "sectionId": "w11_sec2",
+          "contextId": "w11_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：作品與在地記憶",
+          "prompt": "課文中介紹《花間小鹿》等公共藝術作品時，最強調公共藝術應與設置地點產生什麼連結？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "越顯眼突兀越好，完全不必理會當地歷史"
+            },
+            {
+              "key": "B",
+              "text": "結合在地的自然生態、人文特色或歷史記憶，成為居民生活的一部分"
+            },
+            {
+              "key": "C",
+              "text": "只要從國外進口現成雕像擺放即可"
+            },
+            {
+              "key": "D",
+              "text": "必須定期更換到不同國家展覽"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "結合在地特色與情感記憶，正是公共藝術與一般純藝術擺設最大的不同。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w11_q15",
+          "number": 15,
+          "displayNumber": "15",
+          "sectionId": "w11_sec2",
+          "contextId": "w11_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "篇章主旨與素養省思",
+          "prompt": "課文標題〈跟著公共藝術去旅行〉傳達了什麼樣的生活觀點？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "只有買機票出國旅遊時，才能看見真正的藝術品"
+            },
+            {
+              "key": "B",
+              "text": "只要留心觀察日常經過的街道、公園與車站，處處都能展開一場美的旅行"
+            },
+            {
+              "key": "C",
+              "text": "公共藝術只適合當作導航地圖上的地標，沒有欣賞價值"
+            },
+            {
+              "key": "D",
+              "text": "藝術家應該每天把作品搬到不同城市旅行"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "標題鼓勵讀者帶著發現美的眼睛，在日常生活中處處體驗公共藝術帶來的驚喜。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w11_q16",
+          "number": 16,
+          "displayNumber": "16",
+          "sectionId": "w11_sec3",
           "contextId": "w11_ctx3",
           "type": "applied",
-          "points": 14,
-          "tag": "圖表與現場導覽解讀",
-          "prompt": "請仔細觀察圖中的作品造型、觀眾互動以及解說牌設計，回答下列問題：",
+          "points": 15,
+          "tag": "圖表解讀與導覽標語實作",
+          "prompt": "請仔細觀察上圖作品造形、觀眾互動與解說牌，回答下列問題：",
           "material": "",
           "subQuestions": [
             {
@@ -330,8 +611,8 @@
             },
             {
               "label": "(2)",
-              "text": "解說牌右下方附有 QR Code 與「掃描了解更多」字樣。如果從數位導覽與推廣公共藝術的角度來看，這項設計能提供現場參觀者哪些傳統靜態文字牌無法達到的好處？（至少寫出兩點）（6 分）",
-              "points": 6
+              "text": "解說牌右下方附有 QR Code 與「掃描了解更多」字樣。請說明數位導覽能提供傳統文字牌無法達到的好處，並請運用「擬人」或「譬喻」修辭，為本作品寫一句 30 字以內的語音導覽吸引標語。（7 分）",
+              "points": 7
             }
           ],
           "bulletPrompts": [],
@@ -340,21 +621,21 @@
           "figures": [],
           "options": [],
           "answer": "",
-          "answerText": "(1) 書籍象徵智慧與閱讀，蕨類象徵大自然與旺盛生命力，兩者結合象徵向大地學習；\n(2) QR Code 可提供影音多媒體導覽、外語及手語無障礙服務、互動體驗。",
+          "answerText": "(1) 書籍象徵智慧與閱讀，蕨類象徵大自然與旺盛生命力，兩者結合象徵向大地學習、知識與自然共生共榮。（8 分）\n(2) 好處：提供影音多媒體、外語與語音無障礙輔助；標語範例：「快翻開這本綠意盎然的大地之書，讓小蕨類向您訴說泥土的祕密吧！」（運用擬人／譬喻，30字內且切合主題）（7分）",
           "steps": [],
           "explanation": "",
           "rubric": []
         },
         {
-          "id": "chinese_w11_q8",
-          "number": 8,
-          "displayNumber": "8",
-          "sectionId": "w11_sec2",
-          "contextId": "w11_ctx3",
+          "id": "chinese_w11_q17",
+          "number": 17,
+          "displayNumber": "17",
+          "sectionId": "w11_sec3",
+          "contextId": null,
           "type": "applied",
-          "points": 14,
-          "tag": "修辭與語文運用實作",
-          "prompt": "課文中作者運用了豐富的摹寫與修辭手法，描寫公共藝術帶來的視覺感受與生命力。請你運用本課所學的兩種修辭手法（譬喻、擬人、設問、類疊中任選兩種），為圖中的公共藝術作品寫下一段約 60～80 字的導覽語音廣播文案，吸引路過的民眾停下腳步欣賞。(作答時請在括號內註明你所使用的兩種修辭名稱)",
+          "points": 15,
+          "tag": "公共藝術公民提案與維護思辨",
+          "prompt": "你所就讀的學校即將新建一棟「永續多元學習大樓」，學校召開「校園公共藝術公民提案大會」。請你代表班級撰寫一份提案，包含作品名稱、設置地點、主要材質，並請在理念說明中務必包含一組並列複句「一方面……另一方面……」，同時具體提出兼顧「作品長久保存」與「親近互動」的管理巧思。（80～120 字）",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -363,99 +644,21 @@
           "figures": [],
           "options": [],
           "answer": "",
-          "answerText": "範例：「（擬人、譬喻）這座靜靜佇立的《大地之書》，正悄悄向過往的旅人眨眨眼呢！那一葉葉翠綠的蕨類，如同破土而出的希望音符，正在石板廣場上彈奏著大自然的綠色交響樂。快放慢腳步，翻閱這本永遠讀不倦的大地之歌吧！」",
+          "answerText": "參考範例：\n- 名稱：《乘風飛翔的知識之翼》\n- 地點：圖書館前中庭草坪\n- 材質：不鏽鋼鏡面烤漆與樟木基座\n- 設計與維護理念：本作品以展翅白頭翁與翻開的百科全書為造形。一方面美化校園硬質景觀，另一方面激勵同學迎向風浪、展翅翱翔。為了兼顧親近與保存，我們在基座周圍鋪設透水軟質木屑，並設立學生志工認養維護制度，讓大家在親近休憩時也能共同愛護作品。",
           "steps": [],
           "explanation": "",
           "rubric": [
             {
-              "score": "4分",
-              "text": "準確標註並使用兩種修辭"
+              "score": "5分",
+              "text": "欄位完整且切合主題"
             },
             {
-              "score": "6分",
-              "text": "文句流暢生動切合情境"
+              "score": "5分",
+              "text": "理念說明通順並正確運用「一方面……另一方面……」"
             },
             {
-              "score": "4分",
-              "text": "字數符合60～80字且無錯別字"
-            }
-          ]
-        },
-        {
-          "id": "chinese_w11_q9",
-          "number": 9,
-          "displayNumber": "9",
-          "sectionId": "w11_sec2",
-          "contextId": null,
-          "type": "applied",
-          "points": 18,
-          "tag": "公共藝術企劃提案——「我們校園的 1% 亮點」",
-          "prompt": "你所就讀的學校即將新建一棟「永續多元學習大樓」，學校召開「校園公共藝術公民提案大會」，徵求高年級學生的創意發想。請你代表班級撰寫一份簡要的提案構想：",
-          "material": "",
-          "subQuestions": [],
-          "bulletPrompts": [
-            "作品暫定名稱：（2 分）",
-            "預計設置地點（如：穿堂、中庭花園、圖書館入口等）：（2 分）",
-            "主要選用材質（請參考課本提到的青銅、不鏽鋼、石雕、木材或環保綠建材）：（2分）",
-            "設計理念說明：請具體說明作品造形、想要呈現的學校精神或在地文化特色，並請在說明中務必包含一組並列複句「一方面……另一方面……」。（80～120 字）（12分）"
-          ],
-          "stances": [],
-          "stancePrompt": "",
-          "figures": [],
-          "options": [],
-          "answer": "",
-          "answerText": "名稱：《乘風飛翔的知識之翼》；地點：圖書館前中庭草坪；材質：不鏽鋼鏡面烤漆與樟木基座。\n理念範例：這座雕塑造形取自校園常見的白頭翁與翻開的百科全書。本作品一方面能美化校園中庭的硬質步道景觀，另一方面更能激勵每位同學勇於迎向風浪、展翅翱翔。",
-          "steps": [],
-          "explanation": "",
-          "rubric": [
-            {
-              "score": "",
-              "text": "完整填寫各項提案資訊，理念說明切合主題且正確運用並列複句「一方面……另一方面……」"
-            }
-          ]
-        },
-        {
-          "id": "chinese_w11_q10",
-          "number": 10,
-          "displayNumber": "10",
-          "sectionId": "w11_sec2",
-          "contextId": null,
-          "type": "applied",
-          "points": 18,
-          "tag": "生活議題思辨與問題解決",
-          "prompt": "在真實生活中，戶外公共藝術常面臨「日曬雨淋、自然氧化，或是人為觸摸塗鴉」的維護困境。有些城市選擇「定期將雕塑重新打磨拋光、塗上厚厚的防護漆」，也有藝術家認為「歲月留下的青銅銅綠與常民觸碰產生的溫潤光澤，才是作品與時間對話的證明」。\n請閱讀以下兩種立場，寫出你的觀點：",
-          "material": "",
-          "subQuestions": [],
-          "bulletPrompts": [],
-          "stances": [
-            {
-              "label": "立場甲（物業管理導向）",
-              "text": "公共藝術花費公帑設置，必須維持出廠時的嶄新外觀，應設置防護柵欄禁止觸摸，以降低修繕成本。"
-            },
-            {
-              "label": "立場乙（開放參與導向）",
-              "text": "公共藝術本屬於公眾，若因害怕損耗而隔離人群，便失去了公共藝術融入生活的初衷。"
-            }
-          ],
-          "stancePrompt": "請回答：\n你比較支持哪一種立場？或者你有折衷的解決策略？請結合**「藝術品保存」**與**「民眾親近互動」**兩個層面，具體提出你的理由以及一項切實可行的管理/教育方案（例如：認養制度、材質選擇、解說體驗設計等）。（字數約 120～150 字）",
-          "figures": [],
-          "options": [],
-          "answer": "",
-          "answerText": "範例：支持開放參與的折衷策略。建議採行「社區/學生認養與導覽教育」：設置溫馨提示說明正確觸摸方式，並由志工團隊定期為銅雕上保養蠟，既讓大家親近藝術又培養愛護公物素養。",
-          "steps": [],
-          "explanation": "",
-          "rubric": [
-            {
-              "score": "10分",
-              "text": "立場明確且兼顧保存與互動兩面向"
-            },
-            {
-              "score": "6分",
-              "text": "提出具體可行之解決或教育策略"
-            },
-            {
-              "score": "2分",
-              "text": "邏輯通順用詞得體"
+              "score": "5分",
+              "text": "提出兼顧保存與親近之具體方案"
             }
           ]
         }
@@ -472,15 +675,22 @@
         {
           "id": "w12_sec1",
           "label": "壹",
-          "title": "單選題與解答",
-          "scoreInfo": "每題 6 分，共 36 分",
-          "defaultType": "choice"
+          "title": "是非題",
+          "scoreInfo": "每題 4 分，共 20 分",
+          "defaultType": "true_false"
         },
         {
           "id": "w12_sec2",
           "label": "貳",
-          "title": "情境應用題與評分規準",
-          "scoreInfo": "共 4 題，共 64 分",
+          "title": "單選題",
+          "scoreInfo": "每題 5 分，共 50 分",
+          "defaultType": "choice"
+        },
+        {
+          "id": "w12_sec3",
+          "label": "參",
+          "title": "情境應用題",
+          "scoreInfo": "每題 15 分，共 30 分",
           "defaultType": "applied"
         }
       ],
@@ -488,24 +698,24 @@
         {
           "id": "w12_ctx1",
           "sectionId": "w12_sec1",
-          "title": "【情境一：城市步道上的藝術驚喜】",
-          "intro": "近年臺灣多個縣市將文化活動延伸至徒步區與老街商圈，文化局特別印製「街頭藝人生活指南」，推廣隨處可見的庶民美學。請閱讀下列短文後回答第 1～3 題：",
-          "excerptTitle": "文化局宣導文宣節錄：",
-          "excerpt": "「漫步在假日行人徒步區，微風徐徐。街角一個長圓形的石墩上，站著一位全身塗滿銀漆、化身為卓別林的默劇藝人。只要有路人投幣或駐足，他便會打破宛如雕像的靜止，眨眼微笑並使出渾身解數做出滑稽動作，引來陣陣掌聲。然而，並非所有表演都能贏得喝采；若遇到不講究場合、在狹窄通道擴音合唱而造成嘈雜干擾者，路過民眾多半選擇『按兵不動』快速通過，表演者也只能知趣的更換展演位置。如何讓街頭藝術既展現活力，又維持令人稱羨的悠閒環境，考驗著城市公眾的智慧。」",
+          "title": "【情境一：漫步街頭的藝術饗宴與公民素養】",
+          "intro": "近年臺灣多個縣市將文化活動延伸至徒步區與老街商圈，文化局特別印製「街頭藝人生活指南」，推廣隨處可見的庶民美學。請閱讀相關背景並判斷第 1～5 題是否正確（正確打 ○，錯誤打 ×）：",
+          "excerptTitle": "",
+          "excerpt": "",
           "figures": []
         },
         {
           "id": "w12_ctx2",
-          "sectionId": "w12_sec1",
-          "title": "【情境二：跨領域公共治理——街頭藝人的登記與共好】",
-          "intro": "請閱讀以下取自市政文化法規與時事報導的整理，回答第 4～6 題：",
-          "excerptTitle": "時事焦點：從「考照審查」到「登記抽籤」",
-          "excerpt": "過去臺灣街頭藝人須經專家委員嚴格審查評分才能取得執照。近年各縣市為落實憲法保障工作權與文化平權，紛紛改採「登記制」——只要年滿規定年齡並完成線上研習即可取得資格。然而登記門檻降低後，全臺街頭藝人人數激增，帶來了全新挑戰：熱門觀光景點（如淡水金色水岸、信義香堤廣場、審計新村）一位難求，甚至衍生代排與抽籤爭議；此外，多組音響擴音演出互相干擾，分貝過高引發周邊居民抗議。文化局因此推出「展演公約」：如果表演音量超過現場管制標準經勸導三次不改，主管機關就暫停其場地登記申請資格一個月。文化學者指出，街頭藝術的珍貴在於打破劇院圍牆，但公德心與場地自律才是這道風景長存的關鍵。",
+          "sectionId": "w12_sec2",
+          "title": "【情境二：城市步道上的藝術驚喜與公共治理】",
+          "intro": "",
+          "excerptTitle": "文化局宣導文宣節錄：「漫步在假日行人徒步區，街角一個長圓形的石墩上，站著一位全身塗",
+          "excerpt": "滿銀漆、化身為卓別林的默劇藝人。只要有路人投幣或駐足，他便會打破宛如雕像的靜止，眨眼微笑並使出渾身解數做出滑稽動作，引來陣陣掌聲。然而若遇到不講究場合、在狹窄通道擴音合唱而造成嘈雜干擾者，路過民眾多半選擇『按兵不動』快速通過。全臺改採登記制後熱門點位一位難求，分貝過高更引發抗議。展演公約因而規定：如果表演音量超過現場管制標準經勸導三次不改，主管機關就暫停其場地登記申請資格一個月。」請回答第 6～15 題：",
           "figures": []
         },
         {
           "id": "w12_ctx3",
-          "sectionId": "w12_sec2",
+          "sectionId": "w12_sec3",
           "title": "【情境三：街角直擊——默劇大師的演出現場】",
           "intro": "週日午後，林口新市鎮的文化徒步商圈人潮絡繹不絕。一位裝扮成卓別林的默劇藝術家在廣場石墩上開展表演，現場情境如下圖所示：",
           "excerptTitle": "",
@@ -514,7 +724,7 @@
             {
               "id": "w12_fig1",
               "caption": "情境三：街角直擊——默劇大師的演出現場",
-              "src": "assets/images/chinese/w12_fig1.png",
+              "src": "assets/images/chinese/w12_fig1.jpg",
               "driveUrl": "",
               "sourceNote": ""
             }
@@ -528,8 +738,123 @@
           "displayNumber": "1",
           "sectionId": "w12_sec1",
           "contextId": "w12_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "課文〈街頭藝術家〉作者桂文亞透過巴黎與瑞士街頭的親身見聞，表現街頭藝術打\n破劇院圍牆、走入大眾日常的魅力。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "作者讚賞街頭藝術讓市民不必盛裝進劇院也能享受高水準演出。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w12_q2",
+          "number": 2,
+          "displayNumber": "2",
+          "sectionId": "w12_sec1",
+          "contextId": "w12_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "課文中在石墩上扮成卓別林的街頭藝人，即使完全沒有人投錢打賞，也會一直不停\n地跳舞並大聲叫賣。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "他會像雕像般「按兵不動」，直到有觀眾投錢或互動，才展現滑稽逗趣的動作。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w12_q3",
+          "number": 3,
+          "displayNumber": "3",
+          "sectionId": "w12_sec1",
+          "contextId": "w12_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "臺灣各縣市近年將街頭藝人由「審查制」改為「登記制」，主要是為了保障憲法工\n作權與落實文化平權，降低參與門檻。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "改採登記制讓更多熱愛表演的創作者有機會合法在公共空間展演。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w12_q4",
+          "number": 4,
+          "displayNumber": "4",
+          "sectionId": "w12_sec1",
+          "contextId": "w12_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "依教育部《國語辭典簡編本》，語詞「渾身解數」的「解」字應讀作「ㄒㄧㄝ\nˋ」。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "依《國語辭典簡編本》，「渾身解數」讀作「ㄏㄨㄣˊ ㄕㄣ ㄐㄧㄝˇㄕㄨˋ」，「解」音ㄐㄧㄝˇ。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w12_q5",
+          "number": 5,
+          "displayNumber": "5",
+          "sectionId": "w12_sec1",
+          "contextId": "w12_ctx1",
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "街頭藝術雖然強調自由與創意，但表演者仍須遵守現場音量分貝限制與行人通行安\n全，才能與社區長久共好。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "公德心與自律公約是街頭藝術能獲得居民支持的重要基礎。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w12_q6",
+          "number": 6,
+          "displayNumber": "6",
+          "sectionId": "w12_sec2",
+          "contextId": "w12_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "字音與字形辨析",
           "prompt": "小明在閱讀文宣時整理了生字注音，請選出字音完全正確的選項：",
           "material": "",
@@ -545,7 +870,7 @@
             },
             {
               "key": "B",
-              "text": "使出渾身「解」數：音同「謝」，指本領、手段"
+              "text": "使出渾身「解」數：音同「姐」，指本領、手段"
             },
             {
               "key": "C",
@@ -559,17 +884,17 @@
           "answer": "B",
           "answerText": "",
           "steps": [],
-          "explanation": "(A) 石「墩」音ㄉㄨㄣ；(B) 使出渾身「解」數音ㄒㄧㄝˋ，解數指武術架式或技藝手段；(C) 「嘈」雜音ㄘㄠˊ；(D) 「稱」羨音ㄔㄥ。",
+          "explanation": "(A) 石「墩」音ㄉㄨㄣ；(B) 依教育部《國語辭典簡編本》與《重編國語辭典修訂本》，「渾身解數」讀作「ㄏㄨㄣˊ ㄕㄣ ㄐㄧㄝˇ ㄕㄨˋ」，指全身所有的本領或武術招式；(C) 「嘈」雜音ㄘㄠˊ；(D) 「稱」羨音ㄔㄥ。",
           "rubric": []
         },
         {
-          "id": "chinese_w12_q2",
-          "number": 2,
-          "displayNumber": "2",
-          "sectionId": "w12_sec1",
-          "contextId": "w12_ctx1",
+          "id": "chinese_w12_q7",
+          "number": 7,
+          "displayNumber": "7",
+          "sectionId": "w12_sec2",
+          "contextId": "w12_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "成語與語境理解",
           "prompt": "文中提到「路過民眾多半選擇『按兵不動』快速通過」，句中「按兵不動」在此情境中最貼切的意涵為何？",
           "material": "",
@@ -603,13 +928,13 @@
           "rubric": []
         },
         {
-          "id": "chinese_w12_q3",
-          "number": 3,
-          "displayNumber": "3",
-          "sectionId": "w12_sec1",
-          "contextId": "w12_ctx1",
+          "id": "chinese_w12_q8",
+          "number": 8,
+          "displayNumber": "8",
+          "sectionId": "w12_sec2",
+          "contextId": "w12_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "標點符號與語氣意涵",
           "prompt": "課文與文宣中將街頭藝術家形容為「機器人」，以及將不掏錢的觀眾形容為「按兵不動」，這兩處引號的主要作用是什麼？",
           "material": "",
@@ -643,13 +968,13 @@
           "rubric": []
         },
         {
-          "id": "chinese_w12_q4",
-          "number": 4,
-          "displayNumber": "4",
-          "sectionId": "w12_sec1",
+          "id": "chinese_w12_q9",
+          "number": 9,
+          "displayNumber": "9",
+          "sectionId": "w12_sec2",
           "contextId": "w12_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "句型與邏輯關係",
           "prompt": "展演公約規定：「如果表演音量超過現場管制標準經勸導三次不改，主管機關就暫停其場地登記申請資格一個月。」這句話在語法上屬於下列何種複句？",
           "material": "",
@@ -683,13 +1008,13 @@
           "rubric": []
         },
         {
-          "id": "chinese_w12_q5",
-          "number": 5,
-          "displayNumber": "5",
-          "sectionId": "w12_sec1",
+          "id": "chinese_w12_q10",
+          "number": 10,
+          "displayNumber": "10",
+          "sectionId": "w12_sec2",
           "contextId": "w12_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "訊息推論與跨領域生活理解",
           "prompt": "根據上文說明，街頭藝人制度從「審查制」改為「登記制」，最主要體現了現代公民社會的何種精神？",
           "material": "",
@@ -723,13 +1048,13 @@
           "rubric": []
         },
         {
-          "id": "chinese_w12_q6",
-          "number": 6,
-          "displayNumber": "6",
-          "sectionId": "w12_sec1",
+          "id": "chinese_w12_q11",
+          "number": 11,
+          "displayNumber": "11",
+          "sectionId": "w12_sec2",
           "contextId": "w12_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "批判思考與篇章深究",
           "prompt": "課文作者桂文亞在瑞士伯恩欣賞到高水準的服飾店門口弦樂四重奏，因而感嘆：「愛音樂的人，不一定非得穿得正正式式，規規矩矩坐在劇院裡才能欣賞。」這句話帶給我們最大的生活省思是什麼？",
           "material": "",
@@ -763,26 +1088,186 @@
           "rubric": []
         },
         {
-          "id": "chinese_w12_q7",
-          "number": 7,
-          "displayNumber": "7",
+          "id": "chinese_w12_q12",
+          "number": 12,
+          "displayNumber": "12",
           "sectionId": "w12_sec2",
+          "contextId": "w12_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "字音辨析（依教育部《國語辭典簡編本》）",
+          "prompt": "下列各組「 」中的字，哪一組讀音完全相同？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "令人稱「羨」 ／ 設「限」規定"
+            },
+            {
+              "key": "B",
+              "text": "演「奏」樂器 ／ 緊「湊」節奏"
+            },
+            {
+              "key": "C",
+              "text": "銀「漆」雕像 ／ 「膝」蓋彎曲"
+            },
+            {
+              "key": "D",
+              "text": "街頭「表」演 ／ 「漂」流瓶"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [],
+          "explanation": "(A) 「羨」與「限」皆讀ㄒㄧㄢˋ；(B) ㄗㄡˋ／ㄘㄡˋ；(C) ㄑㄧ／ㄒㄧ；(D) ㄅㄧㄠˇ／ㄆㄧㄠ。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w12_q13",
+          "number": 13,
+          "displayNumber": "13",
+          "sectionId": "w12_sec2",
+          "contextId": "w12_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：街頭藝人的表演策略",
+          "prompt": "根據課文〈街頭藝術家〉對巴黎街頭「卓別林默劇藝人」的描寫，為什麼他選擇站在石墩上「一動也不動」？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "因為他忘記接下來要跳什麼舞步"
+            },
+            {
+              "key": "B",
+              "text": "他刻意裝扮成「機器人」或雕像吸引路人好奇圍觀，藉此製造與觀眾互動打賞的驚喜感"
+            },
+            {
+              "key": "C",
+              "text": "因為廣場規定表演者不能移動雙腳"
+            },
+            {
+              "key": "D",
+              "text": "因為天氣太冷導致身體僵硬"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "以「靜止」製造懸疑與反差，正是默劇藝人吸引行人駐足互動的巧思。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w12_q14",
+          "number": 14,
+          "displayNumber": "14",
+          "sectionId": "w12_sec2",
+          "contextId": "w12_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：觀賞者的角色與互動",
+          "prompt": "課文中描寫觀眾如果「按兵不動」（不掏錢或沒反應），街頭藝人就會保持靜止；一旦有人投錢，他立刻「眨眼微笑並使出渾身解數」。這段描寫凸顯了街頭藝術的什麼特色？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "街頭表演完全不需要觀眾參與"
+            },
+            {
+              "key": "B",
+              "text": "街頭藝術是一種「表演者與觀眾即時互動、共同完成」的現場藝術"
+            },
+            {
+              "key": "C",
+              "text": "表演者只在乎賺錢，完全沒有藝術理想"
+            },
+            {
+              "key": "D",
+              "text": "觀眾必須站在石墩上一起表演"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "街頭藝術最迷人之處在於沒有舞臺隔閡，表演者與路人彼此回應、共享歡樂。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w12_q15",
+          "number": 15,
+          "displayNumber": "15",
+          "sectionId": "w12_sec2",
+          "contextId": "w12_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "推論與閱讀理解",
+          "prompt": "從課文〈街頭藝術家〉中可看出，作者認為街頭藝人要贏得觀眾真正的喝采，最重要的關鍵是什麼？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "只要在人最多的路口把音響開到最大聲就好"
+            },
+            {
+              "key": "B",
+              "text": "必須具備紮實專業的表演功力、真誠的態度，並懂得與現場觀眾建立良性互動"
+            },
+            {
+              "key": "C",
+              "text": "必須穿著昂貴的西裝並收取高額門票"
+            },
+            {
+              "key": "D",
+              "text": "只要站在原地不動就能成為大師"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "無論是巴黎的默劇藝人還是瑞士伯恩的弦樂四重奏，都以深厚功力與真誠互動打動人心。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w12_q16",
+          "number": 16,
+          "displayNumber": "16",
+          "sectionId": "w12_sec3",
           "contextId": "w12_ctx3",
           "type": "applied",
-          "points": 14,
-          "tag": "圖表與現場細節觀察",
-          "prompt": "請仔細觀察圖中的街頭藝人裝扮、道具以及觀眾互動，回答下列問題：",
+          "points": 15,
+          "tag": "圖表觀察與動態摹寫實作",
+          "prompt": "請仔細觀察上圖街頭藝人裝扮、道具與觀眾互動，回答下列問題：",
           "material": "",
           "subQuestions": [
             {
               "label": "(1)",
-              "text": "圖中街頭藝人的外觀造形（如圓頂禮帽、西裝手杖、石墩站姿）是在模仿哪一種經典風格？他以靜止如雕像的方式演出，能吸引路人何種心理反應？（8 分）",
+              "text": "圖中街頭藝人外觀造形（圓頂禮帽、西裝手杖）是在模仿哪一種經典風格？前方手提箱上的「電子打賞 QR Code」與「分貝限制」標章，反映出街頭藝術在「科技應用」與「公眾秩序」上的哪些生活轉變？（8 分）",
               "points": 8
             },
             {
               "label": "(2)",
-              "text": "請注意藝人前方的手提箱，上面標示有「電子打賞 QR Code」與「分貝限制」標章。這兩項現代道具反映出街頭藝術在「科技應用」與「公眾秩序」上的哪些生活轉變？（6 分）",
-              "points": 6
+              "text": "請運用「譬喻」或「擬人」修辭，寫一段 40～60 字的短文，生動描寫這位街頭藝人從「靜止如石雕」到「小朋友掃碼打賞後瞬間生動互動」的過程。（7 分）",
+              "points": 7
             }
           ],
           "bulletPrompts": [],
@@ -791,21 +1276,21 @@
           "figures": [],
           "options": [],
           "answer": "",
-          "answerText": "(1) 模仿默劇大師卓別林經典造形與「活雕像（Living Statue）」表演型態。利用「似動非動、宛如假人」的視覺懸疑，激發行人的好奇心，吸引觀眾駐足觀察並期待其突然的互動反應。（8分）\n(2) ① 科技應用：順應無現金社會潮流，讓觀眾利用手機行動支付隨喜打賞，支持藝術創作；② 公眾秩序：配合商圈噪音管制標準，自我約束擴音分貝，落實與在地居民、店家和諧共處的公德規範。（6分）",
+          "answerText": "(1) 模仿默劇大師卓別林經典造形與「活雕像」表演型態。轉變：① 科技應用：順應無現金支付潮流，利用手機掃碼打賞支持藝術；② 公眾秩序：自我約束音量分貝，主動維護商圈寧靜與居民生活品質。（8 分）\n(2) 範例：「原本宛如冰冷石雕般靜止的身軀，在聽見清脆的打賞聲後瞬間甦醒。手杖如精靈般在指尖旋轉飛舞，逗得小朋友樂得開懷大笑。」（準確運用譬喻或擬人，動靜鮮明且字數符合）（7 分）",
           "steps": [],
           "explanation": "",
           "rubric": []
         },
         {
-          "id": "chinese_w12_q8",
-          "number": 8,
-          "displayNumber": "8",
-          "sectionId": "w12_sec2",
-          "contextId": "w12_ctx3",
+          "id": "chinese_w12_q17",
+          "number": 17,
+          "displayNumber": "17",
+          "sectionId": "w12_sec3",
+          "contextId": null,
           "type": "applied",
-          "points": 14,
-          "tag": "語文修辭與動靜摹寫實作",
-          "prompt": "課文中生動刻畫了街頭藝術家「從靜止到動作」的精彩瞬間。請你運用本課所學的兩種修辭手法（譬喻、擬人、動態摹寫、映襯中任選兩種），描寫圖中街頭藝人「原本如雕像般凝固，在小朋友投幣／掃碼後瞬間靈動互動」的過程。（字數約 60～80 字，並於括號內註明修辭名稱）",
+          "points": 15,
+          "tag": "校園公共治理提案與安寧思辨",
+          "prompt": "學校自治會計畫在每週五中午於中庭草坪試辦「校園街頭才藝角」，讓有音樂、魔術、扯鈴或戲劇專長的同學自由展演。為了避免影響午休安寧並維護場地動線，請你代表六年級自治幹部擬定一份簡要的自律公約：寫出活動名稱、展演場地、音量與動線管制標準，並寫出 80～100字理念說明，說明如何兼顧「表演權益」與「校園安寧」（理念說明中文案務必包含一組「雖然……但……」或「如果……就……」複句）。",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -814,107 +1299,21 @@
           "figures": [],
           "options": [],
           "answer": "",
-          "answerText": "範例：「（擬人、動態摹寫）原本宛如石雕般凝固的身軀，在聽見清脆的聲響後瞬間甦醒。他頑皮地向孩子脫帽致意，手杖在指尖如精靈般旋轉飛舞，逗得圍觀人潮爆發出燦爛的笑聲。」",
-          "steps": [],
-          "explanation": "",
-          "rubric": [
-            {
-              "score": "4分",
-              "text": "準確標註並靈活運用兩種修辭"
-            },
-            {
-              "score": "6分",
-              "text": "鮮明呈現「靜止」到「生動互動」的動態層次"
-            },
-            {
-              "score": "4分",
-              "text": "字數符合 60～80 字且語句流暢、無錯別字"
-            }
-          ]
-        },
-        {
-          "id": "chinese_w12_q9",
-          "number": 9,
-          "displayNumber": "9",
-          "sectionId": "w12_sec2",
-          "contextId": null,
-          "type": "applied",
-          "points": 18,
-          "tag": "校園公共治理提案——「午間草地才藝角」",
-          "prompt": "學校自治會計畫在每週五中午於中庭草坪試辦「校園街頭才藝角」，讓有音樂、魔術、扯鈴或戲劇專長的同學自由展演。為了避免影響午休安寧並維護場地整潔，請你代表六年級自治幹部擬定一份簡要的「展演自律公約」：",
-          "material": "",
-          "subQuestions": [],
-          "bulletPrompts": [
-            "活動名稱：（2 分）",
-            "展演類別與場地：（2 分）",
-            "音量與動線管制標準：（2 分）",
-            "公約理念說明：說明設立本才藝角的目的，並在文案中務必包含一組條件複句「如果……就……」或轉折複句「雖然……但……」。（80～120 字）（12 分）"
-          ],
-          "stances": [],
-          "stancePrompt": "",
-          "figures": [],
-          "options": [],
-          "answer": "",
-          "answerText": "參考範例：\n- 活動名稱：活力午休·草地星光才藝角\n- 展演類別與場地：木吉他自彈自唱、魔術與扯鈴技藝；圖書館前圓形林蔭草坪。\n- 音量與動線管制標準：全面採用不插電或微型擴音（音量低於65分貝），觀眾留設兩公尺行人安全通行道。\n- 理念說明：我們希望提供全校同學展現多元才華的舞臺，讓藝術氣息洋溢在校園每個角落。雖然演出空間是完全開放的，但每位表演者與觀眾都必須嚴守輕聲交談的自律公約，共同維護乾淨舒適的校園生活環境。",
+          "answerText": "參考範例：\n- 活動名稱：活力午休·草地星光才藝角\n- 展演場地：圖書館前圓形林蔭草坪\n- 音量與動線管制標準：全面採用不插電或微型擴音（音量低於65分貝），觀眾留設兩公尺行人安全通行道。\n- 理念說明：我們希望提供全校同學展現多元才華的舞臺，讓藝術洋溢在校園中。雖然展演空間是自由開放的，但所有表演者與觀眾都必須嚴守輕聲與自律公約；如果音量超出限制，就暫停演出資格，唯有彼此尊重才能讓校園藝術長長久久。",
           "steps": [],
           "explanation": "",
           "rubric": [
             {
               "score": "6分",
-              "text": "各欄位填寫完整合宜"
+              "text": "項目填寫完整合宜"
             },
             {
-              "score": "6分",
-              "text": "理念說明切合主題且邏輯清晰"
-            },
-            {
-              "score": "6分",
-              "text": "正確運用指定複句且無錯別字"
-            }
-          ]
-        },
-        {
-          "id": "chinese_w12_q10",
-          "number": 10,
-          "displayNumber": "10",
-          "sectionId": "w12_sec2",
-          "contextId": null,
-          "type": "applied",
-          "points": 18,
-          "tag": "生活議題思辨與公共價值評析",
-          "prompt": "近年全臺許多觀光景點常出現街頭藝人「搶佔熱門點位」、「擴音音響彼此較勁干擾」、「觀眾圍觀堵塞輪椅與娃娃車通道」等爭議。",
-          "material": "",
-          "subQuestions": [],
-          "bulletPrompts": [],
-          "stances": [
-            {
-              "label": "立場甲（完全自由派）",
-              "text": "街頭本來就是熱鬧的公共場域，政府不應設限過多規則，應由市場人潮自然淘汰不良表演者。"
-            },
-            {
-              "label": "立場乙（嚴格管制派）",
-              "text": "街頭首要功能是行人通行與居民生活安寧，應劃定封閉表演專區，限制表演時段與最高分貝，違者立即開罰驅離。"
-            }
-          ],
-          "stancePrompt": "請回答：\n你認為哪一種立場較能兼顧城市生活品質與藝文活力？或者你有一套更周全的折衷方案？請結合「表演者展演權益」與「行人／居民生活品質」兩大面向，具體陳述你的理由，並提出一項切實可行的管理創意（例如：分流分段制、低噪音展演區、無噪音耳機音樂會、公民自治評鑑等）。（字數約 120～150 字）",
-          "figures": [],
-          "options": [],
-          "answer": "",
-          "answerText": "參考範例：\n我支持採取「分區分時的智慧友善管理」折衷方案。完全放任會造成噪音公害與交通癱瘓，而全面嚴格驅離則會扼殺城市的文化生機。我建議將商圈劃分為「動態音響區」與「靜態不插電區」，前者設置自動分貝警示監測儀，超標即亮紅燈自律；後者則鼓勵默劇、木吉他或人像素描等輕柔藝術。此外可引進「無噪音耳機街頭音樂會」，讓喜愛的觀眾戴耳機欣賞，既保護路人寧靜權，又能讓街頭藝術家盡情發光。",
-          "steps": [],
-          "explanation": "",
-          "rubric": [
-            {
-              "score": "8分",
-              "text": "立場鮮明且論述周延，兼顧展演者與居民行人兩方需求"
-            },
-            {
-              "score": "6分",
-              "text": "提出具體且具可行性或創意的配套機制"
+              "score": "5分",
+              "text": "理念說明周延兼顧展演權與安寧"
             },
             {
               "score": "4分",
-              "text": "結構完整、邏輯嚴謹、文字流暢無錯別字"
+              "text": "正確運用指定複句且字數合宜"
             }
           ]
         }
@@ -939,14 +1338,14 @@
           "id": "w13_sec2",
           "label": "貳",
           "title": "單選題",
-          "scoreInfo": "每題 6 分，共 36 分",
+          "scoreInfo": "每題 5 分，共 50 分",
           "defaultType": "choice"
         },
         {
           "id": "w13_sec3",
           "label": "參",
-          "title": "情境應用題與評分規準",
-          "scoreInfo": "共 4 題，共 44 分",
+          "title": "情境應用題",
+          "scoreInfo": "每題 15 分，共 30 分",
           "defaultType": "applied"
         }
       ],
@@ -964,7 +1363,7 @@
           "id": "w13_ctx2",
           "sectionId": "w13_sec2",
           "title": "【情境二：2026 歌仔戲旗艦展演與親子世代傳承】",
-          "intro": "為了讓傳統戲曲走進當代生活，國立傳統藝術中心與民間團體在 2026 年推出了多項創新展演。請閱讀以下新聞摘要，回答第 6～11 題：",
+          "intro": "為了讓傳統戲曲走進當代生活，國立傳統藝術中心與民間團體在 2026 年推出了多項創新展演。請閱讀以下新聞摘要，回答第 6～15 題：",
           "excerptTitle": "藝文快訊：百年歌仔戲的當代新風貌",
           "excerpt": "國立傳統藝術中心於 2026 年 11 月在臺灣戲曲中心推出「歌仔戲旗艦展演」，由兩大知名劇團接力登場：明華園戲劇總團帶來《烏龍天下》，從臺灣烏龍茶與大稻埕發展回望 19 世紀歷史；唐美雲歌仔戲團則以《南都幽靈夜譚》，從百年前臺南府城故事展現創新舞臺語彙（資料來源：臺灣戲曲中心官網）。\n同時，財團法人臺灣歌仔戲推廣基金會也舉辦「2026 兒童歌仔戲—親子劇場匯演」，累計吸引超過 4 萬 5 千人次參與。活動不僅設計了「鴿仔」與「鴿姬」兩位主題人物，更規劃免費戲服試穿、畫戲、藍染與看戲集點活動，讓大小朋友在歡笑中親近傳統藝術（資料來源：臺灣歌仔戲推廣基金會）。",
           "figures": []
@@ -980,7 +1379,7 @@
             {
               "id": "w13_fig1",
               "caption": "情境三：廟口外臺戲的世代對話",
-              "src": "assets/images/chinese/w13_fig1.png",
+              "src": "assets/images/chinese/w13_fig1.jpg",
               "driveUrl": "",
               "sourceNote": ""
             }
@@ -1020,7 +1419,7 @@
           "type": "true_false",
           "points": 4,
           "tag": "是非判斷",
-          "prompt": "語詞「跑龍套」在戲曲與現代語境中，指的是劇團裡擔任主角、臺詞最多且\n戲份最吃重的靈魂人物。",
+          "prompt": "語詞「跑龍套」在戲曲與現代語境中，指的是劇團裡擔任主角、臺詞最多且戲份最\n吃重的靈魂人物。",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -1043,7 +1442,7 @@
           "type": "true_false",
           "points": 4,
           "tag": "是非判斷",
-          "prompt": "孫翠鳳原本嗓音粗啞，在傳統旦角唱腔中屬於劣勢，但她反而善用這項特質\n轉攻「小生」行當，展現了「化阻力為助力」的應變智慧。",
+          "prompt": "孫翠鳳原本嗓音粗啞，在傳統旦角唱腔中屬於劣勢，但她反而善用這項特質轉攻\n「小生」行當，展現了「化阻力為助力」的應變智慧。",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -1089,7 +1488,7 @@
           "type": "true_false",
           "points": 4,
           "tag": "是非判斷",
-          "prompt": "展板文字中寫道「身上常留下傷痕『紀念品』」，此處的「紀念品」加上引\n號，是用來表示把練功受傷的疤痕比喻為努力付出的榮耀印記，屬於特殊的借喻用法。",
+          "prompt": "展板文字中寫道「身上常留下傷痕『紀念品』」，此處的「紀念品」加上引號，是\n用來表示把練功受傷的疤痕比喻為努力付出的榮耀印記，屬於特殊的借喻用法。",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -1110,7 +1509,7 @@
           "sectionId": "w13_sec2",
           "contextId": "w13_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "字音與字形辨析",
           "prompt": "小宇為班級戲曲海報撰寫簡介時，檢查了幾個容易讀錯的字音，下列哪一組讀音完全正確？",
           "material": "",
@@ -1140,7 +1539,7 @@
           "answer": "A",
           "answerText": "",
           "steps": [],
-          "explanation": "(A) 皆正確；(B) 「粗」音ㄘㄨ；(C) 「闡」音ㄔㄢˇ；(D) 磅「礴」音ㄅㄛˊ，非ㄆㄛˋ。",
+          "explanation": "依教育部《國語辭典簡編本》：(A) 皆正確；(B) 「雉」音ㄓˋ，「粗」音ㄘㄨ；(C) 「闡」音ㄔㄢˇ；(D) 磅「礴」音ㄅㄛˊ，非ㄆㄛˋ。",
           "rubric": []
         },
         {
@@ -1150,7 +1549,7 @@
           "sectionId": "w13_sec2",
           "contextId": "w13_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "詞語語境應用",
           "prompt": "下列句子中「 」內的成語，哪一個使用最不恰當？",
           "material": "",
@@ -1190,7 +1589,7 @@
           "sectionId": "w13_sec2",
           "contextId": "w13_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "複句邏輯與語意關係",
           "prompt": "藝文報導中寫道：「兒童歌仔戲不僅設計了可愛的主題人物，更規劃了免費戲服試穿與看戲集點活動。」這句話屬於下列哪一種複句？",
           "material": "",
@@ -1230,7 +1629,7 @@
           "sectionId": "w13_sec2",
           "contextId": "w13_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "文本訊息理解與推論",
           "prompt": "根據上文《烏龍天下》與《南都幽靈夜譚》兩檔 2026 年旗艦作品的簡介，現代歌仔戲在劇本題材的選擇上呈現出什麼趨勢？",
           "material": "",
@@ -1270,7 +1669,7 @@
           "sectionId": "w13_sec2",
           "contextId": "w13_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "閱讀理解與活動目的判讀",
           "prompt": "臺灣歌仔戲推廣基金會舉辦親子劇場時，除了看戲還結合「戲服體驗、畫戲、藍染」等免費活動，最主要的目的為何？",
           "material": "",
@@ -1310,8 +1709,8 @@
           "sectionId": "w13_sec2",
           "contextId": "w13_ctx2",
           "type": "choice",
-          "points": 6,
-          "tag": "篇章主旨與人生態度省思",
+          "points": 5,
+          "tag": "課文文意理解：篇章主旨與人生態度省思",
           "prompt": "課文〈孫翠鳳和歌仔戲〉中，孫翠鳳認為「臺上一分鐘，臺下十年功」，且無論在野臺或國家劇院都全力以赴。這項態度最適合用來勉勵面臨下列哪一種困境的人？",
           "material": "",
           "subQuestions": [],
@@ -1347,150 +1746,241 @@
           "id": "chinese_w13_q12",
           "number": 12,
           "displayNumber": "12",
-          "sectionId": "w13_sec3",
-          "contextId": "w13_ctx3",
-          "type": "applied",
-          "points": 10,
-          "tag": "圖表觀察與戲曲元素解讀",
-          "prompt": "請仔細觀察上圖的舞臺配置與觀眾席互動，回答下列問題：",
+          "sectionId": "w13_sec2",
+          "contextId": "w13_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：角色行當的轉折",
+          "prompt": "根據課文〈孫翠鳳和歌仔戲〉，孫翠鳳原本在歌仔戲表演上面臨的最大先天劣勢是什麼？她又是如何克服的？",
           "material": "",
-          "subQuestions": [
-            {
-              "label": "(1)",
-              "text": "觀察舞臺中央的演員服飾與舞臺右側的三位樂師（文武場），請指出戲曲表演中「文武場」與「演員身段（如水袖、雉雞翎）」各自扮演什麼關鍵角色？（6 分）",
-              "points": 6
-            },
-            {
-              "label": "(2)",
-              "text": "注意看舞臺右側立著一塊大型「直立式螢幕」，上面顯示著文字字幕。在現代外臺歌仔戲中加入即時字幕螢幕，對現場不同世代的觀眾有什麼實質幫助？（4 分）",
-              "points": 4
-            }
-          ],
+          "subQuestions": [],
           "bulletPrompts": [],
           "stances": [],
           "stancePrompt": "",
           "figures": [],
-          "options": [],
-          "answer": "",
-          "answerText": "(1) 演員透過「水袖」揮舞與頭戴「雉雞翎」等精美服飾配件，搭配身段動作展現角色的氣勢與情感張力；舞臺側邊的「文武場」樂師（演奏胡琴、鑼、鼓等）則負責掌控全場節奏、烘托氣氛與引導演員唱腔身段，兩者缺一不可。（6 分）\n(2) 對於不熟悉臺語古詞彙或聽力較弱的年輕學童與跨族群觀眾，即時字幕能消除語言隔閡，讓他們快速理解劇情內涵，進而融入戲曲魅力。（4 分）",
+          "options": [
+            {
+              "key": "A",
+              "text": "身高太高，所以改去負責幕後燈光"
+            },
+            {
+              "key": "B",
+              "text": "嗓音較粗啞，不適合傳統旦角，因此轉而發揮豪邁特質反串小生"
+            },
+            {
+              "key": "C",
+              "text": "記憶力不好，所以只演沒有臺詞的動物"
+            },
+            {
+              "key": "D",
+              "text": "害怕觀眾的目光，因此只戴面具演出"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
           "steps": [],
-          "explanation": "",
+          "explanation": "孫翠鳳將原本不適合旦角的粗啞嗓音轉化為小生角色的亮點，展現化劣勢為優勢的智慧。",
           "rubric": []
         },
         {
           "id": "chinese_w13_q13",
           "number": 13,
           "displayNumber": "13",
-          "sectionId": "w13_sec3",
-          "contextId": "w13_ctx3",
-          "type": "applied",
-          "points": 10,
-          "tag": "語文修辭與動態摹寫實作",
-          "prompt": "課文中描繪孫翠鳳在舞臺上「一舉手、一投足」皆散發迷人風采。請觀察上圖中演員揮舞長長水袖的姿態，運用「譬喻」或「誇飾」其中一種修辭，並結合「視覺」與「聽覺」摹寫，寫出一段 50～70 字的舞臺現場描寫。（請在文末括號註明使用的修辭名稱）",
+          "sectionId": "w13_sec2",
+          "contextId": "w13_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：人物精神與敬業態度",
+          "prompt": "課文中寫到孫翠鳳「無論是在鄉下廟口的野臺，還是走進國家戲劇院的殿堂，每一場演出都全力以赴」，這最能展現她對歌仔戲抱持什麼態度？",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
           "stances": [],
           "stancePrompt": "",
           "figures": [],
-          "options": [],
-          "answer": "",
-          "answerText": "參考範例：只見舞臺上的武生縱身一躍，雪白的水袖如兩道奔騰的雲龍在空中翻飛；伴隨鑼鼓聲震天價響，他清亮的唱腔瞬間穿透夜空，令臺下觀眾看得目不轉睛。（譬喻、視覺與聽覺摹寫）",
-          "steps": [],
-          "explanation": "",
-          "rubric": [
+          "options": [
             {
-              "score": "4分",
-              "text": "準確運用譬喻或誇飾"
+              "key": "A",
+              "text": "只要有電視台轉播才認真表演"
             },
             {
-              "score": "4分",
-              "text": "兼具視覺與聽覺摹寫且文句流暢"
+              "key": "B",
+              "text": "對觀眾一視同仁的尊重，以及對戲曲專業的熱愛與敬業精神"
             },
             {
-              "score": "2分",
-              "text": "字數符合 50～70 字規範且無錯別字"
+              "key": "C",
+              "text": "喜歡鄉下野臺勝過國家戲劇院"
+            },
+            {
+              "key": "D",
+              "text": "為了賺取更多獎金才不敢偷懶"
             }
-          ]
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "無論舞臺大小都全心投入，體現對藝術與每位觀眾的真誠尊重。",
+          "rubric": []
         },
         {
           "id": "chinese_w13_q14",
           "number": 14,
           "displayNumber": "14",
-          "sectionId": "w13_sec3",
-          "contextId": null,
-          "type": "applied",
-          "points": 12,
-          "tag": "校園傳統藝術推廣企劃——「校園歌仔戲體驗日」",
-          "prompt": "參考「2026 兒童歌仔戲」的成功經驗，學校打算在下學期舉辦一場「校園歌仔戲體驗日」，邀請專業劇團入校示範。請你擔任活動企劃小組成員，設計這項活動的執行簡表：",
+          "sectionId": "w13_sec2",
+          "contextId": "w13_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：學習歷程推論",
+          "prompt": "26 歲才從「臺北上班族」跨入歌仔戲界的孫翠鳳，面對從小練功的同行，選擇「不挑角色，從跑龍套與小動物做起」。課文強調這段經歷的主要用意為何？",
           "material": "",
           "subQuestions": [],
-          "bulletPrompts": [
-            "活動主題名稱：（2 分）",
-            "互動體驗關卡設計（請設計一項結合「身段/唱腔/服飾」的學生體驗活動）：（4分）",
-            "宣傳標語與邀請理由：請為這場活動寫一段給全校同學的宣傳短文，內容務必包含一組遞進複句「不但……更……」。（60～90 字）（6 分）"
-          ],
+          "bulletPrompts": [],
           "stances": [],
           "stancePrompt": "",
           "figures": [],
-          "options": [],
-          "answer": "",
-          "answerText": "參考範例：\n- 活動主題名稱：穿越時空當一天戲曲小生！\n- 互動體驗關卡：水袖甩動挑戰賽與「七字調」趣味跟唱體驗攤位。\n- 宣傳短文：各位同學，想體驗身穿刺繡戲服、帥氣揮舞水袖的滋味嗎？參加「校園歌仔戲體驗日」，你不但能近距離向專業老師學習經典武打身段，更能親身體會臺灣傳統戲曲跨越百年的生命力，快來一起加入吧！",
-          "steps": [],
-          "explanation": "",
-          "rubric": [
+          "options": [
             {
-              "score": "6分",
-              "text": "主題與體驗關卡具體有趣"
+              "key": "A",
+              "text": "說明在劇團演小動物比演主角更輕鬆有趣"
             },
             {
-              "score": "6分",
-              "text": "正確運用「不但……更……」遞進複句且具宣傳感染力"
+              "key": "B",
+              "text": "凸顯成功沒有捷徑，唯有放下身段、從最基礎扎根苦練才能站穩舞臺"
+            },
+            {
+              "key": "C",
+              "text": "暗示 26 歲以後才學才藝一定來不及"
+            },
+            {
+              "key": "D",
+              "text": "說明劇團當時嚴重缺乏動物演員"
             }
-          ]
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "從最基層做起並甘之如飴，正是她日後成為「無敵小生」的紮實根基。",
+          "rubric": []
         },
         {
           "id": "chinese_w13_q15",
           "number": 15,
           "displayNumber": "15",
-          "sectionId": "w13_sec3",
-          "contextId": null,
-          "type": "applied",
-          "points": 12,
-          "tag": "傳統與創新的平衡思辨",
-          "prompt": "在討論「歌仔戲該如何走向未來」時，社區裡出現了兩種不同意見：",
+          "sectionId": "w13_sec2",
+          "contextId": "w13_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：篇章核心主旨",
+          "prompt": "綜合全課〈孫翠鳳和歌仔戲〉的內容，這篇課文最主要想傳達給讀者的核心啟發是什麼？",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
-          "stances": [
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
             {
-              "label": "傳統派",
-              "text": "歌仔戲應該原汁原味保留傳統樂器、臺語古韻與歷史忠孝節義故事，加入太多現代特效、雷射燈光或國語臺詞會失去原本的味道。"
+              "key": "A",
+              "text": "只要加入知名劇團，自然就會出名"
             },
             {
-              "label": "創新派",
-              "text": "時代在改變，歌仔戲必須像明華園或當代劇團一樣，大膽結合投影科技、跨界題材甚至雙語字幕，才能吸引年輕人進場，不至於失傳。"
+              "key": "B",
+              "text": "歌仔戲是只有長輩才看得懂的傳統娛樂"
+            },
+            {
+              "key": "C",
+              "text": "面對人生挑戰時，憑藉熱情、堅持與不畏挫折的努力，便能活出精彩舞臺並傳承文化"
+            },
+            {
+              "key": "D",
+              "text": "學好臺語是成為好演員的唯一條件"
             }
           ],
-          "stancePrompt": "請回答：\n你較認同哪一種看法，或認為兩者該如何取得平衡？請結合「文化核心保存」與「吸引年輕世代」兩個角度，寫出你的觀點與一項具體可行的做法。（字數約 100～130 字）",
+          "answer": "C",
+          "answerText": "",
+          "steps": [],
+          "explanation": "課文透過孫翠鳳的生命故事，展現堅持夢想與文化傳承的動人力量。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w13_q16",
+          "number": 16,
+          "displayNumber": "16",
+          "sectionId": "w13_sec3",
+          "contextId": "w13_ctx3",
+          "type": "applied",
+          "points": 15,
+          "tag": "圖表觀察與戲曲身段摹寫實作",
+          "prompt": "請仔細觀察上圖的舞臺配置、演員身段與觀眾席互動，回答下列問題：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "觀察舞臺中央演員服飾、舞臺側邊樂師（文武場）與右側大型「直立式字幕螢幕」，請分別說明「文武場與身段配件（如水袖、雉雞翎）」在戲曲中的關鍵角色，以及「即時字幕螢幕」對現場跨世代觀眾帶來的實質幫助。（8 分）",
+              "points": 8
+            },
+            {
+              "label": "(2)",
+              "text": "課文中描繪孫翠鳳在舞臺上「一舉手、一投足」皆散發迷人風采。請觀察圖中演員揮舞長長水袖的姿態，運用「譬喻」或「誇飾」其中一種修辭，並結合「視覺」與「聽覺」摹寫，寫出一段 50～70 字的舞臺現場描寫。（請在文末括號註明使用的修辭名稱）（7 分）",
+              "points": 7
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
           "figures": [],
           "options": [],
           "answer": "",
-          "answerText": "參考範例：我認為傳統與創新必須相輔相成，缺一不可。歌仔戲最珍貴的核心是演員紮實的唱念做打基本功與本土語言韻味，這部分絕對不能省略；但在舞臺呈現與敘事題材上，可以適度加入現代燈光投影、即時字幕，甚至將臺灣在地的茶業或歷史故事改編入戲。唯有守住技藝靈魂、同時擁抱現代語彙，才能讓阿公阿嬤看得親切，也讓年輕世代願意走進劇場。",
+          "answerText": "(1) ① 角色：演員透過水袖與雉雞翎搭配身段展現角色氣勢與情感張力；文武場樂師掌控全場節奏、烘托氣氛並引導唱腔身段，兩者相輔相成。（4 分）② 字幕幫助：消除語言隔閡，讓不熟悉臺語古詞彙的年輕學童及跨族群觀眾能快速理解劇情內涵、融入戲曲魅力。（4 分）\n(2) 參考範例：只見舞臺上的武生縱身一躍，雪白的水袖如兩道奔騰的雲龍在空中翻飛；伴隨鑼鼓聲震天價響，他清亮的唱腔瞬間穿透夜空，令臺下觀眾看得目不轉睛。（譬喻、視覺與聽覺摹寫）（7 分）",
           "steps": [],
           "explanation": "",
           "rubric": [
             {
-              "score": "6分",
-              "text": "觀點清晰，能同時考量「核心保存」與「吸引年輕觀眾」"
+              "score": "",
+              "text": "各小題按要點完整回答，修辭及摹寫運用精準且字數符合規範"
+            }
+          ]
+        },
+        {
+          "id": "chinese_w13_q17",
+          "number": 17,
+          "displayNumber": "17",
+          "sectionId": "w13_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": 15,
+          "tag": "校園傳統藝術推廣與傳承創新思辨",
+          "prompt": "參考「2026 兒童歌仔戲」的成功經驗，學校打算在下學期舉辦「校園歌仔戲體驗日」。請你擔任活動企劃幹部，完成下列任務：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "宣傳短文實作：為全校同學撰寫一段 60～90 字的活動宣傳短文，邀請大家體驗戲服與身段，內容務必包含一組遞進複句「不但……更……」。（7 分）",
+              "points": 7
             },
             {
-              "score": "4分",
-              "text": "提出具體做法"
+              "label": "(2)",
+              "text": "傳承與創新思辨：面對社區「原汁原味保留傳統」與「大膽科技跨界創新」兩種不同意見，請結合「文化核心保存」與「吸引年輕世代」兩個角度，寫出你的觀點與一項具體可行的做法。（80～120 字）（8 分）",
+              "points": 8
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "參考範例：\n(1) 宣傳短文：各位同學，想體驗身穿刺繡戲服、帥氣揮舞水袖的滋味嗎？參加「校園歌仔戲體驗日」，你不但能近距離向專業老師學習經典武打身段，更能親身體會臺灣傳統戲曲跨越百年的生命力，快來一起加入吧！（7 分）\n(2) 傳承與創新思辨：我認為傳統與創新必須相輔相成。歌仔戲的核心是紮實的唱念做打基本功與本土語言韻味，絕不能省略；但在舞臺視覺上，可適度加入現代燈光投影與即時字幕，並將臺灣在地歷史故事改編入戲。唯有守住技藝靈魂並擁抱現代語彙，才能兼顧世代傳承。（8分）",
+          "steps": [],
+          "explanation": "",
+          "rubric": [
+            {
+              "score": "7分",
+              "text": "正確運用指定複句且宣傳感染力佳"
             },
             {
-              "score": "2分",
-              "text": "文字流暢有條理"
+              "score": "8分",
+              "text": "觀點兼顧核心保存與年輕化，提出具體做法"
             }
           ]
         }
@@ -1515,14 +2005,14 @@
           "id": "w14_sec2",
           "label": "貳",
           "title": "單選題",
-          "scoreInfo": "每題 6 分，共 36 分",
+          "scoreInfo": "每題 5 分，共 50 分",
           "defaultType": "choice"
         },
         {
           "id": "w14_sec3",
           "label": "參",
-          "title": "情境應用題與評分規準",
-          "scoreInfo": "共 4 題，共 44 分",
+          "title": "情境應用題",
+          "scoreInfo": "每題 15 分，共 30 分",
           "defaultType": "applied"
         }
       ],
@@ -1540,7 +2030,7 @@
           "id": "w14_ctx2",
           "sectionId": "w14_sec2",
           "title": "【情境二：2026 重陽敬老共餐與社區新日常】",
-          "intro": "孟浩然在詩末與老友約定「待到重陽日，還來就菊花」，展現人與人之間溫暖的陪伴。2026年臺灣各縣市也持續在重陽節前後推動社區共餐與敬老活動。請閱讀以下官方計畫摘要，回答第 6～11 題：",
+          "intro": "孟浩然在詩末與老友約定「待到重陽日，還來就菊花」，展現人與人之間溫暖的陪伴。2026年臺灣各縣市也持續在重陽節前後推動社區共餐與敬老活動。請閱讀以下官方計畫摘要，回答第 6～15 題：",
           "excerptTitle": "政策閱讀站：重陽好時光，走出家門來共餐",
           "excerpt": "為鼓勵長輩增加社會參與，高雄市政府社會局於 2026 年推出「重陽好時光，據點體驗新日常」活動計畫，總預算概估新臺幣 90 萬元，由社區照顧關懷據點發放價值 200 元的體驗券（共計 4,500 張），專門提供給「未曾或極少參與據點活動」的 65 歲以上長輩。長輩於 10 月期間憑券即可參加健康促進活動並享用一份熱騰騰的共餐餐點。\n同時，臺中市與各地社區也結合敬老月舉辦「銀髮秀」與「淨零綠生活」宣導餐會（資料來源：臺中市敬老月系列活動），讓現代的「重陽相聚」不僅有美食與問候，更融入健康與環保新意涵。",
           "figures": []
@@ -1556,7 +2046,7 @@
             {
               "id": "w14_fig1",
               "caption": "情境三：農村田園裡的「老友共餐時光」",
-              "src": "assets/images/chinese/w14_fig1.png",
+              "src": "assets/images/chinese/w14_fig1.jpg",
               "driveUrl": "",
               "sourceNote": ""
             }
@@ -1573,7 +2063,7 @@
           "type": "true_false",
           "points": 4,
           "tag": "是非判斷",
-          "prompt": "〈過故人莊〉全詩共八句、每句五個字，屬於古典詩中的「五言律詩」，詩\n中表現出詩人對田園生活與老友真摯情誼的喜愛。",
+          "prompt": "〈過故人莊〉全詩共八句、每句五個字，屬於古典詩中的「五言律詩」，詩中表現\n出詩人對田園生活與老友真摯情誼的喜愛。",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -1596,7 +2086,7 @@
           "type": "true_false",
           "points": 4,
           "tag": "是非判斷",
-          "prompt": "詩句「故人具雞黍，邀我至田家」中的「雞黍」，是指老朋友特地去城裡高\n級酒樓外帶的昂貴山珍海味，用來炫耀財富。",
+          "prompt": "詩句「故人具雞黍，邀我至田家」中的「雞黍」，是指老朋友特地去城裡高級酒樓\n外帶的昂貴山珍海味，用來炫耀財富。",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -1619,7 +2109,7 @@
           "type": "true_false",
           "points": 4,
           "tag": "是非判斷",
-          "prompt": "「綠樹村邊合，青山郭外斜」運用「合」（環繞）與「斜」（橫列起伏）兩\n個動詞，讓原本靜止的樹林與山巒產生動態歡迎感，屬於「化靜為動」的煉字技巧。",
+          "prompt": "「綠樹村邊合，青山郭外斜」運用「合」（環繞）與「斜」（橫列起伏）兩個動\n詞，讓原本靜止的樹林與山巒產生動態歡迎感，屬於「化靜為動」的煉字技巧。",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -1642,7 +2132,7 @@
           "type": "true_false",
           "points": 4,
           "tag": "是非判斷",
-          "prompt": "為了符合律詩押韻，「青山郭外斜」的「斜」字在古音中唸作「ㄒㄧㄝ\nˊ」，與「家」、「麻」、「花」並不押韻。",
+          "prompt": "為了符合律詩押韻，「青山郭外斜」的「斜」字在古音中唸作「ㄒㄧㄝˊ」，與\n「家」、「麻」、「花」並不押韻。",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -1686,7 +2176,7 @@
           "sectionId": "w14_sec2",
           "contextId": "w14_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "字音與字形辨析",
           "prompt": "小晴整理〈過故人莊〉的課文筆記時，寫下了四組字音解釋，下列哪一組完全正確？",
           "material": "",
@@ -1716,7 +2206,7 @@
           "answer": "A",
           "answerText": "",
           "steps": [],
-          "explanation": "(A) 皆正確；(B) 「郭」音ㄍㄨㄛ；(C) 「還」來意指「再」，音ㄏㄞˊ；(D) 「把」酒（端起酒杯）音ㄅㄚˇ。",
+          "explanation": "依教育部《國語辭典簡編本》：(A) 皆正確；(B) 「軒」音ㄒㄩㄢ，「郭」音ㄍㄨㄛ；(C) 「桑」音ㄙㄤ，「還」來意指「再」，音ㄏㄞˊ；(D) 「把」酒（端起酒杯）音ㄅㄚˇ，「待」音ㄉㄞˋ。",
           "rubric": []
         },
         {
@@ -1726,7 +2216,7 @@
           "sectionId": "w14_sec2",
           "contextId": "w14_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "古今詞義辨析",
           "prompt": "詩題「過故人莊」的「過」字，以及詩句「還來就菊花」的「就」字，在詩中的正確解釋分別為何？",
           "material": "",
@@ -1766,7 +2256,7 @@
           "sectionId": "w14_sec2",
           "contextId": "w14_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "律詩格律與對仗分析",
           "prompt": "五言律詩講究中間兩聯（第三、四句與第五、六句）的「對仗」（字數相等、詞性相對、意義相關）。下列哪一組詩句最能展現這種對仗美感？",
           "material": "",
@@ -1806,7 +2296,7 @@
           "sectionId": "w14_sec2",
           "contextId": "w14_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "跨領域時事閱讀與推論",
           "prompt": "根據上文高雄市政府「重陽好時光，據點體驗新日常」計畫的發放對象條件，該政策最主要是為了解決現代高齡社會中的哪一項問題？",
           "material": "",
@@ -1846,8 +2336,8 @@
           "sectionId": "w14_sec2",
           "contextId": "w14_ctx2",
           "type": "choice",
-          "points": 6,
-          "tag": "詩意深究與寫作手法",
+          "points": 5,
+          "tag": "課文文意理解：詩意深究與寫作手法",
           "prompt": "詩的最後一句，孟浩然不寫「還來見故人」，而寫「還來就菊花」。課本與教師解析指出這樣寫法更巧妙的原因為何？",
           "material": "",
           "subQuestions": [],
@@ -1886,8 +2376,8 @@
           "sectionId": "w14_sec2",
           "contextId": "w14_ctx2",
           "type": "choice",
-          "points": 6,
-          "tag": "生活態度與篇章主旨",
+          "points": 5,
+          "tag": "課文文意理解：生活態度與篇章情境",
           "prompt": "下列哪一個現代生活場景，最接近〈過故人莊〉中「開軒面場圃，把酒話桑麻」所傳達的生活境界？",
           "material": "",
           "subQuestions": [],
@@ -1923,151 +2413,245 @@
           "id": "chinese_w14_q12",
           "number": 12,
           "displayNumber": "12",
-          "sectionId": "w14_sec3",
-          "contextId": "w14_ctx3",
-          "type": "applied",
-          "points": 10,
-          "tag": "看圖讀詩與空間層次解讀",
-          "prompt": "請仔細觀察上圖，並對照〈過故人莊〉的詩句回答問題：",
+          "sectionId": "w14_sec2",
+          "contextId": "w14_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：詩句情意體會",
+          "prompt": "「故人具雞黍，邀我至田家」中，詩人一開篇就點出「雞黍」與「邀」字，讓讀者感受到什麼樣的氣氛？",
           "material": "",
-          "subQuestions": [
-            {
-              "label": "(1)",
-              "text": "請從圖中找出三處直接呼應〈過故人莊〉詩句內容的景物或人物互動細節，並寫出其分別對應哪一句詩。（6 分）",
-              "points": 6
-            },
-            {
-              "label": "(2)",
-              "text": "觀察畫面的空間安排，詩人與畫家同時呈現了「屋簷下的餐桌」、「院子裡的菜園與晒穀場」以及「遠方的樹林與山巒」。這種「由近而遠（或由遠而近）」的景物安排，對營造整首詩的氣氛有什麼幫助？（4 分）",
-              "points": 4
-            }
-          ],
+          "subQuestions": [],
           "bulletPrompts": [],
           "stances": [],
           "stancePrompt": "",
           "figures": [],
-          "options": [],
-          "answer": "",
-          "answerText": "(1) 任寫三處且對應正確即可（每項 2 分，共 6 分）：\n- 兩位長輩在桌旁吃家常菜、喝茶聊天 → 對應「故人具雞黍，邀我至田家」或「把酒話桑麻」。\n- 院子裡的菜園與晒穀場、打開的木窗 → 對應「開軒面場圃」。\n- 圍牆外環繞的綠樹與遠處連綿的青山 → 對應「綠樹村邊合，青山郭外斜」。\n- 院子角落盛開的盆栽菊花 → 對應「待到重陽日，還來就菊花」。\n(2) 空間層次鮮明（遠景山林開闊、中景田園質樸、近景人物溫馨），能帶領讀者目光從自然山水自然過渡到人情互動，達成「景中有情、情景交融」的舒適氛圍。（4 分）",
+          "options": [
+            {
+              "key": "A",
+              "text": "老朋友行事拘謹客套，刻意保持距離"
+            },
+            {
+              "key": "B",
+              "text": "老朋友不假雕飾的真摯熱情，以及賓主之間毫無隔閡的深厚交情"
+            },
+            {
+              "key": "C",
+              "text": "鄉下物資極度貧乏，主人十分勉強才請客"
+            },
+            {
+              "key": "D",
+              "text": "詩人嫌棄農村菜色太簡單"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
           "steps": [],
-          "explanation": "",
+          "explanation": "簡單的家常菜「雞黍」搭配主動相邀，正展現純樸真誠的友誼。",
           "rubric": []
         },
         {
           "id": "chinese_w14_q13",
           "number": 13,
           "displayNumber": "13",
-          "sectionId": "w14_sec3",
-          "contextId": "w14_ctx3",
-          "type": "applied",
-          "points": 10,
-          "tag": "古典詩轉譯現代散文實作",
-          "prompt": "〈過故人莊〉文字簡練，短短十字「開軒面場圃，把酒話桑麻」便勾勒出極具畫面感的聚會。請你結合「視覺」與「聽覺／嗅覺（任選一種）」感官摹寫，並使用一個「譬喻」或「擬人」修辭，將這兩句詩擴寫成一段 50～70 字的現代白話散文。（請於文末括號註明使用的修辭名稱）",
+          "sectionId": "w14_sec2",
+          "contextId": "w14_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：空間視角順序",
+          "prompt": "從「綠樹村邊合，青山郭外斜」到「開軒面場圃，把酒話桑麻」，詩人的觀察視角是如何移動的？",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
           "stances": [],
           "stancePrompt": "",
           "figures": [],
-          "options": [],
-          "answer": "",
-          "answerText": "參考範例：推開木窗，映入眼簾的是金黃飽滿的晒穀場與翠綠菜園。微風送來淡淡的泥土芬芳，我們端起茶杯，聽著遠處樹葉沙沙拍手和應，開懷地聊起今年田裡的收成。（擬人、視覺與嗅覺/聽覺摹寫）",
-          "steps": [],
-          "explanation": "",
-          "rubric": [
+          "options": [
             {
-              "score": "4分",
-              "text": "準確傳達「開窗見田園、飲談農事」詩意"
+              "key": "A",
+              "text": "由室內餐桌轉向遠方高山"
             },
             {
-              "score": "4分",
-              "text": "兼具兩種感官摹寫與指定修辭"
+              "key": "B",
+              "text": "由村外遠景（綠樹、青山）逐步拉近到屋內開窗所見的田園與聚會（場圃、話桑麻）"
             },
             {
-              "score": "2分",
-              "text": "字數符合 50～70 字且通順無錯別字"
+              "key": "C",
+              "text": "由夜晚星空轉向清晨日出"
+            },
+            {
+              "key": "D",
+              "text": "由秋天重陽節倒敘回到春天"
             }
-          ]
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "先寫赴約途中的村外大景，再寫入座開窗後的近景與閒談，空間層次自然流暢。",
+          "rubric": []
         },
         {
           "id": "chinese_w14_q14",
           "number": 14,
           "displayNumber": "14",
-          "sectionId": "w14_sec3",
-          "contextId": null,
-          "type": "applied",
-          "points": 12,
-          "tag": "跨領域社區企劃——「我的『故人莊』社區共餐日」",
-          "prompt": "結合〈過故人莊〉的待客精神與 2026 年各縣市「重陽敬老／食農教育」趨勢，請你為自己的學校或居住社區規劃一場「世代共融・田園共餐日」，完成下列企劃簡表：",
+          "sectionId": "w14_sec2",
+          "contextId": "w14_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：詞句意涵分析",
+          "prompt": "詩句「把酒話桑麻」中的「話桑麻」，最主要表現出孟浩然與故人見面時的心境為何？",
           "material": "",
           "subQuestions": [],
-          "bulletPrompts": [
-            "活動主題名稱：（2 分）",
-            "在地食農菜單設計（須包含至少兩項臺灣在地當季農產）：（2 分）",
-            "跨世代互動活動（讓小學生與長輩一起參與的項目）：（2 分）",
-            "邀請短文：寫一段給社區長輩的邀請卡文字，說明活動意義，內容務必包含一組「不但……更……」或「雖然……但……」複句。（60～90 字）（6 分）"
-          ],
+          "bulletPrompts": [],
           "stances": [],
           "stancePrompt": "",
           "figures": [],
-          "options": [],
-          "answer": "",
-          "answerText": "參考範例：\n- 活動主題名稱：秋日茶香・世代共餐話桑麻\n- 在地食農菜單：在地放山雞炊飯、有機地瓜葉時蔬、溫熱杭菊茶。\n- 跨世代互動活動：小學生陪阿公阿嬤一起用當季蔬菜製作健康飯糰，並聽長輩分享童年農村故事。\n- 邀請短文：親愛的爺爺奶奶，誠摯邀請您來參加社區共餐日！我們準備了在地小農栽種的美味料理，這場聚會不但能讓大家品嘗健康的家常好滋味，更希望透過孩子們的陪伴與笑聲，為您帶來一個溫暖快樂的午後時光。",
-          "steps": [],
-          "explanation": "",
-          "rubric": [
+          "options": [
             {
-              "score": "6分",
-              "text": "菜單與互動活動切合在地食農與世代共融精神"
+              "key": "A",
+              "text": "兩人正在為了農作物價格吵架"
             },
             {
-              "score": "6分",
-              "text": "邀請短文語氣親切得體，正確運用指定複句"
+              "key": "B",
+              "text": "遠離官場與塵囂煩惱，輕鬆自在的談論農家日常，充滿恬淡滿足的快樂"
+            },
+            {
+              "key": "C",
+              "text": "兩人都是專業的紡織工廠老闆，正在談大生意"
+            },
+            {
+              "key": "D",
+              "text": "兩人找不到話題，只好勉強聊天"
             }
-          ]
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "「話桑麻」象徵擺脫俗務束縛、享受純真農村閒適的樂趣。",
+          "rubric": []
         },
         {
           "id": "chinese_w14_q15",
           "number": 15,
           "displayNumber": "15",
-          "sectionId": "w14_sec3",
-          "contextId": null,
-          "type": "applied",
-          "points": 12,
-          "tag": "農村旅遊與社區安寧的思辨",
-          "prompt": "根據《農傳媒》報導，臺灣部分發展休閒農業的農村，雖然吸引了觀光人潮與商機，卻也出現「部分非務農的在地居民沒有享受到商機，卻得先忍受人潮帶來的吵雜與垃圾問題」的現象。",
+          "sectionId": "w14_sec2",
+          "contextId": "w14_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：全詩主旨歸納",
+          "prompt": "綜合〈過故人莊〉全詩，這首詩最主要抒發了詩人什麼樣的感情？",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
-          "stances": [
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
             {
-              "label": "觀光發展派",
-              "text": "農村需要年輕人回流與經濟收入，人潮就是錢潮，居民應多體諒觀光客帶來的熱鬧與不便。"
+              "key": "A",
+              "text": "對仕途不順的憤怒與抱怨"
             },
             {
-              "label": "生活品質派",
-              "text": "農村最珍貴的價值就是寧靜與純樸（就像〈過故人莊〉的田園之美），若為了賺錢而失去安寧與整潔，反而失去原本的魅力。"
+              "key": "B",
+              "text": "對大自然田園風光的熱愛，以及對故人真摯純樸友誼的珍惜與流連"
+            },
+            {
+              "key": "C",
+              "text": "希望老朋友趕快搬到都市一起住"
+            },
+            {
+              "key": "D",
+              "text": "描寫秋天農忙時期的辛苦與疲憊"
             }
           ],
-          "stancePrompt": "請回答：\n如果你是休閒農業區的青年返鄉規劃師，你會如何回應這兩種意見？請提出一項能同時兼顧「地方經濟共榮」與「維持田園寧靜整潔」的具體做法。（字數約 100～130 字）",
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "全詩融景於情，表現詩人對田園寧靜生活與摯友相聚的深切喜愛。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w14_q16",
+          "number": 16,
+          "displayNumber": "16",
+          "sectionId": "w14_sec3",
+          "contextId": "w14_ctx3",
+          "type": "applied",
+          "points": 15,
+          "tag": "看圖讀詩與古典詩轉譯散文實作",
+          "prompt": "請仔細觀察上圖，並對照〈過故人莊〉詩句回答問題：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "請從圖中找出三處直接呼應〈過故人莊〉詩句內容的景物或人物互動細節並寫出對應詩句；同時說明畫家「由遠而近（或由近而遠）」的空間安排對營造詩意氛圍有何幫助。（8分）",
+              "points": 8
+            },
+            {
+              "label": "(2)",
+              "text": "〈過故人莊〉文字簡練，「開軒面場圃，把酒話桑麻」極具畫面感。請結合「視覺」與「聽覺／嗅覺（任選一種）」感官摹寫，並使用一個「譬喻」或「擬人」修辭，將這兩句詩擴寫成一段 50～70 字的現代白話散文。（請於文末括號註明使用的修辭名稱）（7 分）",
+              "points": 7
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
           "figures": [],
           "options": [],
           "answer": "",
-          "answerText": "參考範例：我認為觀光經濟與田園寧靜並非完全對立，關鍵在於「總量管制與利益共享」。首先，我們可以採取「預約制深度慢遊」，限制每日入村遊覽車與人數，並宣導無痕農村（自備環保餐具、不喧嘩），保護居民的生活安寧；其次，可成立社區共好基金，將部分旅遊收益回饋給全村長輩共餐或環境維護，讓非務農的鄰居也能共享成果，真正實現和諧共榮的現代「故人莊」。",
+          "answerText": "(1) ① 對應細節（任寫三處，6 分）：長輩桌旁吃家常菜喝茶（故人具雞黍／把酒話桑麻）；菜園晒穀場與開窗（開軒面場圃）；圍牆外綠樹與遠山（綠樹村邊合，青山郭外斜）；角落盛開菊花（待到重陽日，還來就菊花）。② 空間效果：層次鮮明，使視線自然在天地山水與純樸人情間過渡，達成情景交融氛圍。（2 分）\n(2) 參考範例：推開木窗，映入眼簾的是金黃飽滿的晒穀場與翠綠菜園。微風送來淡淡的泥土芬芳，我們端起茶杯，聽著遠處樹葉沙沙拍手和應，開懷地聊起今年田裡的收成。（擬人、視覺與嗅覺/聽覺摹寫）（7 分）",
           "steps": [],
           "explanation": "",
           "rubric": [
             {
-              "score": "6分",
-              "text": "能精準回應「經濟商機」與「環境安寧」兩難問題"
+              "score": "8分",
+              "text": "項目齊全、對應正確"
             },
             {
-              "score": "4分",
-              "text": "提出具體可行的管理或回饋機制"
+              "score": "7分",
+              "text": "摹寫修辭生動且字數符合規範"
+            }
+          ]
+        },
+        {
+          "id": "chinese_w14_q17",
+          "number": 17,
+          "displayNumber": "17",
+          "sectionId": "w14_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": 15,
+          "tag": "世代共融企劃與農村安寧思辨",
+          "prompt": "結合〈過故人莊〉的待客精神與現代休閒農業發展，請完成下列企劃與思辨：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "共餐日企劃簡表：為社區規劃一場「世代共融・田園共餐日」，寫出活動主題名稱、在地食農菜單（至少兩項在地當季農產），並撰寫一段 60～90 字給長輩的邀請短文，內容務必包含一組「不但……更……」或「雖然……但……」複句。（8 分）",
+              "points": 8
             },
             {
-              "score": "2分",
-              "text": "邏輯清晰、語句通順"
+              "label": "(2)",
+              "text": "農村觀光與安寧思辨：面對發展觀光可能帶來吵雜垃圾與生活品質下降的衝突，請以青年返鄉規劃師的角度，提出一項能同時兼顧「地方經濟共榮」與「維持田園寧靜整潔」的具體做法。（80～120 字）（7 分）",
+              "points": 7
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "參考範例：\n(1) 主題名稱：秋日茶香・世代共餐話桑麻。菜單：在地放山雞炊飯、有機地瓜葉時蔬、溫熱杭菊茶。邀請短文：親愛的爺爺奶奶，誠摯邀請您來參加共餐日！我們準備了在地小農的美味料理，這場聚會不但能品嘗健康好滋味，更希望能藉由孩子們的笑聲陪伴，為您帶來溫暖快樂的午後時光！（8 分）\n(2) 安寧思辨：我認為關鍵在於「總量管制與利益共享」。採取「預約制深度慢遊」限制每日人數，落實無痕農村；同時成立社區共好基金，將部分旅遊收益回饋給全村長輩共餐或環境維護，讓所有居民共享成果，實現和諧共榮的現代故人莊。（7 分）",
+          "steps": [],
+          "explanation": "",
+          "rubric": [
+            {
+              "score": "8分",
+              "text": "企劃項目完整且複句運用正確"
+            },
+            {
+              "score": "7分",
+              "text": "思辨具體可行且說理完整"
             }
           ]
         }
@@ -2092,14 +2676,14 @@
           "id": "w15_sec2",
           "label": "貳",
           "title": "單選題",
-          "scoreInfo": "每題 6 分，共 36 分",
+          "scoreInfo": "每題 5 分，共 50 分",
           "defaultType": "choice"
         },
         {
           "id": "w15_sec3",
           "label": "參",
-          "title": "情境應用題與評分規準",
-          "scoreInfo": "共 4 題，共 44 分",
+          "title": "情境應用題",
+          "scoreInfo": "每題 15 分，共 30 分",
           "defaultType": "applied"
         }
       ],
@@ -2108,7 +2692,7 @@
           "id": "w15_ctx1",
           "sectionId": "w15_sec1",
           "title": "【情境一：以腳以心閱讀臺灣海岸的「美麗與哀愁」】",
-          "intro": "六年級自然與國語跨領域課程舉辦「海洋作家廖鴻基的海岸課」，帶領同學從課文〈走一段海岸〉對照 2026 年臺灣海岸保育現況。請閱讀下列資料，判斷第 1～5 題是否正確（正確打 ○，錯誤打 ×）：",
+          "intro": "六年級自然與國語跨領域課程舉辦「海洋作家廖鴻基的海岸課」，帶領同學從課文〈走一段海岸〉對照 2026 年臺灣海岸保育現況。請閱讀下列資料，判斷第 1～5 題是否正確（正確打○，錯誤打 ×）：",
           "excerptTitle": "展板摘錄：",
           "excerpt": "廖鴻基在大學帶學生「走一段海岸」時提醒：「我們即將看見的海岸，會有美麗的風景，也會有被糟蹋成不忍直視的一面，這就是目前臺灣海岸美麗與哀愁並列的實況。」他指出，行走就像閱讀，踩著不同地質的海岸，會聽見截然不同的拍岸濤聲——東北部岩岸浪聲豪邁如擊鼓，西部沙灘白沫推擠發出瑣碎嘆息，花東礫石灘則如翻炒豆子般嘩嘩作響；而退潮後的岩礁潮池與泥質海灘，更藏著比水族箱更精彩的魚蝦蟹貝與水鳥。\n呼應這份對海島的關懷，2026 年 11 月 21 日《今周刊》「還海行動」號召 8 家企業、207 位志工投入新北市金山區中角灣淨灘，短短一小時便清出 1,246 公斤廢棄物與 2,112 個寶特瓶（資料來源：今周刊）。",
           "figures": []
@@ -2117,7 +2701,7 @@
           "id": "w15_ctx2",
           "sectionId": "w15_sec2",
           "title": "【情境二：2026 海洋保育面面觀——科技與民間力量齊守護】",
-          "intro": "為了讓學生認識現代守護海洋的多元做法，老師整理了海洋委員會海洋保育署 2026 年最新發布的研討會資訊。請閱讀後回答第 6～11 題：",
+          "intro": "為了讓學生認識現代守護海洋的多元做法，老師整理了海洋委員會海洋保育署 2026 年最新發布的研討會資訊。請閱讀後回答第 6～15 題：",
           "excerptTitle": "時事閱讀站：海上垃圾會漂去哪裡？",
           "excerpt": "海洋委員會海洋保育署於 2026 年 11 月 16 日在高雄舉辦「2026 海洋保育面面觀暨第四屆海洋貢獻獎頒獎典禮」，聚焦「守護藍色國土」與「海域韌性」兩大主題（資料來源：海洋保育署官網）。\n會中指出，一張被遺棄在海裡的漁網，可能隨著洋流漂流並纏住海洋生物；一場海上油污事故，也可能隨風向擴散。如今透過智慧科技調查海廢與追蹤漂流路徑，管理人員能更早掌握污染風險並提前應變。此外，研討會也分享國際「其他有效區域保育措施」（OECM），強調保護海洋不能只在地圖上畫一條保護區界線，更要結合漁民生計、地方生活與民間參與，才能讓保育真正發生。",
           "figures": []
@@ -2145,13 +2729,12 @@
           "id": "chinese_w15_q1",
           "number": 1,
           "displayNumber": "1",
-          "sourceNumber": 1,
           "sectionId": "w15_sec1",
           "contextId": "w15_ctx1",
           "type": "true_false",
           "points": 4,
           "tag": "是非判斷",
-          "prompt": "課文中「行走就像閱讀，學生們以腳以心來感受各種海岸不同的內涵」，這句話運用了譬喻修辭，說明實地走訪海岸能像閱讀書籍一樣，體會海島與海洋的深層關係。",
+          "prompt": "課文中「行走就像閱讀，學生們以腳以心來感受各種海岸不同的內涵」，這句話運\n用了譬喻修辭，說明實地走訪海岸能像閱讀書籍一樣，體會海島與海洋的深層關係。",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -2169,13 +2752,12 @@
           "id": "chinese_w15_q2",
           "number": 2,
           "displayNumber": "2",
-          "sourceNumber": 2,
           "sectionId": "w15_sec1",
           "contextId": "w15_ctx1",
           "type": "true_false",
           "points": 4,
           "tag": "是非判斷",
-          "prompt": "作者寫到「當年曾經走過沙灘，走過岩岸，走過珊瑚礁海岸，走過斷層海岸……」，句末的刪節號（……）表示作者忘記其他海岸的名稱，因此話講到一半突然中斷。",
+          "prompt": "作者寫到「當年曾經走過沙灘，走過岩岸，走過珊瑚礁海岸，走過斷層海\n岸……」，句末的刪節號（……）表示作者忘記其他海岸的名稱，因此話講到一半突然中斷。",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -2193,13 +2775,12 @@
           "id": "chinese_w15_q3",
           "number": 3,
           "displayNumber": "3",
-          "sourceNumber": 3,
           "sectionId": "w15_sec1",
           "contextId": "w15_ctx1",
           "type": "true_false",
           "points": 4,
           "tag": "是非判斷",
-          "prompt": "根據展板描述，臺灣東北部岩岸、西部沙灘與花東礫石灘的浪濤聲音各不相同，這是因為海岸地質差異，加上海水鹽分與水溫不同，使得海邊呈現多元的聽覺與氣息面貌。",
+          "prompt": "根據展板描述，臺灣東北部岩岸、西部沙灘與花東礫石灘的浪濤聲音各不相同，這\n是因為海岸地質差異，加上海水鹽分與水溫不同，使得海邊呈現多元的聽覺與氣息面貌。",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -2217,13 +2798,12 @@
           "id": "chinese_w15_q4",
           "number": 4,
           "displayNumber": "4",
-          "sourceNumber": 4,
           "sectionId": "w15_sec1",
           "contextId": "w15_ctx1",
           "type": "true_false",
           "points": 4,
           "tag": "是非判斷",
-          "prompt": "課文中作者提到「當這些美麗的風景因人為因素而被糟蹋、被破壞、被汙染時，走海岸的喜悅，也就瞬間攔腰而斷」，可見作者認為只要海岸風景美就好，即使看到垃圾也不需要感到難過。",
+          "prompt": "課文中作者提到「當這些美麗的風景因人為因素而被糟蹋、被破壞、被汙染時，走\n海岸的喜悅，也就瞬間攔腰而斷」，可見作者認為只要海岸風景美就好，即使看到垃圾也不需要感到難過。",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
@@ -2241,7 +2821,6 @@
           "id": "chinese_w15_q5",
           "number": 5,
           "displayNumber": "5",
-          "sourceNumber": 5,
           "sectionId": "w15_sec1",
           "contextId": "w15_ctx1",
           "type": "true_false",
@@ -2265,11 +2844,10 @@
           "id": "chinese_w15_q6",
           "number": 6,
           "displayNumber": "6",
-          "sourceNumber": 6,
           "sectionId": "w15_sec2",
           "contextId": "w15_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "字音與字形辨析",
           "prompt": "小涵在整理〈走一段海岸〉生字與海保署新聞筆記時，標記了四組字音，請選出讀音完全正確的選項：",
           "material": "",
@@ -2299,18 +2877,17 @@
           "answer": "A",
           "answerText": "",
           "steps": [],
-          "explanation": "(A) 皆正確；(B) 「嘈」音ㄘㄠˊ；(C) 「礫」音ㄌㄧˋ；(D) 「韌」音ㄖㄣˋ",
+          "explanation": "依教育部《國語辭典簡編本》：(A) 皆正確；(B) 「嘈」音ㄘㄠˊ；(C)「礫」石音ㄌㄧˋ，「越」音ㄩㄝˋ；(D) 「纏」音ㄔㄢˊ，「韌」性音ㄖㄣˋ。",
           "rubric": []
         },
         {
           "id": "chinese_w15_q7",
           "number": 7,
           "displayNumber": "7",
-          "sourceNumber": 7,
           "sectionId": "w15_sec2",
           "contextId": "w15_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "語詞辨析與句意理解",
           "prompt": "課文中寫道：「浪濤聲聽起來有時是帶著愉悅節奏的奔騰，有時聽起來『叨叨絮絮』，像是在抱怨或泣訴。」下列哪一個詞語最適合用來理解或替換此處的「叨叨絮絮」？",
           "material": "",
@@ -2340,18 +2917,17 @@
           "answer": "C",
           "answerText": "",
           "steps": [],
-          "explanation": "「叨叨絮絮」形容說話繁瑣不停，作者以此擬人化地描繪細碎浪濤不斷拍打沙灘的聲響",
+          "explanation": "「叨叨絮絮」形容說話繁瑣不停，作者以此擬人化地描繪細碎浪濤不斷拍打沙灘的聲響。",
           "rubric": []
         },
         {
           "id": "chinese_w15_q8",
           "number": 8,
           "displayNumber": "8",
-          "sourceNumber": 8,
           "sectionId": "w15_sec2",
           "contextId": "w15_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "寫作手法與文句鑑賞",
           "prompt": "課文中連續使用四次「我喜歡……」開頭的句子（例如：「我喜歡溫柔的沙灘……」「我喜歡觀察海灘上……」「我喜歡觀察岩礁海岸……」「我喜歡退潮後的泥質海灘……」），請問作者連續重複這組句型的最主要用意為何？",
           "material": "",
@@ -2381,18 +2957,17 @@
           "answer": "B",
           "answerText": "",
           "steps": [],
-          "explanation": "連續使用「我喜歡……」構成排比與類疊效果，使情感層層堆疊，直接而真摯地傳達對海洋的喜愛",
+          "explanation": "連續使用「我喜歡……」構成排比與類疊效果，使情感層層堆疊，直接而真摯地傳達對海洋的喜愛。",
           "rubric": []
         },
         {
           "id": "chinese_w15_q9",
           "number": 9,
           "displayNumber": "9",
-          "sourceNumber": 9,
           "sectionId": "w15_sec2",
           "contextId": "w15_ctx2",
           "type": "choice",
-          "points": 6,
+          "points": 5,
           "tag": "文本訊息理解與推論",
           "prompt": "根據海保署「2026 海洋保育面面觀」的說明，現代運用「智慧科技追蹤廢棄漁網漂流路徑」，最主要能帶來什麼好處？",
           "material": "",
@@ -2422,19 +2997,18 @@
           "answer": "B",
           "answerText": "",
           "steps": [],
-          "explanation": "依據海洋保育署官網資訊，科技能協助分析漂流與擴散方向，使管理從「事後處理」走向「更早掌握風險與提前應變」",
+          "explanation": "依據海洋保育署官網資訊，科技能協助分析漂流與擴散方向，使管理從「事後處理」走向「更早掌握風險與提前應變」。",
           "rubric": []
         },
         {
           "id": "chinese_w15_q10",
           "number": 10,
           "displayNumber": "10",
-          "sourceNumber": 10,
           "sectionId": "w15_sec2",
           "contextId": "w15_ctx2",
           "type": "choice",
-          "points": 6,
-          "tag": "閱讀理解與概念連結",
+          "points": 5,
+          "tag": "課文文意理解：概念連結與人海關係",
           "prompt": "海保署研討會指出：「守護一片海，不只要在地圖上畫出保護區界線，更要結合漁民生計與地方生活。」這項觀點與課文〈走一段海岸〉的哪一個想法最相呼應？",
           "material": "",
           "subQuestions": [],
@@ -2463,19 +3037,18 @@
           "answer": "A",
           "answerText": "",
           "steps": [],
-          "explanation": "課文寄望「海洋與海岸合奏和諧的浪濤曲，眾多繽紛生命在此來去交融」，與海保署倡議人類活動與海洋生物共存的理念一致",
+          "explanation": "課文寄望「海洋與海岸合奏和諧的浪濤曲，眾多繽紛生命在此來去交融」，與海保署倡議人類活動與海洋生物共存的理念一致。",
           "rubric": []
         },
         {
           "id": "chinese_w15_q11",
           "number": 11,
           "displayNumber": "11",
-          "sourceNumber": 11,
           "sectionId": "w15_sec2",
           "contextId": "w15_ctx2",
           "type": "choice",
-          "points": 6,
-          "tag": "篇章主旨與反思",
+          "points": 5,
+          "tag": "課文文意理解：篇章主旨與反思行動",
           "prompt": "課文最後一段寫道：「可回復的，當盡力挽回；那些不能回復的，在感傷嘆息以外，也當記取教訓。」這句話最適合用來鼓勵下列哪一種做法？",
           "material": "",
           "subQuestions": [],
@@ -2504,162 +3077,248 @@
           "answer": "B",
           "answerText": "",
           "steps": [],
-          "explanation": "「盡力挽回」對應積極修復與清理行動（如淨灘），「記取教訓」則是從源頭反思並改變日常習慣（如減塑）",
+          "explanation": "「盡力挽回」對應積極修復與清理行動（如淨灘），「記取教訓」則是從源頭反思並改變日常習慣（如減塑）。",
           "rubric": []
         },
         {
           "id": "chinese_w15_q12",
           "number": 12,
           "displayNumber": "12",
-          "sourceNumber": 12,
-          "sectionId": "w15_sec3",
-          "contextId": "w15_ctx3",
-          "type": "applied",
-          "points": 10,
-          "tag": "圖表觀察與生態細節解讀",
-          "prompt": "請仔細觀察上圖的海岸環境與人物活動，結合課文〈走一段海岸〉回答下列問題：",
+          "sectionId": "w15_sec2",
+          "contextId": "w15_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：作者的觀察方式",
+          "prompt": "在課文〈走一段海岸〉中，作者廖鴻基說「行走就像閱讀」，他帶學生走訪海岸時最主要想傳達什麼觀察方法？",
           "material": "",
-          "subQuestions": [
-            {
-              "label": "(1)",
-              "text": "請觀察畫面左側的岩礁區域，圖中呈現了課文提到的哪兩種自然景觀或生態細節？在這樣的地形中，浪濤拍岸的聲音通常會有什麼特色？（6 分）",
-              "points": 6
-            },
-            {
-              "label": "(2)",
-              "text": "觀察畫面右側正在淨灘的同學與志工，他們手中撿拾並裝袋的海洋廢棄物主要是哪兩類物品？這些物品若留在海裡或岸邊，會對畫面左側的潮池生物造成什麼威脅？（4 分）",
-              "points": 4
-            }
-          ],
+          "subQuestions": [],
           "bulletPrompts": [],
           "stances": [],
           "stancePrompt": "",
           "figures": [],
-          "options": [],
-          "answer": "",
-          "answerText": "(1) ① 畫面左側呈現「岩礁海岸退潮後的潮池（內有魚、蟹等海洋生物）」以及「圓滑的鵝卵石／卵礫石」。（4 分）② 岩岸地形海浪衝擊礁石，濤聲通常澎湃激昂、浪花激越，如擊鼓般豪邁。（2 分）\n(2) 主要是「廢棄塑膠寶特瓶」與「廢棄漁網」。廢棄漁網容易纏繞魚蟹造成傷亡，塑膠垃圾分解成微塑膠後更可能被海洋生物誤食，破壞潮池生態。（4 分）",
+          "options": [
+            {
+              "key": "A",
+              "text": "只要在遊覽車上用手機拍照打卡就足夠了"
+            },
+            {
+              "key": "B",
+              "text": "要用雙腳實地踩踏，並調動視覺、聽覺、嗅覺與心靈去感受海岸的個性與內涵"
+            },
+            {
+              "key": "C",
+              "text": "只要在海邊撿漂亮的貝殼帶回家收藏就好"
+            },
+            {
+              "key": "D",
+              "text": "只需要測量海水溫度，不必理會海岸地形"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
           "steps": [],
-          "explanation": "",
+          "explanation": "作者強調用「腳」與「心」全面感受不同海岸的風貌與生命故事。",
           "rubric": []
         },
         {
           "id": "chinese_w15_q13",
           "number": 13,
           "displayNumber": "13",
-          "sourceNumber": 13,
-          "sectionId": "w15_sec3",
-          "contextId": "w15_ctx3",
-          "type": "applied",
-          "points": 10,
-          "tag": "修辭仿寫與感官摹寫實作",
-          "prompt": "作者廖鴻基在課文中寫道：「我喜歡觀察岩礁海岸退潮後的潮池，小池裡往往留下無數比人為水族箱更為精彩的海洋生物。」\n請你模仿這種「我喜歡……」的排比／類疊句式，寫出兩句你最喜歡的臺灣自然景觀（可以是海岸、溪流、森林或校園一角），並在這兩句中融入「視覺」或「聽覺」摹寫。（字數約 50～80 字）",
+          "sectionId": "w15_sec2",
+          "contextId": "w15_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：海岸地景與感官特色",
+          "prompt": "根據課文內容，作者描寫「退潮後的岩礁潮池」時，將它形容為「比人為水族箱更為精彩的海洋生物」舞臺，這句話主要想說明什麼？",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
           "stances": [],
           "stancePrompt": "",
           "figures": [],
-          "options": [],
-          "answer": "",
-          "answerText": "- 參考範例：我喜歡清晨退潮後的岩礁潮池，清澈的水波裡映照著小魚穿梭閃耀的身影；我喜歡傍晚微風輕拂的金色沙灘，耳邊迴盪著碎浪溫柔拍岸的沙沙合唱。",
-          "steps": [],
-          "explanation": "",
-          "rubric": [
+          "options": [
             {
-              "score": "4分",
-              "text": "準確運用「我喜歡……，我喜歡……」類疊／排比句型"
+              "key": "A",
+              "text": "人工水族箱裡的魚類比較健康"
             },
             {
-              "score": "4分",
-              "text": "具體融入視覺或聽覺摹寫"
+              "key": "B",
+              "text": "大自然原生的海岸潮池擁有豐富而真實的生命力，值得我們細心觀察與珍惜"
             },
             {
-              "score": "2分",
-              "text": "字數符合規範、文句優美流暢"
+              "key": "C",
+              "text": "應該把潮池裡的生物全部撈起來放進水族館"
+            },
+            {
+              "key": "D",
+              "text": "只有在漲潮時才能看見潮池生物"
             }
-          ]
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "原生潮池展現自然生態的多樣與奧妙，遠勝人工展示箱。",
+          "rubric": []
         },
         {
           "id": "chinese_w15_q14",
           "number": 14,
           "displayNumber": "14",
-          "sourceNumber": 14,
-          "sectionId": "w15_sec3",
-          "contextId": null,
-          "type": "applied",
-          "points": 12,
-          "tag": "校園行動企劃——「無痕減塑・從教室出發」",
-          "prompt": "在金山中角灣淨灘新聞中，企業志工分享：「除了淨灘，平日養成減塑習慣更重要。」因為淨灘就像推石上山，唯有從源頭減少垃圾，才能真正守護海岸。請你為班級設計一項「校園減塑一周挑戰計畫」：",
+          "sectionId": "w15_sec2",
+          "contextId": "w15_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：情感轉折與比喻",
+          "prompt": "課文中寫道，當美麗的海岸遭人為汙染時，「走海岸的喜悅，也就瞬間攔腰而斷，如同朋友忽然不告而別」。作者用「朋友忽然不告而別」來比喻什麼感受？",
           "material": "",
           "subQuestions": [],
-          "bulletPrompts": [
-            "挑戰行動名稱：（2 分）",
-            "生活中最常見的兩項一次性塑膠垃圾：（2 分）",
-            "班級具體替代方案（至少提出兩項可在校內實踐的方法）：（4 分）",
-            "給全班同學的行動呼籲：寫一段簡短的鼓勵宣言，內容務必包含「不僅……更……」或「唯有……才……」的複句結構。（40～70 字）（4 分）"
-          ],
+          "bulletPrompts": [],
           "stances": [],
           "stancePrompt": "",
           "figures": [],
-          "options": [],
-          "answer": "",
-          "answerText": "- 參考範例：\n- 挑戰行動名稱：605 班「零塑小海龜」守護行動\n- 常見一次性塑膠：手搖飲塑膠杯與吸管、外帶餐點塑膠袋與免洗湯匙。\n- 班級替代方案：① 訂購班級飲品或校外教學時全面自備環保杯與水壺；② 教室設立「環保餐具與提袋共享盒」，忘記帶時可借用清洗再歸還。\n- 行動呼籲：同學們，守護海岸不僅需要週末去海邊淨灘，更要從每天少用一個塑膠袋開始！讓我們一起用行動保護可愛的海洋生物吧！",
-          "steps": [],
-          "explanation": "",
-          "rubric": [
+          "options": [
             {
-              "score": "8分",
-              "text": "方案具體可行且切合減塑源頭管理"
+              "key": "A",
+              "text": "海岸風景突然變得更加熱鬧有趣"
             },
             {
-              "score": "4分",
-              "text": "呼籲宣言流暢並正確運用指定複句"
+              "key": "B",
+              "text": "原本期待與大自然美好相遇的快樂突然破滅，內心感到深深的失落與痛心"
+            },
+            {
+              "key": "C",
+              "text": "朋友忘記約定時間而遲到"
+            },
+            {
+              "key": "D",
+              "text": "潮水退得太快來不及游泳"
             }
-          ]
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "此比喻生動刻畫出看見海洋被人類糟蹋時的震驚、惋惜與無奈。",
+          "rubric": []
         },
         {
           "id": "chinese_w15_q15",
           "number": 15,
           "displayNumber": "15",
-          "sourceNumber": 15,
-          "sectionId": "w15_sec3",
-          "contextId": null,
-          "type": "applied",
-          "points": 12,
-          "tag": "議題思辨與問題解決——「淨灘真的有用嗎？」",
-          "prompt": "《今周刊》發行人梁永煌形容：「淨灘如同希臘神話薛西弗斯推石上山，即便石頭不斷滾落、海流持續帶來垃圾，我們仍要持續進行。」針對這段話，班上同學有兩種不同看法：",
+          "sectionId": "w15_sec2",
+          "contextId": "w15_ctx2",
+          "type": "choice",
+          "points": 5,
+          "tag": "課文文意理解：結構與結尾期許",
+          "prompt": "課文最後，作者期許未來「海洋與海岸合奏和諧的浪濤曲，眾多繽紛生命在此來去交融」。這段結尾表達了作者對臺灣海岸的什麼願景？",
           "material": "",
           "subQuestions": [],
           "bulletPrompts": [],
-          "stances": [
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
             {
-              "label": "同學甲",
-              "text": "既然海流一直帶來垃圾，剛清完隔天又髒了，那大家去淨灘只是浪費體力，不如不要辦淨灘了。"
+              "key": "A",
+              "text": "希望人類永遠離開海島，不要再靠近海邊"
             },
             {
-              "label": "同學乙",
-              "text": "淨灘雖然無法一次清完所有海廢，但親身走進海岸撿垃圾的過程，反而能改變大家平日製造垃圾的習慣。"
+              "key": "B",
+              "text": "盼望人類能記取破壞環境的教訓，與海洋生態共存共榮、永續和諧"
+            },
+            {
+              "key": "C",
+              "text": "希望全臺灣的海岸都改建成相同的沙灘"
+            },
+            {
+              "key": "D",
+              "text": "建議在海邊舉辦大型音樂會演奏浪濤曲"
             }
           ],
-          "stancePrompt": "請回答：\n你比較認同哪位同學的想法？請結合「環境修復（清理現有垃圾）」與「環境教育（改變人心習慣）」兩個層面，說明為什麼我們仍需要持續「走一段海岸」或參與淨灘，並提出一項能讓淨灘發揮更大影響力的做法。（字數約 100～130 字）",
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "期許人類尊重自然、修復傷痕，實現人與海和諧共生的永續未來。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w15_q16",
+          "number": 16,
+          "displayNumber": "16",
+          "sectionId": "w15_sec3",
+          "contextId": "w15_ctx3",
+          "type": "applied",
+          "points": 15,
+          "tag": "圖表觀察與海岸寫作摹寫實作",
+          "prompt": "請仔細觀察上圖的海岸環境與人物活動，結合課文〈走一段海岸〉回答下列問題：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "觀察畫面左側的岩礁區域與右側正在淨灘的同學，說明圖中呈現了哪兩種自然景觀（如潮池、卵石）與常見海廢（如廢寶特瓶、廢漁網），並說明這些海廢對潮池生物造成的威脅。（8 分）",
+              "points": 8
+            },
+            {
+              "label": "(2)",
+              "text": "作者廖鴻基在課文中多次使用「我喜歡……」句式抒發情感。請模仿這種「我喜歡……」的排比／類疊句式，寫出兩句你最喜歡的臺灣自然景觀（可以是海岸、溪流、森林或校園一角），並融入「視覺」或「聽覺」摹寫。（字數約 50～80 字）（7 分）",
+              "points": 7
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
           "figures": [],
           "options": [],
           "answer": "",
-          "answerText": "- 參考範例：\n我認同同學乙的看法。淨灘雖然像推石頭一樣辛苦，但如果不去清理，海岸終究會被垃圾淹沒；更重要的是，當人們彎下腰親手撿起一個個塑膠瓶與廢棄漁網時，才會真正震撼並反省日常浪費。為了發揮更大影響力，建議在淨灘結束後加入「海廢分類統計與品牌盤點」，找出最多垃圾的來源並推動源頭減塑，讓每一次彎腰都成為改變社會的起點。",
+          "answerText": "(1) ① 自然景觀：岩礁退潮後的潮池（內有小魚小蟹）、圓滑的鵝卵石／卵礫石。（4 分）②海廢威脅：主要是廢棄寶特瓶與廢棄漁網。廢漁網會纏繞魚蟹造成窒息傷亡，塑膠碎片易被誤食，嚴重破壞潮池生態。（4 分）\n(2) 參考範例：我喜歡清晨退潮後的岩礁潮池，清澈的水波裡映照著小魚穿梭閃耀的身影；我喜歡傍晚微風輕拂的金色沙灘，耳邊迴盪著碎浪溫柔拍岸的沙沙合唱。（7 分）",
           "steps": [],
           "explanation": "",
           "rubric": [
             {
-              "score": "6分",
-              "text": "能清楚辨析並結合「清理環境」與「教育反思」兩大層面"
+              "score": "",
+              "text": "各小題按要點完整回答，修辭及摹寫運用精準且字數符合規範"
+            }
+          ]
+        },
+        {
+          "id": "chinese_w15_q17",
+          "number": 17,
+          "displayNumber": "17",
+          "sectionId": "w15_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": 15,
+          "tag": "校園無痕減塑行動與淨灘效益思辨",
+          "prompt": "在金山中角灣淨灘新聞中，志工分享「除了淨灘，平日養成減塑習慣更重要」。請完成下列任務：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "減塑行動方案：為班級提出兩項在校內可具體落實的「一次性塑膠替代方案」，並寫一段40～70 字給全班同學的鼓勵宣言，內容務必包含「不僅……更……」或「唯有……才……」的複句結構。（8 分）",
+              "points": 8
             },
             {
-              "score": "4分",
-              "text": "提出讓淨灘效益擴大的具體建議"
+              "label": "(2)",
+              "text": "淨灘效益思辨：針對「海流一直帶來垃圾，淨灘只是徒勞」的質疑，請結合「環境修復（清理現有垃圾）」與「環境教育（改變人心習慣）」兩個層面，說明持續淨灘的意義，並提出一項能讓淨灘效益擴大的具體建議。（80～120 字）（7 分）",
+              "points": 7
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "參考範例：\n(1) 替代方案：訂購飲品全面自備環保杯；教室設「環保餐具與提袋共享盒」。宣言：同學們，守護海岸不僅需要去海邊淨灘，更要從每天少用一個塑膠袋開始！讓我們一起用行動保護海洋！（8 分）\n(2) 效益思辨：淨灘雖然辛苦，但不去清理海岸終將被垃圾淹沒（環境修復）；更重要的是，親手彎腰撿垃圾能震撼並反省平日浪費（環境教育）。建議淨灘後加入「海廢分類統計與品牌盤點」，從源頭推動減塑，讓彎腰化為改變社會的起點。（7 分）",
+          "steps": [],
+          "explanation": "",
+          "rubric": [
+            {
+              "score": "8分",
+              "text": "方案具體且複句正確"
             },
             {
-              "score": "2分",
-              "text": "文字流暢、邏輯嚴謹"
+              "score": "7分",
+              "text": "思辨周延且提出具體建議"
             }
           ]
         }
