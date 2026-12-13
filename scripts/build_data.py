@@ -476,6 +476,18 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
         elif links or images:
             items.append({"text": "", "links": links, "images": images, "is_list": is_list})
 
+    return _parse_structured_items(path, subject, subject_label, items, embedded_media_bytes, local_map, warnings)
+
+
+def _parse_structured_items(
+    path: Path,
+    subject: str,
+    subject_label: str,
+    items: List[Dict[str, Any]],
+    embedded_media_bytes: Dict[str, Tuple[str, bytes]],
+    local_map: Dict[str, str],
+    warnings: List[str],
+) -> Dict[str, Any]:
     doc_title = ""
     doc_subtitle = ""
     meta_notes: List[Dict[str, Any]] = []
@@ -1056,6 +1068,9 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
             if not txt or re.fullmatch(r"(?:圖片|配圖|附圖)[：:]?", txt):
                 continue
 
+        if re.fullmatch(r"(?:圖片|配圖|附圖)[：:]?", txt):
+            continue
+
         if txt.startswith("圖片來源與查證說明："):
             note = txt[len("圖片來源與查證說明：") :].strip()
             if current_q["figures"]:
@@ -1336,7 +1351,118 @@ def extract_pdf_stream(pdf_path: Path, subject: str) -> List[Dict[str, Any]]:
     return merged
 
 
+def extract_math_pdf_items(pdf_path: Path) -> Tuple[List[Dict[str, Any]], Dict[str, Tuple[str, bytes]]]:
+    """抽取數學彙整 PDF（題目－圖片－答案格式）之結構化段落與內嵌配圖。"""
+    if fitz is None:
+        raise RuntimeError("需要 PyMuPDF (fitz) 才能解析 PDF 檔案，請先安裝 pymupdf。")
+
+    doc = fitz.open(str(pdf_path))
+    embedded_media_bytes: Dict[str, Tuple[str, bytes]] = {}
+    items: List[Dict[str, Any]] = []
+    img_counter = 0
+    prev_trailing_space = False
+
+    def is_non_mergeable_header(s: str) -> bool:
+        if re.match(r"^第\s*\d+\s*題\s*[（(]", s):
+            return True
+        if re.match(r"^(?:答案|圖片)[：:]\s*(?:○|✕|×|\([A-D]\))?$", s):
+            return True
+        if s.startswith("📑"):
+            return True
+        if re.match(r"^第\s*[一二三四五六七八九十\d]+\s*週", s):
+            # 僅當左括號尚未閉合（例如跨行日期 `（11/30～12/0` + `4）`）時允許續行合併
+            return s.count("（") <= s.count("）")
+        return False
+
+    def is_structural_start(s: str) -> bool:
+        return bool(
+            re.match(
+                r"^(?:"
+                r"第\s*[一二三四五六七八九十\d]+\s*週"
+                r"|第\s*\d+\s*題\s*[（(]"
+                r"|\([A-D]\)"
+                r"|\(\d+\)"
+                r"|\d+\.\s+第[十一二三四五六七八九十\d]+週"
+                r"|📑"
+                r"|(?:題目|圖片|答案|解析|教學單元|學習重點)[：:]"
+                r")",
+                s,
+            )
+        )
+
+    for page in doc:
+        page_dict = page.get_text("dict")
+        blocks = sorted(
+            page_dict.get("blocks", []),
+            key=lambda b: (round(b["bbox"][1], 1), round(b["bbox"][0], 1)),
+        )
+        for b in blocks:
+            if b.get("type") == 1:
+                bw = b["bbox"][2] - b["bbox"][0]
+                bh = b["bbox"][3] - b["bbox"][1]
+                img_bytes = b.get("image")
+                # 排除頁面標題小圖示（13pt）、水平分隔線（453x3）與圖內重疊小圖示（如 73.7pt）
+                if bw < 120 or bh < 40 or not img_bytes:
+                    continue
+                img_counter += 1
+                ext_raw = str(b.get("ext", "png")).lower()
+                if ext_raw == "jpeg":
+                    ext_raw = "jpg"
+                media_key = f"pdf/image{img_counter}.{ext_raw}"
+                embedded_media_bytes[media_key] = (f".{ext_raw}", img_bytes)
+                items.append({"text": "", "links": [], "images": [media_key], "is_list": True})
+                prev_trailing_space = False
+            elif b.get("type") == 0:
+                for line in b.get("lines", []):
+                    raw = "".join(span.get("text", "") for span in line.get("spans", []))
+                    txt = raw.strip()
+                    if not txt:
+                        continue
+                    trailing_space = raw.endswith(" ")
+
+                    m_bul = re.match(r"^([●○■•])\s*(.*)$", txt)
+                    has_bullet = bool(m_bul)
+                    clean_txt = m_bul.group(2).strip() if m_bul else txt
+                    if not clean_txt:
+                        continue
+
+                    start_new = (
+                        not items
+                        or bool(items[-1]["images"])
+                        or has_bullet
+                        or is_structural_start(clean_txt)
+                        or is_non_mergeable_header(items[-1]["text"])
+                    )
+                    if start_new:
+                        items.append({"text": clean_txt, "links": [], "images": [], "is_list": has_bullet})
+                    else:
+                        prev_txt = items[-1]["text"]
+                        joiner = (
+                            " "
+                            if (
+                                prev_trailing_space
+                                and prev_txt
+                                and clean_txt
+                                and (prev_txt[-1].isascii() or clean_txt[0].isascii())
+                            )
+                            else ""
+                        )
+                        items[-1]["text"] = prev_txt + joiner + clean_txt
+                    prev_trailing_space = trailing_space
+
+    return items, embedded_media_bytes
+
+
 def parse_pdf(path: Path, subject: str, subject_label: str, local_map: Dict[str, str], warnings: List[str]) -> Dict[str, Any]:
+    if fitz is None:
+        raise RuntimeError("需要 PyMuPDF (fitz) 才能解析 PDF 檔案，請先安裝 pymupdf。")
+
+    with fitz.open(str(path)) as probe_doc:
+        preview_text = "\n".join(probe_doc[i].get_text() for i in range(min(3, len(probe_doc))))
+    if re.search(r"第\s*\d+\s*題\s*[（(](?:是非題|選擇題|應用題|計算題|填充題|填空題)[）)]", preview_text):
+        items, embedded_media = extract_math_pdf_items(path)
+        return _parse_structured_items(path, subject, subject_label, items, embedded_media, local_map, warnings)
+
     entries = extract_pdf_stream(path, subject)
 
     doc_title = ""
