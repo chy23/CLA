@@ -234,26 +234,36 @@ def split_subquestions_and_material(stem: str) -> Tuple[str, str, List[Dict[str,
     text = "\n".join(before_stance_lines).strip()
     stance_prompt = "\n".join(after_stance_lines).strip()
 
-    # 切分 (1) (2) (3) 子題（容許緊接在 ： 或 ） 之後，如「回答下列問題：(1)...（8分）(2)...」）
-    sub_matches = list(re.finditer(r"(?<![A-Za-z0-9])\((\d)\)\s*", text))
+    # 切分 (1) (2) (3) 子題（容許緊接在 ： 或 ） 之後，如「回答下列問題：(1)...（8分）(2)...」，
+    # 但排除句中參照如「接第(1)、(2)題」並僅接受依序遞增的 1, 2, 3... 子題編號）
+    raw_matches = list(re.finditer(r"(?<![A-Za-z0-9])\((\d)\)\s*", text))
+    sub_matches = []
+    expected_sub_num = 1
+    for m in raw_matches:
+        prev_ch = text[m.start() - 1] if m.start() > 0 else ""
+        after_txt = text[m.end() :]
+        if prev_ch in ("第", "、") or re.match(r"^(?:、|小?題)", after_txt):
+            continue
+        if int(m.group(1)) == expected_sub_num:
+            sub_matches.append(m)
+            expected_sub_num += 1
+
     sub_questions: List[Dict[str, Any]] = []
     if sub_matches:
-        nums = [int(m.group(1)) for m in sub_matches]
-        if nums[0] == 1:
-            main_prompt = text[: sub_matches[0].start()].strip()
-            for i, m in enumerate(sub_matches):
-                end = sub_matches[i + 1].start() if i + 1 < len(sub_matches) else len(text)
-                sub_raw = text[m.end() : end].strip()
-                pt_m = re.search(r"[（(](\d+)\s*分[）)]\s*$", sub_raw)
-                sub_pts = int(pt_m.group(1)) if pt_m else None
-                sub_questions.append(
-                    {
-                        "label": f"({m.group(1)})",
-                        "text": sub_raw,
-                        "points": sub_pts,
-                    }
-                )
-            text = main_prompt
+        main_prompt = text[: sub_matches[0].start()].strip()
+        for i, m in enumerate(sub_matches):
+            end = sub_matches[i + 1].start() if i + 1 < len(sub_matches) else len(text)
+            sub_raw = text[m.end() : end].strip()
+            pt_m = re.search(r"[（(](\d+)\s*分[）)]\s*$", sub_raw)
+            sub_pts = int(pt_m.group(1)) if pt_m else None
+            sub_questions.append(
+                {
+                    "label": f"({m.group(1)})",
+                    "text": sub_raw,
+                    "points": sub_pts,
+                }
+            )
+        text = main_prompt
 
     return text.strip(), material.strip(), sub_questions, bullet_prompts, stances, stance_prompt
 
