@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-14T07:23:16+08:00",
+  "generatedAt": "2026-12-15T08:57:11+08:00",
   "subjects": {
     "chinese": {
       "subject": "chinese",
       "label": "國語",
       "title": "115學年-1每週時事國語試題",
-      "totalWeeks": 5,
-      "totalSets": 5,
-      "totalQuestions": 85,
+      "totalWeeks": 6,
+      "totalSets": 6,
+      "totalQuestions": 102,
       "sourceFiles": [
-        "115學年-1每週時事國語試題.pdf"
+        "115學年-1每週時事國語試題.docx"
       ],
-      "updatedAt": "2026-12-14T07:23:16+08:00",
+      "updatedAt": "2026-12-15T08:57:11+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -52,6 +52,14 @@
           "title": "第十一課〈走一段海岸〉",
           "schedule": "第十一冊第肆單元 第十一課〈走一段海岸〉（翰林版，作者：廖鴻基）",
           "questionCount": 17
+        },
+        {
+          "weekNumber": 16,
+          "weekKey": "16",
+          "weekLabel": "第 16 週",
+          "title": "第十二課〈存根〉",
+          "schedule": "第十一冊第肆單元 第十二課〈存根〉（翰林版，作者：西班牙・阿拉爾孔）",
+          "questionCount": 17
         }
       ]
     },
@@ -65,7 +73,7 @@
       "sourceFiles": [
         "115學年-1每週時事數學試題.pdf"
       ],
-      "updatedAt": "2026-12-14T07:23:16+08:00",
+      "updatedAt": "2026-12-15T08:57:11+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -113,14 +121,13 @@
       "subject": "social",
       "label": "社會",
       "title": "115學年-1每週時事社會試題",
-      "totalWeeks": 5,
-      "totalSets": 5,
-      "totalQuestions": 65,
+      "totalWeeks": 6,
+      "totalSets": 6,
+      "totalQuestions": 80,
       "sourceFiles": [
-        "115學年-1每週時事社會試題.docx",
-        "115學年-1每週時事社會試題_第15週.docx"
+        "115學年-1每週時事社會試題.docx"
       ],
-      "updatedAt": "2026-12-14T07:23:16+08:00",
+      "updatedAt": "2026-12-15T08:57:11+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -160,6 +167,14 @@
           "weekLabel": "第 15 週",
           "title": "多元族群的共榮（族群軌跡、從相遇到生根與新住民）",
           "schedule": "第四單元 臺灣進行式 — 第 1 課 多元族群的共榮（【活動 1】有緣千里來相會、【活動 2】從相遇到生根、【活動 3】新住民新火花、臺中東協廣場小故事）",
+          "questionCount": 15
+        },
+        {
+          "weekNumber": 16,
+          "weekKey": "16",
+          "weekLabel": "第 16 週",
+          "title": "開創友善的社會（性別平等、原住民族姓名權與弱勢權益）",
+          "schedule": "第四單元 臺灣進行式 — 第 2 課 開創友善的社會（【活動 1】邁向性別平等的社會、【活動 2】邁向友善的社會氛圍）",
           "questionCount": 15
         }
       ]

@@ -850,13 +850,14 @@ def _parse_structured_items(
             ctx_excerpt_lines = []
             continue
 
-        # 新題目開頭：1.【...】 | 題目 1：... | 第 1 題（是非題） | 1. （　）... / （　）...
+        # 新題目開頭：1.【...】 | 題目 1：... | 第 1 題（是非題） | 16. 標題（15 分）... | 1. （　）... / （　）...
         m_q1 = re.match(r"^(\d+)\.\s*【(.+?)】(?:[（(](\d+)\s*分[）)])?(.*)$", txt)
         m_q2 = re.match(r"^題目\s*(\d+)\s*[：:]\s*(.+?)(?:[（(](\d+)\s*分[）)])?$", txt)
         m_q_math = re.match(r"^第\s*(\d+)\s*題\s*[（(](是非題|選擇題|單選題|應用題|計算題|填充題|填空題)[）)]\s*$", txt)
+        m_q_num_pts = re.match(r"^(\d+)\.\s*(.+?)\s*[（(](\d+)\s*分[）)]\s*(.*)$", txt)
         m_q_paren = re.match(r"^(?:\d+\.\s*){0,2}[（(][\s\u3000]*[）)]\s*(.+)$", txt)
 
-        if m_q1 or m_q2 or m_q_math or m_q_paren:
+        if m_q1 or m_q2 or m_q_math or m_q_num_pts or m_q_paren:
             finalize_question()
             if in_context_body:
                 finalize_context()
@@ -883,6 +884,13 @@ def _parse_structured_items(
                 inline_rest = ""
                 q_type = infer_section_type(type_label)
                 sec = ensure_section(q_type, force_new_for_type=True)
+            elif m_q_num_pts:
+                raw_num = int(m_q_num_pts.group(1))
+                q_tag = m_q_num_pts.group(2).strip()
+                q_pts = int(m_q_num_pts.group(3))
+                inline_rest = m_q_num_pts.group(4).strip()
+                sec = ensure_section("applied")
+                q_type = sec["defaultType"]
             else:
                 sec = ensure_section("choice")
                 q_type = sec["defaultType"]
@@ -1161,6 +1169,8 @@ def _parse_structured_items(
                 fig_counter += 1
                 fig["id"] = f"w{id_prefix}_fig{fig_counter}"
 
+        ctx_by_id = {c["id"]: c for c in wk["contexts"]}
+
         for idx, q in enumerate(wk["questions"], start=1):
             q.pop("_math_fmt", None)
             q["number"] = idx
@@ -1170,6 +1180,12 @@ def _parse_structured_items(
                 q["sectionId"] = sec_id_map[q["sectionId"]]
             if q.get("contextId") and q["contextId"] in ctx_id_map:
                 q["contextId"] = ctx_id_map[q["contextId"]]
+            if q.get("contextId") and q["contextId"] in ctx_by_id:
+                ctx = ctx_by_id[q["contextId"]]
+                if ctx.get("figures") and not ctx.get("excerpt"):
+                    combined_txt = q["prompt"] + " " + " ".join(s["text"] for s in q.get("subQuestions", []))
+                    if not any(k in combined_txt for k in ("圖", "現場", "舞台", "舞臺", "觀眾", "造型", "造形", "畫面")):
+                        q["contextId"] = None
             for fig in q.get("figures", []):
                 fig_counter += 1
                 fig["id"] = f"w{id_prefix}_fig{fig_counter}"
