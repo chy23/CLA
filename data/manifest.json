@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:57:11+08:00",
+  "generatedAt": "2026-12-15T09:05:45+08:00",
   "subjects": {
     "chinese": {
       "subject": "chinese",
@@ -11,7 +11,7 @@
       "sourceFiles": [
         "115學年-1每週時事國語試題.docx"
       ],
-      "updatedAt": "2026-12-15T08:57:11+08:00",
+      "updatedAt": "2026-12-15T09:05:45+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -67,13 +67,14 @@
       "subject": "math",
       "label": "數學",
       "title": "115學年-1每週時事數學試題本文件為 115 學年度新北市麗園國小六年級數學每週素養試題彙整，內容嚴格對應康軒版教材與課程計畫進度，深度融入真實時事、生活情境與安全必要情境，每週提供 15 題（5 題是非題＋5 題選擇題＋5 題應用題），格式統一為「題目－圖片－答案」，便於教師直接出題、投影教學與列印使用。",
-      "totalWeeks": 5,
-      "totalSets": 5,
-      "totalQuestions": 89,
+      "totalWeeks": 6,
+      "totalSets": 6,
+      "totalQuestions": 114,
       "sourceFiles": [
-        "115學年-1每週時事數學試題.pdf"
+        "115學年-1每週時事數學試題.pdf",
+        "115學年-1每週時事數學試題_第16週.docx"
       ],
-      "updatedAt": "2026-12-15T08:57:11+08:00",
+      "updatedAt": "2026-12-15T09:05:45+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -114,6 +115,14 @@
           "title": "扇形面積與複合扇形面積（12/07～12/11）",
           "schedule": "第七單元「圓面積與扇形面積」活動二：扇形面積",
           "questionCount": 26
+        },
+        {
+          "weekNumber": 16,
+          "weekKey": "16",
+          "weekLabel": "第 16 週",
+          "title": "認識速率與距離時間關係（12/14～12/18）",
+          "schedule": "第八單元「認識速率」活動一：速率、活動二：距離、時間和速率的關係",
+          "questionCount": 25
         }
       ]
     },
@@ -127,7 +136,7 @@
       "sourceFiles": [
         "115學年-1每週時事社會試題.docx"
       ],
-      "updatedAt": "2026-12-15T08:57:11+08:00",
+      "updatedAt": "2026-12-15T09:05:45+08:00",
       "weeks": [
         {
           "weekNumber": 11,

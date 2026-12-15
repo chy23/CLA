@@ -4,9 +4,10 @@
   "title": "115學年-1每週時事數學試題本文件為 115 學年度新北市麗園國小六年級數學每週素養試題彙整，內容嚴格對應康軒版教材與課程計畫進度，深度融入真實時事、生活情境與安全必要情境，每週提供 15 題（5 題是非題＋5 題選擇題＋5 題應用題），格式統一為「題目－圖片－答案」，便於教師直接出題、投影教學與列印使用。",
   "subtitle": "1. 第十一週（11/09～11/13）：認識圓周率（第六單元「圓周長與扇形周長」活動一，共 15 題）",
   "sourceFiles": [
-    "115學年-1每週時事數學試題.pdf"
+    "115學年-1每週時事數學試題.pdf",
+    "115學年-1每週時事數學試題_第16週.docx"
   ],
-  "updatedAt": "2026-12-15T08:57:11+08:00",
+  "updatedAt": "2026-12-15T09:05:45+08:00",
   "metaNotes": [],
   "weeks": [
     {
@@ -3574,6 +3575,1007 @@
             "小狗總活動面積 = 211.95 + 18.84 = 230.79 (平方公尺)。"
           ],
           "explanation": "主活動區圓心角 = 360 - 60 = 300 (度)，佔全圓的 300 ÷ 360 = 5/6；面積 = 9 × 9 × 3.14 × (5/6) = 211.95 (平方公尺)。\n繞過兩側牆壁後，剩餘繩長 = 9 - 6 = 3 (公尺)，因正三角形外角為 180 - 60 = 120 (度)，兩側各有 1 個半徑 3 公尺、圓心角 120 度的扇形，合起來共 240 度（即 2/3 圓）。\n兩個轉角區面積和 = 3 × 3 × 3.14 × (2/3) = 18.84 (平方公尺)。\n小狗總活動面積 = 211.95 + 18.84 = 230.79 (平方公尺)。",
+          "rubric": []
+        }
+      ]
+    },
+    {
+      "weekNumber": 16,
+      "weekKey": "16",
+      "weekLabel": "第 16 週",
+      "title": "認識速率與距離時間關係（12/14～12/18）",
+      "schedule": "第八單元「認識速率」活動一：速率、活動二：距離、時間和速率的關係",
+      "goals": "比較快慢的方法（同時間比距離、同距離比時間）、認識速率的意義與單位（時速、分速、秒速）、應用「速率 = 距離 ÷ 時間」、「距離 = 速率 × 時間」、「時間 = 距離 ÷ 速率」解決生活交通與運動問題。\n【進階深化】辨識距離與時間同時變化時的速率比較、理解來回平均速率不等於兩速率的平均數、運用距離與時間的反比概念推理、結合高鐵／捷運時事解決追趕與分段行程問題，並整合圓周長計算圓形跑道相遇問題。",
+      "sections": [
+        {
+          "id": "w16_sec1",
+          "label": "壹",
+          "title": "是非題",
+          "scoreInfo": "",
+          "defaultType": "true_false"
+        },
+        {
+          "id": "w16_sec2",
+          "label": "貳",
+          "title": "選擇題",
+          "scoreInfo": "",
+          "defaultType": "choice"
+        },
+        {
+          "id": "w16_sec3",
+          "label": "參",
+          "title": "應用題",
+          "scoreInfo": "",
+          "defaultType": "applied"
+        },
+        {
+          "id": "w16_sec4",
+          "label": "肆",
+          "title": "是非題（進階）",
+          "scoreInfo": "",
+          "defaultType": "true_false"
+        },
+        {
+          "id": "w16_sec5",
+          "label": "伍",
+          "title": "選擇題（進階）",
+          "scoreInfo": "",
+          "defaultType": "choice"
+        },
+        {
+          "id": "w16_sec6",
+          "label": "陸",
+          "title": "應用題（進階）",
+          "scoreInfo": "",
+          "defaultType": "applied"
+        }
+      ],
+      "contexts": [],
+      "questions": [
+        {
+          "id": "math_w16_q1",
+          "number": 1,
+          "displayNumber": "1",
+          "sourceNumber": 1,
+          "sectionId": "w16_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "學校運動會 100 公尺決賽中，所有選手跑的距離都相同，花費「時間越多」的人代表跑得越快。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "距離相同時，花費的時間「越少」代表速率越快；時間越多代表跑得越慢。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q2",
+          "number": 2,
+          "displayNumber": "2",
+          "sourceNumber": 2,
+          "sectionId": "w16_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "小華參加社區健走活動，平均每 1 分鐘走 80 公尺，我們可以說小華走路的「分速」是 80 公尺（記作 80 公尺/分）。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "每分鐘移動的距離稱為「分速」，1 分鐘走 80 公尺即表示分速為 80 公尺。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q3",
+          "number": 3,
+          "displayNumber": "3",
+          "sourceNumber": 3,
+          "sectionId": "w16_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "同樣騎腳踏車 10 分鐘，小明騎了 2,000 公尺，小美騎了 2,500 公尺，因為時間相同，所以騎得比較遠的小美速率比較快。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "經過相同時間，移動的距離越長，代表速率越快。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q4",
+          "number": 4,
+          "displayNumber": "4",
+          "sourceNumber": 6,
+          "sectionId": "w16_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "校慶運動會 60 公尺短跑決賽共有四位選手進入決賽，成績紀錄如下表（如下圖成績表）。請問哪一位選手跑得最快？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w16_fig1",
+              "caption": "第16週 第4題配圖",
+              "src": "assets/images/math/w16_q6.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "小宇"
+            },
+            {
+              "key": "B",
+              "text": "小傑"
+            },
+            {
+              "key": "C",
+              "text": "小凱"
+            },
+            {
+              "key": "D",
+              "text": "小安"
+            }
+          ],
+          "answer": "C",
+          "answerText": "",
+          "steps": [],
+          "explanation": "四位選手跑步距離都是 60 公尺（相同距離），花費時間越短表示越快。比較時間：8.2 < 8.5 < 8.9 < 9.2，故小凱跑得最快。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q5",
+          "number": 5,
+          "displayNumber": "5",
+          "sourceNumber": 9,
+          "sectionId": "w16_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "媽媽每天晚上到運動公園散步，她走路的「分速」固定是 75 公尺（75 公尺/分）。如果一圈健康步道全長 1,200 公尺，媽媽以這個速率走完一圈需要花多少分鐘？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "12 分鐘"
+            },
+            {
+              "key": "B",
+              "text": "15 分鐘"
+            },
+            {
+              "key": "C",
+              "text": "16 分鐘"
+            },
+            {
+              "key": "D",
+              "text": "18 分鐘"
+            }
+          ],
+          "answer": "C",
+          "answerText": "",
+          "steps": [
+            "時間 = 距離 ÷ 速率 = 1,200 ÷ 75 = 16 (分鐘)。"
+          ],
+          "explanation": "時間 = 距離 ÷ 速率 = 1,200 ÷ 75 = 16 (分鐘)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q6",
+          "number": 6,
+          "displayNumber": "6",
+          "sourceNumber": 10,
+          "sectionId": "w16_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "夏季午後大雷雨時，聲音在空氣中的傳播「秒速」大約是 340 公尺（340 公尺/秒）。如果小華看見一道閃電後，過了 5 秒才聽到雷聲（因光速極快，看見閃電可視為同時發生），請問閃電發生的位置距離小華大約有多少公尺？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "68 公尺"
+            },
+            {
+              "key": "B",
+              "text": "345 公尺"
+            },
+            {
+              "key": "C",
+              "text": "1,700 公尺"
+            },
+            {
+              "key": "D",
+              "text": "3,400 公尺"
+            }
+          ],
+          "answer": "C",
+          "answerText": "",
+          "steps": [
+            "距離 = 秒速 × 秒數 = 340 × 5 = 1,700 (公尺)（即 1.7 公里）。"
+          ],
+          "explanation": "距離 = 秒速 × 秒數 = 340 × 5 = 1,700 (公尺)（即 1.7 公里）。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q7",
+          "number": 7,
+          "displayNumber": "7",
+          "sourceNumber": 11,
+          "sectionId": "w16_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "根據交通部高速公路局速限資訊，國道 3 號土城交流道以南速限為 110 公里/小時，中和交流道以北速限為 90 公里/小時（如下圖行車紀錄示意圖）。王先生開車從南部北上，先在「土城以南路段」以時速 100 公里行駛 1.5 小時，進入「中和以北隧道路段」後減速為時速 80 公里又開了 0.5 小時：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "王先生在第一段（土城以南路段）行駛了多少公里？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "這兩段路程合起來，王先生總共行駛了多少公里？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w16_fig2",
+              "caption": "第16週 第7題配圖",
+              "src": "assets/images/math/w16_q11.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 150 公里\n(2) 190 公里",
+          "steps": [
+            "第一段距離 = 100 × 1.5 = 150 (公里)。",
+            "第二段距離 = 80 × 0.5 = 40 (公里)。",
+            "總行駛距離 = 150 + 40 = 190 (公里)。"
+          ],
+          "explanation": "第一段距離 = 100 × 1.5 = 150 (公里)。\n第二段距離 = 80 × 0.5 = 40 (公里)。\n總行駛距離 = 150 + 40 = 190 (公里)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q8",
+          "number": 8,
+          "displayNumber": "8",
+          "sourceNumber": 12,
+          "sectionId": "w16_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "根據交通部鐵道局資料，高鐵將台灣西部走廊串聯成一日生活圈。假設一班高鐵列車以固定速率行駛，從台北站出發經過 1.5 小時後抵達台南站，已知台北到台南的路線距離約為 315 公里：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "請問這班高鐵列車從台北到台南的平均「時速」大約是多少公里？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "若列車不靠站停等，繼續以相同時速開往距離台南 42 公里外的左營站，還需要幾小時（合幾分鐘）才能抵達？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 210 公里/時\n(2) 0.2 小時（合 12 分鐘）",
+          "steps": [
+            "列車時速 = 315 ÷ 1.5 = 210 (公里/時)。",
+            "台南到左營時間 = 42 ÷ 210 = 0.2 (小時) = 0.2 × 60 = 12 (分鐘)。"
+          ],
+          "explanation": "列車時速 = 315 ÷ 1.5 = 210 (公里/時)。\n台南到左營時間 = 42 ÷ 210 = 0.2 (小時) = 0.2 × 60 = 12 (分鐘)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q9",
+          "number": 9,
+          "displayNumber": "9",
+          "sourceNumber": 13,
+          "sectionId": "w16_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "小明家距離學校 900 公尺，每天走路去上學要花 15 分鐘；小華家距離學校 1,040 公尺，每天走路上學要花 16 分鐘：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "請分別算出小明和小華走路上學的「分速」各是多少公尺？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "誰走路的速率比較快？每分鐘快幾公尺？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 小明分速 60 公尺；小華分速 65 公尺\n(2) 小華比較快，每分鐘快 5 公尺",
+          "steps": [
+            "小明分速 = 900 ÷ 15 = 60 (公尺/分)。",
+            "小華分速 = 1,040 ÷ 16 = 65 (公尺/分)。",
+            "65 > 60，小華較快，相差 65 - 60 = 5 (公尺/分)。"
+          ],
+          "explanation": "小明分速 = 900 ÷ 15 = 60 (公尺/分)。\n小華分速 = 1,040 ÷ 16 = 65 (公尺/分)。\n65 > 60，小華較快，相差 65 - 60 = 5 (公尺/分)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q10",
+          "number": 10,
+          "displayNumber": "10",
+          "sourceNumber": 14,
+          "sectionId": "w16_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "爸爸假日騎乘單車沿著河濱自行車道從 A 碼頭騎到 B 碼頭（如下圖示意圖），單趟距離為 18 公里。去程順風時速為 18 公里/時，回程逆風時速降為 12 公里/時：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "請問爸爸去程和回程各花了多少小時？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "爸爸來回一趟總共騎了多少公里？總共花費了多少時間？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w16_fig3",
+              "caption": "第16週 第10題配圖",
+              "src": "assets/images/math/w16_q14.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 去程 1 小時；回程 1.5 小時\n(2) 總距離 36 公里；總時間 2.5 小時（2 小時 30 分鐘）",
+          "steps": [
+            "去程時間 = 18 ÷ 18 = 1 (小時)。",
+            "回程時間 = 18 ÷ 12 = 1.5 (小時)。",
+            "來回總距離 = 18 + 18 = 36 (公里)；總時間 = 1 + 1.5 = 2.5 (小時)。"
+          ],
+          "explanation": "去程時間 = 18 ÷ 18 = 1 (小時)。\n回程時間 = 18 ÷ 12 = 1.5 (小時)。\n來回總距離 = 18 + 18 = 36 (公里)；總時間 = 1 + 1.5 = 2.5 (小時)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q11",
+          "number": 11,
+          "displayNumber": "11",
+          "sourceNumber": 15,
+          "sectionId": "w16_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "生物研究團隊追蹤兩種鳥類的飛行紀錄：一隻候鳥順風遷徙時以「時速 60 公里」持續飛行 2.5 小時；另一隻在溼地低空盤旋覓食的水鳥以「分速 450 公尺」飛行 20 分鐘：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "遷徙的候鳥 2.5 小時一共飛行了多少公里？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "盤旋覓食的水鳥 20 分鐘飛行了多少公尺？（合多少公里？）",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 150 公里\n(2) 9,000 公尺（合 9 公里）",
+          "steps": [
+            "候鳥飛行距離 = 60 × 2.5 = 150 (公里)。",
+            "水鳥飛行距離 = 450 × 20 = 9,000 (公尺) = 9 (公里)。"
+          ],
+          "explanation": "候鳥飛行距離 = 60 × 2.5 = 150 (公里)。\n水鳥飛行距離 = 450 × 20 = 9,000 (公尺) = 9 (公里)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q12",
+          "number": 12,
+          "displayNumber": "12",
+          "sourceNumber": 1,
+          "sectionId": "w16_sec4",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "小明跑了 400 公尺花 2 分鐘，小華跑了 600 公尺花 3 分鐘，因為小華花的時間比較多，所以小華跑得比小明慢。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "兩人跑的距離不同，不能只看時間長短比較快慢。小明分速 = 400 ÷ 2 = 200 (公尺/分)，小華分速 = 600 ÷ 3 = 200 (公尺/分)，兩人跑得一樣快。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q13",
+          "number": 13,
+          "displayNumber": "13",
+          "sourceNumber": 2,
+          "sectionId": "w16_sec4",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "爸爸開車去奶奶家，去程時速 60 公里，回程因為塞車時速 40 公里，爸爸來回一趟的平均時速一定是 (60 ＋ 40) ÷ 2 ＝ 50 公里。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "平均時速必須用「來回總距離 ÷ 來回總時間」計算，不能直接將去程與回程的時速相加除以 2。因為回程花的時間較多，整體平均時速會小於 50 公里。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q14",
+          "number": 14,
+          "displayNumber": "14",
+          "sourceNumber": 3,
+          "sectionId": "w16_sec4",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "從學校走到圖書館的距離固定不變，如果哥哥走路的分速是妹妹的 2 倍，那麼哥哥走到圖書館花的時間會是妹妹的一半。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "距離固定時，速率越快、花的時間越少。速率變為原來的 2 倍，所需時間就會變為原來的一半（1/2 倍）。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q15",
+          "number": 15,
+          "displayNumber": "15",
+          "sourceNumber": 4,
+          "sectionId": "w16_sec4",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "兩輛汽車同時行駛 1.5 小時，甲車的時速是 80 公里，乙車的時速是 60 公里，1.5 小時後甲車比乙車多行駛了 30 公里。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "兩車每小時相差 80 － 60 ＝ 20 (公里)，同時行駛 1.5 小時共相差 20 × 1.5 ＝ 30 (公里)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q16",
+          "number": 16,
+          "displayNumber": "16",
+          "sourceNumber": 5,
+          "sectionId": "w16_sec4",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "2026 年 12 月底天氣轉冷，氣象署測得某山區強陣風的風速達到「秒速 20 公尺」，這表示空氣每 1 分鐘移動了 20 公尺。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "「秒速 20 公尺」是指每 1 秒鐘移動 20 公尺，不是每 1 分鐘移動 20 公尺。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q17",
+          "number": 17,
+          "displayNumber": "17",
+          "sourceNumber": 7,
+          "sectionId": "w16_sec5",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "小明和小華上午 9 時 00 分同時從同一地點出發，沿著筆直的自行車道往同一個方向騎車。小明的時速是 18 公里，小華的時速是 14 公里，騎了 1.5 小時後，兩人之間相距幾公里？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "4 公里"
+            },
+            {
+              "key": "B",
+              "text": "6 公里"
+            },
+            {
+              "key": "C",
+              "text": "21 公里"
+            },
+            {
+              "key": "D",
+              "text": "48 公里"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [
+            "兩人同方向騎乘，每小時相距 18 － 14 ＝ 4 (公里)，經過 1.5 小時相距 4 × 1.5 ＝ 6 (公里)。"
+          ],
+          "explanation": "兩人同方向騎乘，每小時相距 18 － 14 ＝ 4 (公里)，經過 1.5 小時相距 4 × 1.5 ＝ 6 (公里)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q18",
+          "number": 18,
+          "displayNumber": "18",
+          "sourceNumber": 8,
+          "sectionId": "w16_sec5",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "高鐵延伸屏東計畫從左營站出發，經高雄市區到屏東六塊厝新站全長約 26.2 公里（如下圖示意圖）。假設一列工程試車以時速 120 公里從左營站出發，行駛了 0.1 小時後，還剩下幾公里才到屏東六塊厝新站？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w16_fig4",
+              "caption": "第16週（進階） 第18題配圖",
+              "src": "assets/images/math/w16_adv_q8.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "12 公里"
+            },
+            {
+              "key": "B",
+              "text": "14.2 公里"
+            },
+            {
+              "key": "C",
+              "text": "25 公里"
+            },
+            {
+              "key": "D",
+              "text": "38.2 公里"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [
+            "工程試車 0.1 小時行駛的距離 = 120 × 0.1 ＝ 12 (公里)；還剩下的距離 = 26.2 － 12 ＝ 14.2 (公里)。（資料來源：風傳媒報導）"
+          ],
+          "explanation": "工程試車 0.1 小時行駛的距離 = 120 × 0.1 ＝ 12 (公里)；還剩下的距離 = 26.2 － 12 ＝ 14.2 (公里)。（資料來源：風傳媒報導）",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q19",
+          "number": 19,
+          "displayNumber": "19",
+          "sourceNumber": 9,
+          "sectionId": "w16_sec5",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "爸爸開車載全家去南投旅遊，上午 8 時 30 分出發，上午 10 時 00 分到達休息站，共行駛了 135 公里。如果爸爸繼續保持相同的速率行駛，再經過 0.8 小時到達目的地，休息站到目的地的距離是幾公里？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "72 公里"
+            },
+            {
+              "key": "B",
+              "text": "90 公里"
+            },
+            {
+              "key": "C",
+              "text": "108 公里"
+            },
+            {
+              "key": "D",
+              "text": "168 公里"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [
+            "上午 8 時 30 分到上午 10 時 00 分經過了 1 小時 30 分鐘（即 1.5 小時）。爸爸開車的時速 = 135 ÷ 1.5 ＝ 90 (公里)；再行駛 0.8 小時的距離 = 90 × 0.8 ＝ 72 (公里)。"
+          ],
+          "explanation": "上午 8 時 30 分到上午 10 時 00 分經過了 1 小時 30 分鐘（即 1.5 小時）。爸爸開車的時速 = 135 ÷ 1.5 ＝ 90 (公里)；再行駛 0.8 小時的距離 = 90 × 0.8 ＝ 72 (公里)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q20",
+          "number": 20,
+          "displayNumber": "20",
+          "sourceNumber": 10,
+          "sectionId": "w16_sec5",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "小傑站在山谷前對著山壁大喊一聲，過了 4 秒鐘後聽到自己的回音。已知聲音在空氣中傳播的秒速大約是 340 公尺，請問小傑距離對面山壁大約是多少公尺？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "85 公尺"
+            },
+            {
+              "key": "B",
+              "text": "340 公尺"
+            },
+            {
+              "key": "C",
+              "text": "680 公尺"
+            },
+            {
+              "key": "D",
+              "text": "1,360 公尺"
+            }
+          ],
+          "answer": "C",
+          "answerText": "",
+          "steps": [
+            "4 秒鐘是聲音「去程到山壁＋回程傳回來」來回兩趟的時間，所以單趟到山壁的時間只有 4 ÷ 2 ＝ 2 (秒鐘)。小傑與山壁距離 = 340 × 2 ＝ 680 (公尺)。"
+          ],
+          "explanation": "4 秒鐘是聲音「去程到山壁＋回程傳回來」來回兩趟的時間，所以單趟到山壁的時間只有 4 ÷ 2 ＝ 2 (秒鐘)。小傑與山壁距離 = 340 × 2 ＝ 680 (公尺)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q21",
+          "number": 21,
+          "displayNumber": "21",
+          "sourceNumber": 11,
+          "sectionId": "w16_sec6",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "2026 年 12 月 12 日台北大巨蛋舉辦大型活動，台北捷運全系統單日運量突破 230 萬人次，國父紀念館站啟用新式 LED 通行指示燈順利完成散場疏運（如下圖路線示意圖）。小安晚上 9 時 45 分從大巨蛋出口出發，以分速 60 公尺步行 600 公尺到國父紀念館站進站，接著搭上板南線列車以分速 700 公尺行駛 12 分鐘抵達台北車站：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "小安從大巨蛋走到國父紀念館站需要幾分鐘？到達國父紀念館站時是晚上幾時幾分？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "從國父紀念館站搭捷運到台北車站的路程是多少公尺？（也可以說是幾公里？）",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w16_fig5",
+              "caption": "第16週（進階） 第21題配圖",
+              "src": "assets/images/math/w16_adv_q11.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 10 分鐘；晚上 9 時 55 分\n(2) 8,400 公尺（也可以說是 8.4 公里）",
+          "steps": [
+            "步行時間 = 600 ÷ 60 ＝ 10 (分鐘)；晚上 9 時 45 分 ＋ 10 分鐘 ＝ 晚上 9 時 55 分。",
+            "捷運路程 = 700 × 12 ＝ 8,400 (公尺) ＝ 8.4 (公里)。（資料來源：中央社報導）"
+          ],
+          "explanation": "步行時間 = 600 ÷ 60 ＝ 10 (分鐘)；晚上 9 時 45 分 ＋ 10 分鐘 ＝ 晚上 9 時 55 分。\n捷運路程 = 700 × 12 ＝ 8,400 (公尺) ＝ 8.4 (公里)。（資料來源：中央社報導）",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q22",
+          "number": 22,
+          "displayNumber": "22",
+          "sourceNumber": 12,
+          "sectionId": "w16_sec6",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "台灣高鐵董事會於 2026 年 12 月通過再增購 12 組新車，未來尖峰時段最快每 5 分鐘（即 1/12 小時）就有一班車（如下圖追趕示意圖）。假設甲列車在上午 8 時 00 分從台北站出發南下，固定時速為 240 公里；乙列車在 5 分鐘後（上午 8 時 05 分）也從台北站出發南下，固定時速為 300 公里（假設兩車皆行駛於不同軌道且中途不停靠）：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "上午 8 時 05 分乙列車出發時，甲列車已經行駛了多少公里？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "兩車每小時相差幾公里？乙列車出發後需要幾小時（也可以說是幾分鐘）才能追上甲列車？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w16_fig6",
+              "caption": "第16週（進階） 第22題配圖",
+              "src": "assets/images/math/w16_adv_q12.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 20 公里\n(2) 每小時相差 60 公里；需要 1/3 小時（也可以說是 20 分鐘）",
+          "steps": [
+            "甲列車先行駛 5 分鐘（1/12 小時）的距離 = 240 × (1/12) ＝ 20 (公里)。",
+            "兩車時速相差 = 300 － 240 ＝ 60 (公里)；追上所需時間 = 20 ÷ 60 ＝ 1/3 (小時) ＝ 60 × (1/3) ＝ 20 (分鐘)。（資料來源：太報報導）"
+          ],
+          "explanation": "甲列車先行駛 5 分鐘（1/12 小時）的距離 = 240 × (1/12) ＝ 20 (公里)。\n兩車時速相差 = 300 － 240 ＝ 60 (公里)；追上所需時間 = 20 ÷ 60 ＝ 1/3 (小時) ＝ 60 × (1/3) ＝ 20 (分鐘)。（資料來源：太報報導）",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q23",
+          "number": 23,
+          "displayNumber": "23",
+          "sourceNumber": 13,
+          "sectionId": "w16_sec6",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "爸爸假日帶小凱去爬山，上山的山路全長 4.5 公里，爸爸和小凱花了 1.5 小時走到山頂；休息過後沿著同一條山路下山，只花了 1 小時就回到山腳起點：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "請分別算出爸爸和小凱「上山」和「下山」的時速各是多少公里？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "他們上山、下山來回一趟的「平均時速」是多少公里？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 上山時速 3 公里；下山時速 4.5 公里\n(2) 平均時速 3.6 公里",
+          "steps": [
+            "上山時速 = 4.5 ÷ 1.5 ＝ 3 (公里)；下山時速 = 4.5 ÷ 1 ＝ 4.5 (公里)。",
+            "來回總距離 = 4.5 ＋ 4.5 ＝ 9 (公里)；來回總時間 = 1.5 ＋ 1 ＝ 2.5 (小時)；平均時速 = 9 ÷ 2.5 ＝ 3.6 (公里)。"
+          ],
+          "explanation": "上山時速 = 4.5 ÷ 1.5 ＝ 3 (公里)；下山時速 = 4.5 ÷ 1 ＝ 4.5 (公里)。\n來回總距離 = 4.5 ＋ 4.5 ＝ 9 (公里)；來回總時間 = 1.5 ＋ 1 ＝ 2.5 (小時)；平均時速 = 9 ÷ 2.5 ＝ 3.6 (公里)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q24",
+          "number": 24,
+          "displayNumber": "24",
+          "sourceNumber": 14,
+          "sectionId": "w16_sec6",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "學校有一座直徑 200 公尺的圓形操場跑道（如下圖示意圖，本題圓周率用 3.14 計算）。小宇和小凱同時從起跑線出發，沿著跑道「反方向」慢跑。已知小宇的分速是 180 公尺，小凱的分速是 134 公尺：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "這座圓形操場跑道一圈的長度是多少公尺？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "兩人同時反方向出發，經過幾分鐘後會第一次相遇？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w16_fig7",
+              "caption": "第16週（進階） 第24題配圖",
+              "src": "assets/images/math/w16_adv_q14.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 628 公尺\n(2) 2 分鐘",
+          "steps": [
+            "跑道一圈圓周長 = 200 × 3.14 ＝ 628 (公尺)。",
+            "兩人反方向跑步，每分鐘合計移動 = 180 ＋ 134 ＝ 314 (公尺)；第一次相遇時間 = 628 ÷ 314 ＝ 2 (分鐘)。"
+          ],
+          "explanation": "跑道一圈圓周長 = 200 × 3.14 ＝ 628 (公尺)。\n兩人反方向跑步，每分鐘合計移動 = 180 ＋ 134 ＝ 314 (公尺)；第一次相遇時間 = 628 ÷ 314 ＝ 2 (分鐘)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w16_q25",
+          "number": 25,
+          "displayNumber": "25",
+          "sourceNumber": 15,
+          "sectionId": "w16_sec6",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "根據交通部鐵道局資料，臺鐵新世代城際列車 EMU3000 型的最高營運時速為 130 公里。一班 EMU3000 型列車上午 8 時 00 分從花蓮站出發北上，前 1.2 小時以時速 100 公里行駛，接著進入宜蘭線後改以時速 80 公里行駛了 0.5 小時，於上午 9 時 42 分抵達目標車站：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "這班列車前後兩段路程一共行駛了多少公里？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "從上午 8 時 00 分到上午 9 時 42 分，列車總共行駛了幾小時幾分鐘？（用小數表示是多少小時？）",
+              "points": null
+            },
+            {
+              "label": "(3)",
+              "text": "接第",
+              "points": null
+            },
+            {
+              "label": "(1)",
+              "text": "、",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "題，這班列車從花蓮站到目標車站的「平均時速」大約是多少公里？（用四捨五入法求商到小數點後第一位）",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 160 公里\n(2) 1 小時 42 分鐘（用小數表示是 1.7 小時）\n(3) 大約是 94.1 公里",
+          "steps": [
+            "第一段距離 = 100 × 1.2 ＝ 120 (公里)；第二段距離 = 80 × 0.5 ＝ 40 (公里)；總距離 = 120 ＋ 40 ＝ 160 (公里)。",
+            "上午 8 時 00 分到上午 9 時 42 分經過 1 小時 42 分鐘 = 1 ＋ (42 ÷ 60) ＝ 1.7 (小時)。",
+            "平均時速 = 160 ÷ 1.7 ＝ 94.117… ≈ 94.1 (公里)。（資料來源：交通部鐵道局車輛系統資料）"
+          ],
+          "explanation": "第一段距離 = 100 × 1.2 ＝ 120 (公里)；第二段距離 = 80 × 0.5 ＝ 40 (公里)；總距離 = 120 ＋ 40 ＝ 160 (公里)。\n上午 8 時 00 分到上午 9 時 42 分經過 1 小時 42 分鐘 = 1 ＋ (42 ÷ 60) ＝ 1.7 (小時)。\n平均時速 = 160 ÷ 1.7 ＝ 94.117… ≈ 94.1 (公里)。（資料來源：交通部鐵道局車輛系統資料）",
           "rubric": []
         }
       ]

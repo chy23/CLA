@@ -406,6 +406,23 @@ def check_choice_consistency(subject_label: str, week_num: int, q_num: int, answ
 # ==============================================================================
 # DOCX 解析器（適用於社會科及一般 Word 試題檔）
 # ==============================================================================
+def _extract_docx_node_text(node: ET.Element) -> str:
+    """遞迴抽取 Word 段落內文字，將 OMML 分數 (<m:f>) 轉寫為 '分子/分母'。"""
+    etag = node.tag.split("}")[-1]
+    if etag == "t":
+        return node.text or ""
+    if etag in ("br", "cr"):
+        return "\n"
+    if etag == "f":
+        num_el = next((c for c in node if c.tag.split("}")[-1] == "num"), None)
+        den_el = next((c for c in node if c.tag.split("}")[-1] == "den"), None)
+        if num_el is not None and den_el is not None:
+            n_txt = _extract_docx_node_text(num_el).strip()
+            d_txt = _extract_docx_node_text(den_el).strip()
+            return f"{n_txt}/{d_txt}"
+    return "".join(_extract_docx_node_text(c) for c in node)
+
+
 def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str, str], warnings: List[str]) -> Dict[str, Any]:
     ns = {
         "w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
@@ -453,14 +470,7 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
                 if media_key in embedded_media_bytes:
                     images.append(media_key)
 
-        parts: List[str] = []
-        for el in child.iter():
-            etag = el.tag.split("}")[-1]
-            if etag == "t" and el.text:
-                parts.append(el.text)
-            elif etag in ("br", "cr"):
-                parts.append("\n")
-        raw_text = "".join(parts)
+        raw_text = _extract_docx_node_text(child)
         sub_lines = [ln.strip() for ln in raw_text.splitlines() if ln.strip()]
 
         if sub_lines:
@@ -625,7 +635,7 @@ def _parse_structured_items(
                     tail_lines = ([inline_exp] if inline_exp else []) + ans_lines[1:]
                     if tail_lines and not exp_raw:
                         exp_raw = "\n".join(tail_lines)
-                        if len(tail_lines) > 1 or any(op in exp_raw for op in ("=", "×", "÷", "≈")):
+                        if len(tail_lines) > 1 or any(op in exp_raw for op in ("=", "＝", "×", "÷", "≈")):
                             steps_list = tail_lines
                 else:
                     current_q["answerText"] = ans_raw
@@ -797,14 +807,14 @@ def _parse_structured_items(
         if current_week is None:
             continue
 
-        # 教學進度／教學單元 與 核心情境綱要／評量目標／學習重點（可能出現在週首或題與題之間）
-        if re.match(r"^(?:教學進度|教學單元)[：:]", txt):
+        # 教學進度／教學單元／單元名稱 與 核心情境綱要／評量目標／學習重點（可能出現在週首或題與題之間）
+        if re.match(r"^[•●·\s]*(?:教學進度|教學單元|單元名稱)[：:]", txt):
             finalize_question()
-            current_week["schedule"] = re.sub(r"^(?:教學進度|教學單元)[：:]\s*", "", txt).strip()
+            current_week["schedule"] = re.sub(r"^[•●·\s]*(?:教學進度|教學單元|單元名稱)[：:]\s*", "", txt).strip()
             continue
-        if re.match(r"^(?:核心情境綱要|評量目標|學習重點)[：:]", txt):
+        if re.match(r"^[•●·\s]*(?:核心情境綱要|評量目標|學習重點)[：:]", txt):
             finalize_question()
-            current_week["goals"] = re.sub(r"^(?:核心情境綱要|評量目標|學習重點)[：:]\s*", "", txt).strip()
+            current_week["goals"] = re.sub(r"^[•●·\s]*(?:核心情境綱要|評量目標|學習重點)[：:]\s*", "", txt).strip()
             continue
 
         # 大題標題（壹、貳、參...）
@@ -1119,7 +1129,9 @@ def _parse_structured_items(
         if in_rubric_mode:
             rubric_lines.append(txt)
         elif in_answer_mode:
-            ans_chunks.append(txt)
+            clean_ans_line = re.sub(r"^[•●·]\s*", "", txt) if current_q.get("_math_fmt") else txt
+            if clean_ans_line:
+                ans_chunks.append(clean_ans_line)
         else:
             had_q_prefix = bool(re.match(r"^題目[：:]\s*", txt))
             clean_stem_line = re.sub(r"^題目[：:]\s*", "", txt)
@@ -1851,7 +1863,9 @@ def parse_pdf(path: Path, subject: str, subject_label: str, local_map: Dict[str,
         if in_rubric_mode:
             rubric_lines.append(txt)
         elif in_answer_mode:
-            ans_chunks.append(txt)
+            clean_ans_line = re.sub(r"^[•●·]\s*", "", txt) if current_q.get("_math_fmt") else txt
+            if clean_ans_line:
+                ans_chunks.append(clean_ans_line)
         else:
             stem_chunks.append(txt)
 
