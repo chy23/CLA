@@ -246,7 +246,7 @@ def split_subquestions_and_material(stem: str) -> Tuple[str, str, List[Dict[str,
 
     # 切分 (1) (2) (3) 子題（容許緊接在 ： 或 ） 之後，如「回答下列問題：(1)...（8分）(2)...」，
     # 但排除句中參照如「接第(1)、(2)題」並僅接受依序遞增的 1, 2, 3... 子題編號）
-    raw_matches = list(re.finditer(r"(?<![A-Za-z0-9])\((\d)\)\s*", text))
+    raw_matches = list(re.finditer(r"(?<![A-Za-z0-9])[（(](\d)[）)]\s*", text))
     sub_matches = []
     expected_sub_num = 1
     for m in raw_matches:
@@ -470,6 +470,23 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
     items: List[Dict[str, Any]] = []
     for child in body:
         tag = child.tag.split("}")[-1]
+        if tag == "tbl":
+            rows = []
+            for tr in child.findall("w:tr", ns):
+                cells = [_extract_docx_node_text(tc).strip().replace("\n", " ") for tc in tr.findall("w:tc", ns)]
+                rows.append(cells)
+            if len(rows) >= 2 and len(rows[0]) >= 3 and "評分項目" in rows[0][0] and "配分" in rows[0][1]:
+                for r in rows[1:]:
+                    if len(r) >= 3 and r[0]:
+                        items.append(
+                            {
+                                "text": f"{r[0]}：{r[2]}（{r[1]}）",
+                                "links": [],
+                                "images": [],
+                                "is_list": False,
+                            }
+                        )
+            continue
         if tag != "p":
             continue
 
@@ -535,6 +552,7 @@ def _parse_structured_items(
     ctx_intro_lines: List[str] = []
     ctx_excerpt_lines: List[str] = []
     in_answer_mode = False
+    in_exp_mode = False
     in_rubric_mode = False
     stem_chunks: List[str] = []
     ans_chunks: List[str] = []
@@ -573,7 +591,7 @@ def _parse_structured_items(
 
     def finalize_question() -> None:
         nonlocal current_q, current_section, stem_chunks, ans_chunks, exp_chunks, rubric_lines
-        nonlocal in_answer_mode, in_rubric_mode
+        nonlocal in_answer_mode, in_exp_mode, in_rubric_mode
         if current_q is None or current_week is None:
             return
         stem = "\n".join(c for c in stem_chunks if c).strip()
@@ -593,6 +611,7 @@ def _parse_structured_items(
             exp_chunks = []
             rubric_lines = []
             in_answer_mode = False
+            in_exp_mode = False
             in_rubric_mode = False
             return
 
@@ -732,6 +751,7 @@ def _parse_structured_items(
         exp_chunks = []
         rubric_lines = []
         in_answer_mode = False
+        in_exp_mode = False
         in_rubric_mode = False
 
     SECTION_CN_LABELS = ["壹", "貳", "參", "肆", "伍", "陸"]
@@ -827,14 +847,22 @@ def _parse_structured_items(
         if current_week is None:
             continue
 
-        # 教學進度／教學單元／單元名稱 與 核心情境綱要／評量目標／學習重點（可能出現在週首或題與題之間）
-        if re.match(r"^[•●·\s]*(?:教學進度|教學單元|單元名稱)[：:]", txt):
+        # 檔尾資料來源與查證清單：結束試題解析，避免誤併入最後一題
+        if re.match(r"^資料來源與(?:字音)?查證清單\s*$", txt):
             finalize_question()
-            current_week["schedule"] = re.sub(r"^[•●·\s]*(?:教學進度|教學單元|單元名稱)[：:]\s*", "", txt).strip()
+            finalize_context()
+            current_q = None
+            current_context = None
+            break
+
+        # 教學進度／教學單元／單元名稱／教材版本 與 核心情境綱要／評量目標／學習重點／結合時事（可能出現在週首或題與題之間）
+        if re.match(r"^[•●·\s]*(?:教學進度|教學單元|單元名稱|教材版本)[：:]", txt):
+            finalize_question()
+            current_week["schedule"] = re.sub(r"^[•●·\s]*(?:教學進度|教學單元|單元名稱|教材版本)[：:]\s*", "", txt).strip()
             continue
-        if re.match(r"^[•●·\s]*(?:核心情境綱要|評量目標|學習重點)[：:]", txt):
+        if re.match(r"^[•●·\s]*(?:核心情境綱要|評量目標|學習重點|結合時事)[：:]", txt):
             finalize_question()
-            current_week["goals"] = re.sub(r"^[•●·\s]*(?:核心情境綱要|評量目標|學習重點)[：:]\s*", "", txt).strip()
+            current_week["goals"] = re.sub(r"^[•●·\s]*(?:核心情境綱要|評量目標|學習重點|結合時事)[：:]\s*", "", txt).strip()
             continue
 
         # 大題標題（壹、貳、參...）
@@ -880,14 +908,25 @@ def _parse_structured_items(
             ctx_excerpt_lines = []
             continue
 
-        # 新題目開頭：1.【...】 | 題目 1：... | 第 1 題（是非題） | 16. 標題（15 分）... | 1. （　）... / （　）...
+        # 新題目開頭：1.【...】 | 題目 1：... | 第 1 題（是非題） | 16. 標題（15 分）... | 1. （　）... | 16. ...（應用題）
         m_q1 = re.match(r"^(\d+)\.\s*【(.+?)】(?:[（(](\d+)\s*分[）)])?(.*)$", txt)
         m_q2 = re.match(r"^題目\s*(\d+)\s*[：:]\s*(.+?)(?:[（(](\d+)\s*分[）)])?$", txt)
         m_q_math = re.match(r"^第\s*(\d+)\s*題\s*[（(](是非題|選擇題|單選題|應用題|計算題|填充題|填空題)[）)]\s*$", txt)
         m_q_num_pts = re.match(r"^(\d+)\.\s*(.+?)\s*[（(](\d+)\s*分[）)]\s*(.*)$", txt)
         m_q_paren = re.match(r"^(?:\d+\.\s*){0,2}[（(][\s\u3000]*[）)]\s*(.+)$", txt)
+        m_q_plain_app = (
+            re.match(r"^(\d+)\.\s+(.+)$", txt)
+            if (
+                current_section is not None
+                and current_section["defaultType"] == "applied"
+                and not in_answer_mode
+                and not in_exp_mode
+                and not in_rubric_mode
+            )
+            else None
+        )
 
-        if m_q1 or m_q2 or m_q_math or m_q_num_pts or m_q_paren:
+        if m_q1 or m_q2 or m_q_math or m_q_num_pts or m_q_paren or m_q_plain_app:
             finalize_question()
             if in_context_body:
                 finalize_context()
@@ -921,18 +960,32 @@ def _parse_structured_items(
                 inline_rest = m_q_num_pts.group(4).strip()
                 sec = ensure_section("applied")
                 q_type = sec["defaultType"]
-            else:
+            elif m_q_paren:
                 sec = ensure_section("choice")
                 q_type = sec["defaultType"]
                 raw_num = len(current_week["questions"]) + 1
                 q_pts = None
-                raw_after = m_q_paren.group(1).strip()  # type: ignore[union-attr]
-                if q_type == "true_false" and len(raw_after) > 16:
+                raw_after = m_q_paren.group(1).strip()
+                m_br = re.match(r"^〔(.+?)〕\s*(.+)$", raw_after)
+                if m_br:
+                    q_tag = m_br.group(1).strip()
+                    inline_rest = m_br.group(2).strip()
+                elif q_type == "true_false" and len(raw_after) > 16:
                     q_tag = "是非判斷"
+                    inline_rest = raw_after
+                elif q_type == "choice" and (len(raw_after) > 20 or raw_after.endswith(("？", "?", "。", "：", ":"))):
+                    q_tag = ""
                     inline_rest = raw_after
                 else:
                     q_tag = raw_after
                     inline_rest = ""
+            else:
+                raw_num = int(m_q_plain_app.group(1))  # type: ignore[union-attr]
+                q_tag = ""
+                q_pts = None
+                inline_rest = m_q_plain_app.group(2).strip()  # type: ignore[union-attr]
+                sec = ensure_section("applied")
+                q_type = sec["defaultType"]
 
             if q_pts is None:
                 q_pts = extract_points_from_score_info(sec["scoreInfo"])
@@ -1117,31 +1170,41 @@ def _parse_structured_items(
                 current_q["figures"][-1]["sourceNote"] = note
             continue
 
-        # 答案 / 解析 / 評分規準區塊（同時支援 答案： 與 【答案與解析】： / 【答案與評分規準】：）
-        if txt.startswith("【答案與解析】") or txt.startswith("【答案與評分規準】"):
+        if re.match(r"^圖\s*\d+\s*[：:]", txt) and current_q["figures"] and not in_answer_mode and not in_exp_mode and not in_rubric_mode:
+            current_q["figures"][-1]["caption"] = txt
+            continue
+
+        # 答案 / 解析 / 評分規準區塊（同時支援 答案：、【答案】、【解析】、【(參考)答案與解析/評分規準】）
+        if re.match(r"^【(?:參考)?答案與(?:解析|評分規準)】", txt):
             in_answer_mode = True
+            in_exp_mode = False
             in_rubric_mode = False
-            rest_ans = re.sub(r"^【答案與(?:解析|評分規準)】[：:]?\s*", "", txt)
+            rest_ans = re.sub(r"^【(?:參考)?答案與(?:解析|評分規準)】[：:]?\s*", "", txt)
             if rest_ans:
                 ans_chunks.append(rest_ans)
             continue
 
-        if txt.startswith("答案：") or txt.startswith("答案:"):
+        if re.match(r"^(?:【答案】|答案[：:])", txt):
             in_answer_mode = True
+            in_exp_mode = False
             in_rubric_mode = False
-            rest_ans = re.sub(r"^答案[：:]\s*", "", txt)
+            rest_ans = re.sub(r"^(?:【答案】|答案)[：:]?\s*", "", txt)
             if rest_ans:
                 ans_chunks.append(rest_ans)
             continue
 
-        if txt.startswith("解析：") or txt.startswith("解析:"):
+        if re.match(r"^(?:【解析】|解析[：:])", txt):
             in_answer_mode = False
+            in_exp_mode = True
             in_rubric_mode = False
-            exp_chunks.append(re.sub(r"^解析[：:]\s*", "", txt))
+            rest_exp = re.sub(r"^(?:【解析】|解析)[：:]?\s*", "", txt)
+            if rest_exp:
+                exp_chunks.append(rest_exp)
             continue
 
         if re.match(r"^[●•\-－]?\s*評分(?:規準|要點)[：:]?", txt):
             in_answer_mode = False
+            in_exp_mode = False
             in_rubric_mode = True
             rest = re.sub(r"^[●•\-－]?\s*評分(?:規準|要點)[：:]?\s*", "", txt)
             if rest:
@@ -1150,6 +1213,8 @@ def _parse_structured_items(
 
         if in_rubric_mode:
             rubric_lines.append(txt)
+        elif in_exp_mode:
+            exp_chunks.append(txt)
         elif in_answer_mode:
             clean_ans_line = re.sub(r"^[•●·]\s*", "", txt) if current_q.get("_math_fmt") else txt
             if clean_ans_line:
@@ -1529,6 +1594,7 @@ def parse_pdf(path: Path, subject: str, subject_label: str, local_map: Dict[str,
     in_toc_block = False
     in_context_body = False
     in_answer_mode = False
+    in_exp_mode = False
     in_rubric_mode = False
 
     ctx_intro_lines: List[str] = []

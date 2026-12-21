@@ -4,9 +4,10 @@
   "title": "115學年-1每週時事國語試題",
   "subtitle": "",
   "sourceFiles": [
-    "115學年-1每週時事國語試題.docx"
+    "115學年-1每週時事國語試題.docx",
+    "115學年-1每週時事國語試題_第17週.docx"
   ],
-  "updatedAt": "2026-12-21T11:55:52+08:00",
+  "updatedAt": "2026-12-21T12:04:56+08:00",
   "metaNotes": [],
   "weeks": [
     {
@@ -4094,6 +4095,682 @@
             {
               "score": "7分",
               "text": "思辨深入且提出具體防弊建議"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 17,
+      "weekKey": "17",
+      "weekLabel": "第 17 週",
+      "title": "統整活動四・閱讀樂園二〈煮酒論英雄〉",
+      "schedule": "翰林版六年級上學期第十一冊（統整活動四・閱讀樂園二〈煮酒論英雄〉，節選自《三國演義》第二十一回）",
+      "goals": "教育部發布「AI 教學指引」，列不歧視、護隱私等 7 原則（中央通訊社，2026/12/15）",
+      "sections": [
+        {
+          "id": "w17_sec1",
+          "label": "壹",
+          "title": "是非題",
+          "scoreInfo": "每題 4 分，共 20 分",
+          "defaultType": "true_false"
+        },
+        {
+          "id": "w17_sec2",
+          "label": "貳",
+          "title": "單選題",
+          "scoreInfo": "每題 5 分，共 50 分",
+          "defaultType": "choice"
+        },
+        {
+          "id": "w17_sec3",
+          "label": "參",
+          "title": "情境應用題",
+          "scoreInfo": "每題 15 分，共 30 分",
+          "defaultType": "applied"
+        }
+      ],
+      "contexts": [],
+      "questions": [
+        {
+          "id": "chinese_w17_q1",
+          "number": 1,
+          "displayNumber": "1",
+          "sourceNumber": 1,
+          "sectionId": "w17_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "成語「望梅止渴」源自《世說新語》，與曹操帶兵行軍缺水、謊稱前方有梅林讓士兵解渴的典故有關。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "教育部《國語辭典簡編本》載「望梅止渴」比喻用空想來安慰、滿足需要，典出《世說新語》中曹操以「前有大梅林」激勵將士之事，與〈煮酒論英雄〉「青梅煮酒」的意象相呼應。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w17_q2",
+          "number": 2,
+          "displayNumber": "2",
+          "sourceNumber": 2,
+          "sectionId": "w17_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "閱讀樂園二〈煮酒論英雄〉中，劉備在後園種菜、親自澆水，是因為他已經徹底放棄復興漢室的志向，決定改行當農夫。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "劉備種菜是為了「韜光養晦」，故意表現出沒有大志的模樣，讓多疑的曹操放鬆戒心，並非真的放棄理想。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w17_q3",
+          "number": 3,
+          "displayNumber": "3",
+          "sourceNumber": 3,
+          "sectionId": "w17_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "統整活動四提醒我們，在閱讀敘事或歷史故事時，除了看表面的事件經過，也要透過人物對話與動作細節，推論其背後的真正意圖。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "本單元閱讀策略強調「讀懂言外之意與寓意」，必須結合上下文與人物神態（如曹操指點與劉備失箸），才能分辨表面閒談與暗中試探。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w17_q4",
+          "number": 4,
+          "displayNumber": "4",
+          "sourceNumber": 4,
+          "sectionId": "w17_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "根據 2026 年 12 月教育部發布的 AI 教學指引，為了提升學習效率，學生應將閱讀理解、邏輯推理、反思與修正作業的步驟全部交給 AI 完成。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "教育部明確提醒，應避免將閱讀、推理、反思與修正都交給 AI，教師與學生在關鍵判斷上須保有「人類確認時刻」，維持自主思考能力。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w17_q5",
+          "number": 5,
+          "displayNumber": "5",
+          "sourceNumber": 5,
+          "sectionId": "w17_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "使用 AI 協助處理班級資料或撰寫學習回饋時，應避免輸入可識別學生個人身分的資料（如姓名、成績、家庭背景或特殊需求），改以去識別化方式描述。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "「隱私保護與資料治理」是教育部「教師負責任使用 AI 7 原則」之一，去識別化能防止兒少個資外洩或遭不當利用。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w17_q6",
+          "number": 6,
+          "displayNumber": "6",
+          "sourceNumber": 6,
+          "sectionId": "w17_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "",
+          "prompt": "下列「　」中的字音，何者兩字讀音完全正確？（依據教育部《國語辭典簡編本》）",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "失「箸」：ㄓㄨˋ ／ 胸「襟」：ㄐㄧㄣ"
+            },
+            {
+              "key": "B",
+              "text": "韜光養「晦」：ㄇㄟˇ ／ 胸「襟」：ㄐㄧㄣ"
+            },
+            {
+              "key": "C",
+              "text": "隱「諱」：ㄨㄟˇ ／ 失「箸」：ㄓㄨˋ"
+            },
+            {
+              "key": "D",
+              "text": "「筷」子：ㄎㄨㄞˋ ㄗˇ ／ 良「謀」：ㄇㄡˊ"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [],
+          "explanation": "逐字核對教育部《國語辭典簡編本》：\n「箸」：ㄓㄨˋ（筷子）；「胸襟」：ㄒㄩㄥ ㄐㄧㄣ。兩字皆正確。\n(B) 錯誤：「晦」讀作 ㄏㄨㄟˋ，非ㄇㄟˇ。\n(C) 錯誤：「隱諱」的「諱」讀作 ㄏㄨㄟˋ，非ㄨㄟˇ。\n(D) 錯誤：「筷子」的「子」在此處為輕聲，讀作 ㄎㄨㄞˋ ˙ㄗ（非三聲ㄗˇ）；「謀」為 ㄇㄡˊ 正確。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w17_q7",
+          "number": 7,
+          "displayNumber": "7",
+          "sourceNumber": 7,
+          "sectionId": "w17_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "",
+          "prompt": "面對強大的對手，他選擇先低調充實實力，不輕易鋒芒畢露。下列哪一個成語最適合形容這種做法？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "韜光養晦"
+            },
+            {
+              "key": "B",
+              "text": "望梅止渴"
+            },
+            {
+              "key": "C",
+              "text": "躊躇不決"
+            },
+            {
+              "key": "D",
+              "text": "肆意消遣"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [],
+          "explanation": "依《國語辭典簡編本》：「韜光養晦」比喻隱藏才智，不使外露，最符合題意。(B) 比喻用空想安慰自己；(C) 猶豫不決；(D) 隨意戲弄或娛樂。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w17_q8",
+          "number": 8,
+          "displayNumber": "8",
+          "sourceNumber": 8,
+          "sectionId": "w17_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "",
+          "prompt": "曹操對劉備說：「夫英雄者，胸懷大志，腹有良謀，有包藏宇宙之機，吞吐天地之志者也。」這段話主要運用了哪兩種修辭技巧，讓氣勢顯得格外宏大？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "誇飾與對偶"
+            },
+            {
+              "key": "B",
+              "text": "擬人與反問"
+            },
+            {
+              "key": "C",
+              "text": "設問與回文"
+            },
+            {
+              "key": "D",
+              "text": "層遞與頂真"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [],
+          "explanation": "「胸懷大志，腹有良謀」與「包藏宇宙之機，吞吐天地之志」字數相等、結構對稱、詞性相當，屬對偶；將志向形容為可以「包藏宇宙、吞吐天地」，則運用了誇飾。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w17_q9",
+          "number": 9,
+          "displayNumber": "9",
+          "sourceNumber": 9,
+          "sectionId": "w17_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "",
+          "prompt": "2026 年 12 月教育部發布的「教師負責任使用 AI 7 原則」中，特別提醒教師在採用 AI 生成的教材或圖片時，要注意哪一項潛在風險？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "可能放大性別、族群或文化上的偏見與刻板印象"
+            },
+            {
+              "key": "B",
+              "text": "可能會自動幫學校繳交水電費用"
+            },
+            {
+              "key": "C",
+              "text": "必定完全沒有任何錯誤，不必人工審核"
+            },
+            {
+              "key": "D",
+              "text": "只能生成黑白圖片，無法呈現彩色資訊"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [],
+          "explanation": "根據中央社報導，教育部 AI 指引列出「公平與不歧視」原則，指出 AI 生成內容可能複製或放大既有偏見與刻板角色，因此必須經過人類查核。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w17_q10",
+          "number": 10,
+          "displayNumber": "10",
+          "sourceNumber": 10,
+          "sectionId": "w17_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "",
+          "prompt": "把〈煮酒論英雄〉中劉備「不輕信表面言語、冷靜觀察對方意圖」的態度，對照教育部 AI 教學指引的精神，兩者在現代學習中最相近的共通點是什麼？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "只要別人說得很好聽，就應該全部照單全收"
+            },
+            {
+              "key": "B",
+              "text": "面對訊息或工具時，都必須保有獨立思考與查證判斷"
+            },
+            {
+              "key": "C",
+              "text": "遇到問題時應該立刻隱瞞真相，不要和師長討論"
+            },
+            {
+              "key": "D",
+              "text": "學習應該完全仰賴運氣，不必事先做準備"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "無論是古代人物應對試探，或現代學生使用 AI 工具，核心素養皆在於不盲目接受、保持清醒的獨立思考與查證修正能力。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w17_q11",
+          "number": 11,
+          "displayNumber": "11",
+          "sourceNumber": 11,
+          "sectionId": "w17_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "文意理解",
+          "prompt": "〈煮酒論英雄〉一文中，兩人談到天邊變幻莫測的「龍掛」（龍捲風）時，曹操藉著「龍能大能小、能升能隱」這番話，真正想隱喻的對象是什麼？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "後園裡辛勤生長的蔬菜"
+            },
+            {
+              "key": "B",
+              "text": "能夠審時度勢、乘時而起的英雄人物"
+            },
+            {
+              "key": "C",
+              "text": "正在天空烏雲中穿梭的小鳥"
+            },
+            {
+              "key": "D",
+              "text": "盤子裡用來下酒的青梅"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "曹操以龍「乘時變化」的特性譬喻世間的「英雄」，藉機引出「論英雄」的話題，暗中試探劉備是否懷有大志。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w17_q12",
+          "number": 12,
+          "displayNumber": "12",
+          "sourceNumber": 12,
+          "sectionId": "w17_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "文意理解",
+          "prompt": "當曹操要求劉備指出「當世英雄」時，劉備接連舉出袁術、袁紹、劉表、孫策、劉璋等人，卻絕口不提自己和曹操。劉備這麼做的主要考量是什麼？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "他記性不好，只記得自己認識的親戚"
+            },
+            {
+              "key": "B",
+              "text": "他想避開鋒芒、掩飾野心，同時觀察曹操對英雄的真正標準"
+            },
+            {
+              "key": "C",
+              "text": "他覺得曹操根本沒有能力治理國家，不屑一提"
+            },
+            {
+              "key": "D",
+              "text": "他害怕說出曹操的名字會被罰站"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "劉備故意點名各地割據諸侯，一一遭曹操否決，藉此隱藏自己「不甘屈居人下」的真實抱負，避免引發曹操殺機。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w17_q13",
+          "number": 13,
+          "displayNumber": "13",
+          "sourceNumber": 13,
+          "sectionId": "w17_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "文意理解",
+          "prompt": "曹操突然手指劉備與自己說：「今天下英雄，唯使君與操耳！」這句話讓劉備嚇得「匙箸墜地」。這項細節描寫最能反映劉備當下怎樣的心理狀態？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "因為手滑加上筷子太油，單純覺得很尷尬"
+            },
+            {
+              "key": "B",
+              "text": "心底的真實身分與抱負被一語道破，內心瞬間震驚與緊張"
+            },
+            {
+              "key": "C",
+              "text": "因為天氣太熱，想趕快去喝點冰梅汁"
+            },
+            {
+              "key": "D",
+              "text": "覺得曹操太誇獎自己，開心到忘記拿筷子"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "「失箸」是〈煮酒論英雄〉最傳神的動作細節，直接刻劃出劉備平時裝得再鎮定，也在曹操直指核心的一句話下露出驚懼破綻。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w17_q14",
+          "number": 14,
+          "displayNumber": "14",
+          "sourceNumber": 14,
+          "sectionId": "w17_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "文意理解",
+          "prompt": "劉備在筷子掉落的瞬間，恰巧天空響起一聲驚雷，於是他立刻彎腰拾起筷子並笑說：「一震之威，乃至於此。」劉備這樣應對達到了什麼效果？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "順勢將失態歸咎於雷聲，成功化解危機並讓曹操降低懷疑"
+            },
+            {
+              "key": "B",
+              "text": "證明自己其實比張飛還膽小，決定從此不再出門"
+            },
+            {
+              "key": "C",
+              "text": "讓曹操以為劉備想搶奪他的軍權"
+            },
+            {
+              "key": "D",
+              "text": "故意轉移話題，勸曹操趕快把酒喝光"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [],
+          "explanation": "劉備反應極快，借「雷聲」圓場，假裝自己是膽小怕雷之人；曹操聽後果然笑而不疑，展現了劉備極高的臨場應變智慧。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w17_q15",
+          "number": 15,
+          "displayNumber": "15",
+          "sourceNumber": 15,
+          "sectionId": "w17_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "文意理解",
+          "prompt": "綜合整篇〈煮酒論英雄〉的故事發展，曹操與劉備兩人的性格對比與文章主旨，下列哪一項說明最貼切？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "曹操粗心大意，劉備則是毫無謀略的幸運兒"
+            },
+            {
+              "key": "B",
+              "text": "曹操敏銳多疑、氣魄宏大；劉備沉著隱忍、機智應變，兩人各展所長"
+            },
+            {
+              "key": "C",
+              "text": "只要經常喝酒吃青梅，兩個人就能成為永遠的好朋友"
+            },
+            {
+              "key": "D",
+              "text": "遇到困難時，只有大聲吵架才能保護自己"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "故事透過一場表面輕鬆的宴飲，展現兩位梟雄的心理交鋒：曹操洞察力強且氣勢逼人，劉備則善於藏鋒並化險為夷，襯托出歷史人物的深沉智慧。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w17_q16",
+          "number": 16,
+          "displayNumber": "16",
+          "sourceNumber": 16,
+          "sectionId": "w17_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": 15,
+          "tag": "",
+          "prompt": "請仔細觀察下方〈煮酒論英雄〉的情境插圖，並結合文章內容回答下列問題：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "觀察與比較（7 分）：請比較圖中「左側人物（曹操）」與「右側人物（劉備）」在手勢動作與神情姿態上的不同，並寫出圖中兩個暗示氣氛驟變的關鍵環境或物件細節。",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "感官與修辭寫作（8 分）：請假設自己是涼亭旁端茶的侍童，從你的視角描寫「驚雷響起、筷子落地」那一瞬間。要求：至少包含視覺與聽覺兩種感官摹寫，並運用譬喻或誇飾修辭，字數 50～70 字。",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w17_fig1",
+              "caption": "圖 1：煮酒論英雄情境插圖（純灰階考卷線稿風格，描繪曹操指點與劉備聞雷失箸之瞬間）",
+              "src": "assets/images/chinese/w17_fig1.jpg",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "（1）參考答案：\n人物對比：曹操（左）身體微前傾、伸手指著對方，神情自信銳利、氣勢逼人；劉備（右）微縮肩膀、雙手失守、神色錯愕緊張。\n關鍵細節：掉落空中的竹筷（失箸）、窗外翻湧的烏雲與劃破天際的閃電（亦可寫桌面斜倒的酒杯或青梅盤）。\n（2）寫作範例（61 字）：突然，天邊炸開一聲彷彿能震塌屋頂的驚雷，一道白亮閃電劃破烏雲；我眼看劉使君手中那雙竹筷「啪」地跌落地上，空氣像凍住般安靜。",
+          "steps": [],
+          "explanation": "",
+          "rubric": [
+            {
+              "score": "4分",
+              "text": "（1）人物神態對比：清楚寫出曹操與劉備在手勢與神情上的對比"
+            },
+            {
+              "score": "3分",
+              "text": "（1）關鍵細節觀察：正確指出圖中 2 個暗示氣氛轉折的細節（如筷子、閃電、烏雲）"
+            },
+            {
+              "score": "5分",
+              "text": "（2）感官與修辭運用：具備視覺＋聽覺摹寫，且正確使用譬喻或誇飾"
+            },
+            {
+              "score": "3分",
+              "text": "（2）視角與字數流暢：符合侍童視角，字數落在 50～70 字且語句通順"
+            }
+          ]
+        },
+        {
+          "id": "chinese_w17_q17",
+          "number": 17,
+          "displayNumber": "17",
+          "sourceNumber": 17,
+          "sectionId": "w17_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": 15,
+          "tag": "時事跨領域素養題",
+          "prompt": "閱讀下方 2026 年 12 月新聞摘要，完成兩項任務：\n新聞摘要：教育部於 2026 年 12 月發布「教師負責任使用 AI 7 原則」，包含永續發展與福祉、人類自主、問責、隱私保護與資料治理、公平與不歧視、資安、透明與可解釋。指引強調：不要將閱讀、推理、反思、修正都交給 AI；重要決定（如評量、親師溝通）須有「人類確認時刻」；避免輸入可識別學生個資；並留意 AI 生成內容可能放大性別、族群或文化偏見。",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "班級公約擬定（7 分）：請為六年級班級寫一條「AI 學習使用公約」，提醒同學在查資料或寫作時保留自己的思考。要求：使用「不僅……更……」或「雖然……但……」的複句句型，字數 40～70 字。",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "偏見查核與思辨（8 分）：如果某位同學用 AI 生成一張「偉大科學家」的海報圖片，結果 AI 完全沒有標註資料來源，而且畫面中所有科學家都畫成單一性別與同一種膚色。請指出這張海報違反了指引中的哪 兩項 風險考量？你會建議同學加上哪一個「人類確認步驟」來修正？（字數 70～100 字）",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "（1）公約範例（53 字）：雖然 AI 能迅速提供寫作靈感與重點整理，但我們必須親自閱讀、查證資料來源並加入自己的思考，才能真正學會思考與表達。\n（2）思辨範例（88 字）：這張海報有兩項風險：一缺乏來源標示，違反「透明與可解釋」；二只畫出單一性別與膚色，可能放大刻板印象，違反「公平與不歧視」。我建議同學查證真實科學家的多元資料，再重新調整指令與圖面。",
+          "steps": [],
+          "explanation": "",
+          "rubric": [
+            {
+              "score": "5分",
+              "text": "（1）句型與核心觀念：正確使用指定關聯詞，且符合「保留自主思考」原則"
+            },
+            {
+              "score": "2分",
+              "text": "（1）字數與語句通順：字數落在 40～70 字，表達具體清晰"
+            },
+            {
+              "score": "4分",
+              "text": "（2）指出兩項風險：正確對應「透明與可解釋（無來源）」與「公平與不歧視（偏見）」"
+            },
+            {
+              "score": "4分",
+              "text": "（2）人類確認與字數：提出具體人工查證／修正步驟，字數落在 70～100 字"
             }
           ]
         }
