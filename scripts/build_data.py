@@ -93,9 +93,19 @@ def infer_section_type(title: str) -> str:
     return "applied"
 
 
-def detect_week_variant(title: str, schedule: str, goals: str, filename: str) -> Tuple[str, str]:
+def detect_week_variant(
+    title: str,
+    schedule: str,
+    goals: str,
+    filename: str,
+    variant_hint: str = "",
+) -> Tuple[str, str]:
     """辨識同週次的進階／補充試卷，回傳 (weekKey 後綴, weekLabel 後綴)。"""
-    if re.search(r"進階|高階|補充", f"{title} {filename}") or re.search(r"進階深化|補充題", f"{schedule} {goals}"):
+    if (
+        re.search(r"進階|高階|補充", f"{variant_hint} {filename}")
+        or re.search(r"進階補充|進階思考|高階思考|高階推理|補充題", title)
+        or re.search(r"進階深化|補充題", f"{schedule} {goals}")
+    ):
         return "-adv", "（進階）"
     return "", ""
 
@@ -975,10 +985,11 @@ def _parse_structured_items(
             if imgs:
                 wk_is_adv = bool(
                     detect_week_variant(
-                        f"{current_week['title']} {current_week.get('_variantHint', '')}",
+                        current_week["title"],
                         current_week.get("schedule", ""),
                         current_week.get("goals", ""),
                         path.name,
+                        variant_hint=current_week.get("_variantHint", ""),
                     )[0]
                 )
                 for img_key in imgs:
@@ -1044,10 +1055,11 @@ def _parse_structured_items(
         if imgs:
             wk_is_adv = bool(
                 detect_week_variant(
-                    f"{current_week['title']} {current_week.get('_variantHint', '')}",
+                    current_week["title"],
                     current_week.get("schedule", ""),
                     current_week.get("goals", ""),
                     path.name,
+                    variant_hint=current_week.get("_variantHint", ""),
                 )[0]
             )
             for img_key in imgs:
@@ -1164,7 +1176,11 @@ def _parse_structured_items(
     for wk in weeks:
         variant_hint = wk.pop("_variantHint", "")
         key_suffix, label_suffix = detect_week_variant(
-            f"{wk['title']} {variant_hint}", wk.get("schedule", ""), wk.get("goals", ""), path.name
+            wk["title"],
+            wk.get("schedule", ""),
+            wk.get("goals", ""),
+            path.name,
+            variant_hint=variant_hint,
         )
         wk_key = f"{wk['weekNumber']}{key_suffix}"
         wk["weekKey"] = wk_key

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:20:45+08:00",
+  "generatedAt": "2026-12-21T11:55:53+08:00",
   "subjects": {
     "chinese": {
       "subject": "chinese",
@@ -11,7 +11,7 @@
       "sourceFiles": [
         "115學年-1每週時事國語試題.docx"
       ],
-      "updatedAt": "2026-12-15T09:20:45+08:00",
+      "updatedAt": "2026-12-21T11:55:52+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -67,14 +67,15 @@
       "subject": "math",
       "label": "數學",
       "title": "115學年-1每週時事數學試題本文件為 115 學年度新北市麗園國小六年級數學每週素養試題彙整，內容嚴格對應康軒版教材與課程計畫進度，深度融入真實時事、生活情境與安全必要情境，每週提供 15 題（5 題是非題＋5 題選擇題＋5 題應用題），格式統一為「題目－圖片－答案」，便於教師直接出題、投影教學與列印使用。",
-      "totalWeeks": 6,
-      "totalSets": 6,
-      "totalQuestions": 114,
+      "totalWeeks": 7,
+      "totalSets": 7,
+      "totalQuestions": 133,
       "sourceFiles": [
         "115學年-1每週時事數學試題.pdf",
-        "115學年-1每週時事數學試題_第16週.docx"
+        "115學年-1每週時事數學試題_第16週.docx",
+        "115學年-1每週時事數學試題_第17週.docx"
       ],
-      "updatedAt": "2026-12-15T09:20:45+08:00",
+      "updatedAt": "2026-12-21T11:55:53+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -123,6 +124,14 @@
           "title": "認識速率與距離時間關係（12/14～12/18）",
           "schedule": "第八單元「認識速率」活動一：速率、活動二：距離、時間和速率的關係",
           "questionCount": 25
+        },
+        {
+          "weekNumber": 17,
+          "weekKey": "17",
+          "weekLabel": "第 17 週",
+          "title": "速率單位換算與進階應用（12/21～12/25）",
+          "schedule": "第八單元「認識速率」活動三：速率單位的換算",
+          "questionCount": 19
         }
       ]
     },
@@ -130,13 +139,13 @@
       "subject": "social",
       "label": "社會",
       "title": "115學年-1每週時事社會試題",
-      "totalWeeks": 6,
-      "totalSets": 6,
-      "totalQuestions": 80,
+      "totalWeeks": 7,
+      "totalSets": 7,
+      "totalQuestions": 95,
       "sourceFiles": [
         "115學年-1每週時事社會試題.docx"
       ],
-      "updatedAt": "2026-12-15T09:20:45+08:00",
+      "updatedAt": "2026-12-21T11:55:53+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -184,6 +193,14 @@
           "weekLabel": "第 16 週",
           "title": "開創友善的社會（性別平等、原住民族姓名權與弱勢權益）",
           "schedule": "第四單元 臺灣進行式 — 第 2 課 開創友善的社會（【活動 1】邁向性別平等的社會、【活動 2】邁向友善的社會氛圍）",
+          "questionCount": 15
+        },
+        {
+          "weekNumber": 17,
+          "weekKey": "17",
+          "weekLabel": "第 17 週",
+          "title": "與世界做朋友（國際參與、經貿組織與人道救援）",
+          "schedule": "第四單元 臺灣進行式 — 第 3 課 與世界做朋友（【活動 1】我國的國際困境與突破、【活動 2】參與國際經貿交流與挑戰、【活動 3】當我們同在一起）",
           "questionCount": 15
         }
       ]

@@ -5,9 +5,10 @@
   "subtitle": "1. 第十一週（11/09～11/13）：認識圓周率（第六單元「圓周長與扇形周長」活動一，共 15 題）",
   "sourceFiles": [
     "115學年-1每週時事數學試題.pdf",
-    "115學年-1每週時事數學試題_第16週.docx"
+    "115學年-1每週時事數學試題_第16週.docx",
+    "115學年-1每週時事數學試題_第17週.docx"
   ],
-  "updatedAt": "2026-12-15T09:20:45+08:00",
+  "updatedAt": "2026-12-21T11:55:53+08:00",
   "metaNotes": [],
   "weeks": [
     {
@@ -4566,6 +4567,717 @@
             "平均時速 = 160 ÷ 1.7 ＝ 94.117… ≈ 94.1 (公里)。（資料來源：交通部鐵道局車輛系統資料）"
           ],
           "explanation": "第一段距離 = 100 × 1.2 ＝ 120 (公里)；第二段距離 = 80 × 0.5 ＝ 40 (公里)；總距離 = 120 ＋ 40 ＝ 160 (公里)。\n上午 8 時 00 分到上午 9 時 42 分經過 1 小時 42 分鐘 = 1 ＋ (42 ÷ 60) ＝ 1.7 (小時)。\n平均時速 = 160 ÷ 1.7 ＝ 94.117… ≈ 94.1 (公里)。（資料來源：交通部鐵道局車輛系統資料）",
+          "rubric": []
+        }
+      ]
+    },
+    {
+      "weekNumber": 17,
+      "weekKey": "17",
+      "weekLabel": "第 17 週",
+      "title": "速率單位換算與進階應用（12/21～12/25）",
+      "schedule": "第八單元「認識速率」活動三：速率單位的換算",
+      "goals": "時速、分速、秒速之間的化聚換算與跨單位大小比較、平均速率（總距離 ÷ 總時間）、列車完全通過隧道時間、相向相遇與同向追趕生活問題。\n【進階深化】時速、分速、秒速的化聚換算與跨單位比較、來回平均速率與單位換算整合、列車完全通過鐵橋問題、相向相遇與圓形跑道同向追及生活應用。",
+      "sections": [
+        {
+          "id": "w17_sec1",
+          "label": "壹",
+          "title": "是非題",
+          "scoreInfo": "",
+          "defaultType": "true_false"
+        },
+        {
+          "id": "w17_sec2",
+          "label": "貳",
+          "title": "選擇題",
+          "scoreInfo": "",
+          "defaultType": "choice"
+        },
+        {
+          "id": "w17_sec3",
+          "label": "參",
+          "title": "應用題",
+          "scoreInfo": "",
+          "defaultType": "applied"
+        },
+        {
+          "id": "w17_sec4",
+          "label": "肆",
+          "title": "是非題（進階）",
+          "scoreInfo": "",
+          "defaultType": "true_false"
+        },
+        {
+          "id": "w17_sec5",
+          "label": "伍",
+          "title": "選擇題（進階）",
+          "scoreInfo": "",
+          "defaultType": "choice"
+        },
+        {
+          "id": "w17_sec6",
+          "label": "陸",
+          "title": "應用題（進階）",
+          "scoreInfo": "",
+          "defaultType": "applied"
+        }
+      ],
+      "contexts": [],
+      "questions": [
+        {
+          "id": "math_w17_q1",
+          "number": 1,
+          "displayNumber": "1",
+          "sourceNumber": 1,
+          "sectionId": "w17_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "1 小時有 60 分鐘，所以「時速 60 公里」和「分速 1 公里」的快慢是完全一樣的。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "時速 60 公里 ÷ 60 分鐘 = 分速 1 公里，兩者完全相等。",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q2",
+          "number": 2,
+          "displayNumber": "2",
+          "sourceNumber": 3,
+          "sectionId": "w17_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "小明上山時速 2 公里，原路下山時速 4 公里，所以他上下山的平均時速剛好是 (2 + 4) ÷ 2 = 3 公里。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "平均速率必須用「總距離 ÷ 總時間」來計算，不能直接把兩個速率相加除以 2（實際上因上山時間較長，平均時速會小於 3 公里）。",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q3",
+          "number": 3,
+          "displayNumber": "3",
+          "sourceNumber": 4,
+          "sectionId": "w17_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "根據交通部鐵道局資料，台灣高鐵最高營運時速為 300 公里，換算成分速就是 300 ÷ 60 = 5 公里/分（也就是每分鐘前進 5,000 公尺）。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "300 公里 ÷ 60 分鐘 = 5 公里/分 = 5,000 公尺/分。",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q4",
+          "number": 4,
+          "displayNumber": "4",
+          "sourceNumber": 6,
+          "sectionId": "w17_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "為了進行自然與生活科技報告，小安整理了四種對象的移動速率（如下圖比較表）。請問哪一個移動速率最「快」？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w17_fig1",
+              "caption": "第17週 第4題配圖",
+              "src": "assets/images/math/w17_q6.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "捷運列車"
+            },
+            {
+              "key": "B",
+              "text": "電動滑板車"
+            },
+            {
+              "key": "C",
+              "text": "獵豹衝刺"
+            },
+            {
+              "key": "D",
+              "text": "校園單車"
+            }
+          ],
+          "answer": "C",
+          "answerText": "",
+          "steps": [
+            "統一換算為「秒速（公尺/秒）」比較：",
+            "捷運列車：時速 72 公里 = 72,000 公尺 ÷ 3,600 秒 = 20 公尺/秒",
+            "電動滑板車：分速 450 公尺 = 450 公尺 ÷ 60 秒 = 7.5 公尺/秒",
+            "獵豹衝刺：30 公尺/秒（最快，相當於時速 108 公里）",
+            "校園單車：分速 300 公尺 = 300 公尺 ÷ 60 秒 = 5 公尺/秒"
+          ],
+          "explanation": "統一換算為「秒速（公尺/秒）」比較：\n捷運列車：時速 72 公里 = 72,000 公尺 ÷ 3,600 秒 = 20 公尺/秒\n電動滑板車：分速 450 公尺 = 450 公尺 ÷ 60 秒 = 7.5 公尺/秒\n獵豹衝刺：30 公尺/秒（最快，相當於時速 108 公里）\n校園單車：分速 300 公尺 = 300 公尺 ÷ 60 秒 = 5 公尺/秒",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q5",
+          "number": 5,
+          "displayNumber": "5",
+          "sourceNumber": 9,
+          "sectionId": "w17_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "職棒比賽轉播中，投手投出一記「時速 144 公里」的快速直球。請問這顆棒球每秒鐘飛行的「秒速」是多少公尺？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "24 公尺/秒"
+            },
+            {
+              "key": "B",
+              "text": "36 公尺/秒"
+            },
+            {
+              "key": "C",
+              "text": "40 公尺/秒"
+            },
+            {
+              "key": "D",
+              "text": "48 公尺/秒"
+            }
+          ],
+          "answer": "C",
+          "answerText": "",
+          "steps": [
+            "時速 144 公里 = 144,000 公尺/時。",
+            "秒速 = 144,000 ÷ 3,600 = 40 (公尺/秒)。"
+          ],
+          "explanation": "時速 144 公里 = 144,000 公尺/時。\n秒速 = 144,000 ÷ 3,600 = 40 (公尺/秒)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q6",
+          "number": 6,
+          "displayNumber": "6",
+          "sourceNumber": 10,
+          "sectionId": "w17_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "爺爺每天早上到社區公園健走，他走路的「分速」固定是 90 公尺（90 公尺/分）。請問爺爺走路的「時速」是多少公里？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "1.5 公里/時"
+            },
+            {
+              "key": "B",
+              "text": "4.5 公里/時"
+            },
+            {
+              "key": "C",
+              "text": "5.4 公里/時"
+            },
+            {
+              "key": "D",
+              "text": "9.0 公里/時"
+            }
+          ],
+          "answer": "C",
+          "answerText": "",
+          "steps": [
+            "分速 90 公尺 × 60 分 = 時速 5,400 公尺 = 5.4 公里/時。"
+          ],
+          "explanation": "分速 90 公尺 × 60 分 = 時速 5,400 公尺 = 5.4 公里/時。",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q7",
+          "number": 7,
+          "displayNumber": "7",
+          "sourceNumber": 15,
+          "sectionId": "w17_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "爸爸假日攀登一條單程長 3 公里的森林步道，上山花了 1.5 小時，原路下山花了 1 小時：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "爸爸上山和下山的「時速」各是多少公里？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 上山時速 2 公里/時；下山時速 3 公里/時",
+          "steps": [],
+          "explanation": "",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q8",
+          "number": 8,
+          "displayNumber": "8",
+          "sourceNumber": 1,
+          "sectionId": "w17_sec4",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "1 分鐘有 60 秒鐘，所以把「分速」換算成「秒速」時，應該把分速乘以 60。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "1 分鐘走的距離要平均分到 60 秒鐘，所以把「分速」換算成「秒速」應該要除以 60。",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q9",
+          "number": 9,
+          "displayNumber": "9",
+          "sourceNumber": 2,
+          "sectionId": "w17_sec4",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "2026 臺北馬拉松於 12 月 20 日舉行，如果有一位跑者以「時速 12 公里」穩定跑步，這和「分速 200 公尺」的快慢是完全一樣的。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "時速 12 公里 ＝ 12,000 公尺/時；換算成分速 ＝ 12,000 ÷ 60 ＝ 200 (公尺/分)，兩者快慢完全相同。",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q10",
+          "number": 10,
+          "displayNumber": "10",
+          "sourceNumber": 3,
+          "sectionId": "w17_sec4",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "一輛汽車的「秒速」是 25 公尺，代表它以相同速率連續開 1 小時（3,600 秒鐘），一共會前進 90 公里。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "秒速 25 公尺 × 3,600 秒鐘 ＝ 90,000 公尺 ＝ 90 公里。",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q11",
+          "number": 11,
+          "displayNumber": "11",
+          "sourceNumber": 4,
+          "sectionId": "w17_sec4",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "2026 年 12 月冷氣團來襲，海邊測得強陣風的風速達到「秒速 20 公尺」，這比「時速 60 公里」的風速還要慢。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "秒速 20 公尺 ＝ 20 × 3,600 ＝ 72,000 公尺/時 ＝ 時速 72 公里。時速 72 公里 ＞ 時速 60 公里，所以比較快。",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q12",
+          "number": 12,
+          "displayNumber": "12",
+          "sourceNumber": 5,
+          "sectionId": "w17_sec4",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "臺北捷運在跨年期間連續 42 小時不收班。如果一班捷運列車行駛 1 小時 30 分鐘一共前進 54 公里，那麼這班列車的平均分速是 600 公尺。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "1 小時 30 分鐘 ＝ 90 分鐘；54 公里 ＝ 54,000 公尺；平均分速 ＝ 54,000 ÷ 90 ＝ 600 (公尺/分)。（資料來源：客新聞報導）",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q13",
+          "number": 13,
+          "displayNumber": "13",
+          "sourceNumber": 6,
+          "sectionId": "w17_sec5",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "小傑為了製作交通專題報告，整理了四種移動項目的紀錄速率（如下表）。請問哪一個項目的移動速率最「慢」？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w17_fig2",
+              "caption": "第17週（進階） 第13題配圖",
+              "src": "assets/images/math/w17_adv_q6.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "臺北捷運列車"
+            },
+            {
+              "key": "B",
+              "text": "強風陣風"
+            },
+            {
+              "key": "C",
+              "text": "電動輔助單車"
+            },
+            {
+              "key": "D",
+              "text": "公路慢跑"
+            }
+          ],
+          "answer": "D",
+          "answerText": "",
+          "steps": [
+            "統一換算成「秒速」比較：",
+            "臺北捷運列車：時速 54 公里 ＝ 54,000 ÷ 3,600 ＝ 15 公尺/秒",
+            "強風陣風：18 公尺/秒",
+            "電動輔助單車：分速 450 公尺 ＝ 450 ÷ 60 ＝ 7.5 公尺/秒",
+            "公路慢跑：分速 240 公尺 ＝ 240 ÷ 60 ＝ 4 公尺/秒（最慢）"
+          ],
+          "explanation": "統一換算成「秒速」比較：\n臺北捷運列車：時速 54 公里 ＝ 54,000 ÷ 3,600 ＝ 15 公尺/秒\n強風陣風：18 公尺/秒\n電動輔助單車：分速 450 公尺 ＝ 450 ÷ 60 ＝ 7.5 公尺/秒\n公路慢跑：分速 240 公尺 ＝ 240 ÷ 60 ＝ 4 公尺/秒（最慢）",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q14",
+          "number": 14,
+          "displayNumber": "14",
+          "sourceNumber": 9,
+          "sectionId": "w17_sec5",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "把一隻雨燕的飛行速率「分速 1,500 公尺」換算成「時速」是多少公里？再換算成「秒速」是多少公尺？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "時速 90 公里；秒速 25 公尺"
+            },
+            {
+              "key": "B",
+              "text": "時速 90 公里；秒速 250 公尺"
+            },
+            {
+              "key": "C",
+              "text": "時速 9 公里；秒速 25 公尺"
+            },
+            {
+              "key": "D",
+              "text": "時速 15 公里；秒速 150 公尺"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [
+            "時速 ＝ 1,500 × 60 ＝ 90,000 公尺 ＝ 90 公里；秒速 ＝ 1,500 ÷ 60 ＝ 25 公尺。"
+          ],
+          "explanation": "時速 ＝ 1,500 × 60 ＝ 90,000 公尺 ＝ 90 公里；秒速 ＝ 1,500 ÷ 60 ＝ 25 公尺。",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q15",
+          "number": 15,
+          "displayNumber": "15",
+          "sourceNumber": 10,
+          "sectionId": "w17_sec5",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "小宇參加校園健走，走 1 公里花了 1/4 小時（也就是 15 分鐘）。請問小宇健走的「時速」是多少公里？「分速」大約是多少公尺？（用四捨五入法求商到個位）",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "時速 4 公里；分速大約 67 公尺"
+            },
+            {
+              "key": "B",
+              "text": "時速 4 公里；分速大約 66 公尺"
+            },
+            {
+              "key": "C",
+              "text": "時速 15 公里；分速大約 67 公尺"
+            },
+            {
+              "key": "D",
+              "text": "時速 4 公里；分速大約 150 公尺"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [
+            "時速 ＝ 1 ÷ (1/4) ＝ 4 (公里)；分速 ＝ 1,000 ÷ 15 ＝ 66.66… ≈ 67 (公尺)。"
+          ],
+          "explanation": "時速 ＝ 1 ÷ (1/4) ＝ 4 (公里)；分速 ＝ 1,000 ÷ 15 ＝ 66.66… ≈ 67 (公尺)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q16",
+          "number": 16,
+          "displayNumber": "16",
+          "sourceNumber": 12,
+          "sectionId": "w17_sec6",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "根據 2026 年 12 月最新工程進度報導，高鐵延伸屏東計畫全長約 26.2 公里，從高鐵左營站經過高雄站，再到達屏東六塊厝新站。假設未來列車試車時，左營站到高雄站路段約 11 公里，以「時速 132 公里」行駛；高雄站到屏東六塊厝新站路段約 15.2 公里，以「分速 1,900 公尺」行駛（如下圖示意圖，中途不靠站停等）：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "請分別算出列車通過第一段和第二段各需要幾分鐘？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "這列試車從左營站一路開到屏東六塊厝新站，全程總共花了幾分鐘？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w17_fig3",
+              "caption": "第17週（進階） 第16題配圖",
+              "src": "assets/images/math/w17_adv_q12.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 第一段 5 分鐘；第二段 8 分鐘\n(2) 13 分鐘",
+          "steps": [],
+          "explanation": "",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q17",
+          "number": 17,
+          "displayNumber": "17",
+          "sourceNumber": 13,
+          "sectionId": "w17_sec6",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "2026 臺北馬拉松全馬組全長約 42 公里（實際為 42.195 公里，本題用 42 公里來估算）。爸爸和叔叔兩人在同一條直線賽道上，相距 9,000 公尺同時面對面相向慢跑。爸爸的速率是「時速 12 公里」，叔叔的速率是「分速 100 公尺」：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "請先將爸爸的「時速 12 公里」換算成「分速」是多少公尺？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 200 公尺/分",
+          "steps": [],
+          "explanation": "",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q18",
+          "number": 18,
+          "displayNumber": "18",
+          "sourceNumber": 14,
+          "sectionId": "w17_sec6",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "河濱公園有一座直徑 400 公尺的圓形自行車練習道（如下圖示意圖，本題圓周率用 3.14 計算）。哥哥和弟弟同時從起點出發，沿著「同一個方向」騎車。已知哥哥騎車的「時速」是 18 公里，弟弟騎車的「分速」是 143 公尺：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "這座圓形自行車道一圈的長度是多少公尺？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "請先將哥哥的「時速 18 公里」換算成「分速」是多少公尺？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w17_fig4",
+              "caption": "第17週（進階） 第18題配圖",
+              "src": "assets/images/math/w17_adv_q14.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 1,256 公尺\n(2) 300 公尺/分",
+          "steps": [],
+          "explanation": "",
+          "rubric": []
+        },
+        {
+          "id": "math_w17_q19",
+          "number": 19,
+          "displayNumber": "19",
+          "sourceNumber": 15,
+          "sectionId": "w17_sec6",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "跨年夜晚，小華從家裡搭公車前往市政府參加晚會，家裡到市政府的距離是 9 公里。去程因為人潮眾多塞車，公車以「時速 18 公里」行駛；回程搭清晨的臺北捷運與接駁車沿相同路線返回，平均速率是「分速 600 公尺」：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "請先將回程的「分速 600 公尺」換算成「時速」是多少公里？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "請分別算出小華去程和回程各花了多少小時？（也可以說是幾分鐘？）",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 36 公里\n(2) 去程 1/2 小時（30 分鐘）；回程 1/4 小時（15 分鐘）",
+          "steps": [],
+          "explanation": "",
           "rubric": []
         }
       ]
