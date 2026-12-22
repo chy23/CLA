@@ -1482,6 +1482,8 @@ def extract_math_pdf_items(pdf_path: Path) -> Tuple[List[Dict[str, Any]], Dict[s
     prev_trailing_space = False
 
     def is_non_mergeable_header(s: str) -> bool:
+        if re.match(r"^\d+\s*學年.*試題", s):
+            return True
         if re.match(r"^第\s*\d+\s*題\s*[（(]", s):
             return True
         if re.match(r"^(?:答案|圖片)[：:]\s*(?:○|✕|×|\([A-D]\))?$", s):
@@ -1503,6 +1505,7 @@ def extract_math_pdf_items(pdf_path: Path) -> Tuple[List[Dict[str, Any]], Dict[s
                 r"|\(\d+\)"
                 r"|\d+\.\s+第[十一二三四五六七八九十\d]+週"
                 r"|📑"
+                r"|本文件"
                 r"|(?:題目|圖片|答案|解析|教學單元|學習重點)[：:]"
                 r")",
                 s,
