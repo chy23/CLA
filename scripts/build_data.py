@@ -1297,7 +1297,7 @@ def _parse_structured_items(
             if q.get("contextId") and q["contextId"] in ctx_by_id:
                 ctx = ctx_by_id[q["contextId"]]
                 if ctx.get("figures") and not ctx.get("excerpt"):
-                    combined_txt = q["prompt"] + " " + " ".join(s["text"] for s in q.get("subQuestions", []))
+                    combined_txt = (q.get("tag") or "") + " " + q["prompt"] + " " + " ".join(s["text"] for s in q.get("subQuestions", []))
                     if not any(k in combined_txt for k in ("圖", "現場", "舞台", "舞臺", "觀眾", "造型", "造形", "畫面")):
                         q["contextId"] = None
             for fig in q.get("figures", []):
@@ -1995,7 +1995,7 @@ def parse_pdf(path: Path, subject: str, subject_label: str, local_map: Dict[str,
                 ctx = ctx_by_id[q["contextId"]]
                 if ctx.get("figures") and not ctx.get("excerpt"):
                     # 確保沒提及圖片/現場的題目不會誤掛配圖
-                    combined_txt = q["prompt"] + " " + " ".join(s["text"] for s in q["subQuestions"])
+                    combined_txt = (q.get("tag") or "") + " " + q["prompt"] + " " + " ".join(s["text"] for s in q["subQuestions"])
                     if not any(k in combined_txt for k in ("圖", "現場", "舞台", "舞臺", "觀眾", "造型", "造形", "畫面")):
                         q["contextId"] = None
 
