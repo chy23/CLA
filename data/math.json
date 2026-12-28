@@ -6,9 +6,10 @@
   "sourceFiles": [
     "115學年-1每週時事數學試題.pdf",
     "115學年-1每週時事數學試題_第16週.docx",
-    "115學年-1每週時事數學試題_第17週.docx"
+    "115學年-1每週時事數學試題_第17週.docx",
+    "115學年-1每週時事數學試題_第18週.docx"
   ],
-  "updatedAt": "2026-12-28T08:57:38+08:00",
+  "updatedAt": "2026-12-28T09:00:06+08:00",
   "metaNotes": [],
   "weeks": [
     {
@@ -5278,6 +5279,616 @@
           "answerText": "(1) 36 公里\n(2) 去程 1/2 小時（30 分鐘）；回程 1/4 小時（15 分鐘）",
           "steps": [],
           "explanation": "",
+          "rubric": []
+        }
+      ]
+    },
+    {
+      "weekNumber": 18,
+      "weekKey": "18",
+      "weekLabel": "第 18 週",
+      "title": "放大圖、縮圖與面積變化（12/28～01/01）",
+      "schedule": "第九單元「放大圖、縮圖與比例尺」活動一：放大圖和縮圖、活動二：繪製放大圖和縮圖",
+      "goals": "判斷真正等比例放大與縮小（對應邊成固定倍數、對應角相等）、理解周長與面積的放大縮小倍數關係、在方格紙上繪製複合圖形的放大圖，並整合圓周長與圓面積公式及真實場館／跨年時事數據。",
+      "sections": [
+        {
+          "id": "w18_sec1",
+          "label": "壹",
+          "title": "是非題",
+          "scoreInfo": "",
+          "defaultType": "true_false"
+        },
+        {
+          "id": "w18_sec2",
+          "label": "貳",
+          "title": "選擇題",
+          "scoreInfo": "",
+          "defaultType": "choice"
+        },
+        {
+          "id": "w18_sec3",
+          "label": "參",
+          "title": "應用題",
+          "scoreInfo": "",
+          "defaultType": "applied"
+        }
+      ],
+      "contexts": [],
+      "questions": [
+        {
+          "id": "math_w18_q1",
+          "number": 1,
+          "displayNumber": "1",
+          "sourceNumber": 1,
+          "sectionId": "w18_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "把一個長 12 公分、寬 8 公分的長方形，長增加 4 公分、寬也增加 4 公分，變成一個長 16 公分、寬 12 公分的長方形。這個新長方形是原來長方形的放大圖。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "長變成原來的 16 ÷ 12 ＝ 4/3 倍，寬變成原來的 12 ÷ 8 ＝ 3/2 倍。長和寬放大的倍數不同，所以不是原來的放大圖。",
+          "rubric": []
+        },
+        {
+          "id": "math_w18_q2",
+          "number": 2,
+          "displayNumber": "2",
+          "sourceNumber": 2,
+          "sectionId": "w18_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "把一個三角形畫成原圖的 3 倍放大圖，那麼這個放大圖的「周長」會變成原圖周長的 3 倍。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "3 倍放大圖的每一條對應邊長都變成原來的 3 倍，所以三條邊加起來的周長也會變成原圖周長的 3 倍。",
+          "rubric": []
+        },
+        {
+          "id": "math_w18_q3",
+          "number": 3,
+          "displayNumber": "3",
+          "sourceNumber": 3,
+          "sectionId": "w18_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "任何兩個大小不同的「正方形」，較大的正方形一定是較小的正方形的放大圖。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "正方形的四個角都是 90 度（對應角相等），而且四條邊都一樣長，所以大正方形的四條邊長一定是小正方形的相同倍數。",
+          "rubric": []
+        },
+        {
+          "id": "math_w18_q4",
+          "number": 4,
+          "displayNumber": "4",
+          "sourceNumber": 4,
+          "sectionId": "w18_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "把一個圓形的半徑縮小成原來的 1/2 倍（畫成原圖的 1/2 倍縮圖），那麼縮小後的圓面積也會變成原來的 1/2 倍。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "半徑變成原來的 1/2 倍，圓面積會變成原來的 1/2 × 1/2 ＝ 1/4 倍，而不是 1/2 倍。",
+          "rubric": []
+        },
+        {
+          "id": "math_w18_q5",
+          "number": 5,
+          "displayNumber": "5",
+          "sourceNumber": 5,
+          "sectionId": "w18_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": null,
+          "tag": "",
+          "prompt": "體育署規範的標準籃球場是一個長 28 公尺、寬 15 公尺的長方形。如果在紙上畫一個長 28 公分、寬 15 公分的縮小圖，那麼這個縮小圖的每個角仍然是 90 度直角。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "縮圖與原圖的對應角相等，角度大小不會因為圖形縮小而改變。（資料來源：教育部體育署籃球場地規範）",
+          "rubric": []
+        },
+        {
+          "id": "math_w18_q6",
+          "number": 6,
+          "displayNumber": "6",
+          "sourceNumber": 6,
+          "sectionId": "w18_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "美術課上，小安在方格紙上（每一小格邊長 1 公分）畫了一個直角三角形原圖，兩條直角邊分別是 3 公分和 4 公分。老師請大家選出這個三角形的「2 倍放大圖」（如下圖）。請問哪一個才是正確的 2 倍放大圖？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w18_fig1",
+              "caption": "第18週（進階） 第6題配圖",
+              "src": "assets/images/math/w18_adv_q6.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "甲"
+            },
+            {
+              "key": "B",
+              "text": "乙"
+            },
+            {
+              "key": "C",
+              "text": "丙"
+            },
+            {
+              "key": "D",
+              "text": "丁"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [
+            "原圖的兩條直角邊分別是 3 公分和 4 公分，2 倍放大圖的兩條直角邊都必須放大成 2 倍：3 × 2 ＝ 6 (公分)、4 × 2 ＝ 8 (公分)。只有甲圖符合條件。"
+          ],
+          "explanation": "原圖的兩條直角邊分別是 3 公分和 4 公分，2 倍放大圖的兩條直角邊都必須放大成 2 倍：3 × 2 ＝ 6 (公分)、4 × 2 ＝ 8 (公分)。只有甲圖符合條件。",
+          "rubric": []
+        },
+        {
+          "id": "math_w18_q7",
+          "number": 7,
+          "displayNumber": "7",
+          "sourceNumber": 7,
+          "sectionId": "w18_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "根據臺北市政府新聞稿資料，臺北大巨蛋主場館內部東西向長 230 公尺、南北向長 170 公尺。如果建築模型師想製作一座「1/1000 倍縮圖」的展示模型，請問模型內部的東西向長度與南北向長度各是多少公分？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "東西向 2.3 公分、南北向 1.7 公分"
+            },
+            {
+              "key": "B",
+              "text": "東西向 23 公分、南北向 17 公分"
+            },
+            {
+              "key": "C",
+              "text": "東西向 230 公分、南北向 170 公分"
+            },
+            {
+              "key": "D",
+              "text": "東西向 46 公分、南北向 34 公分"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [
+            "230 公尺 ＝ 23,000 公分，23,000 ÷ 1,000 ＝ 23 (公分)。",
+            "170 公尺 ＝ 17,000 公分，17,000 ÷ 1,000 ＝ 17 (公分)。（資料來源：臺北市政府臺北大巨蛋新聞稿）"
+          ],
+          "explanation": "230 公尺 ＝ 23,000 公分，23,000 ÷ 1,000 ＝ 23 (公分)。\n170 公尺 ＝ 17,000 公分，17,000 ÷ 1,000 ＝ 17 (公分)。（資料來源：臺北市政府臺北大巨蛋新聞稿）",
+          "rubric": []
+        },
+        {
+          "id": "math_w18_q8",
+          "number": 8,
+          "displayNumber": "8",
+          "sourceNumber": 8,
+          "sectionId": "w18_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "如下圖所示，平行四邊形 PQRS 是平行四邊形 ABCD 的「3 倍放大圖」。已知角 A ＝ 65 度、邊 AB ＝ 4 公分、邊 BC ＝ 5 公分，請問「角 Q」是多少度？「邊 QR」是多少公分？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w18_fig2",
+              "caption": "第18週（進階） 第8題配圖",
+              "src": "assets/images/math/w18_adv_q8.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [
+            {
+              "key": "A",
+              "text": "角 Q ＝ 65 度，邊 QR ＝ 15 公分"
+            },
+            {
+              "key": "B",
+              "text": "角 Q ＝ 115 度，邊 QR ＝ 5 公分"
+            },
+            {
+              "key": "C",
+              "text": "角 Q ＝ 115 度，邊 QR ＝ 15 公分"
+            },
+            {
+              "key": "D",
+              "text": "角 Q ＝ 195 度，邊 QR ＝ 12 公分"
+            }
+          ],
+          "answer": "C",
+          "answerText": "",
+          "steps": [
+            "在平行四邊形 ABCD 中，角 B 和角 A 是相鄰的兩個角，合起來是 180 度，所以角 B ＝ 180 － 65 ＝ 115 (度)。",
+            "放大圖的對應角相等，所以角 Q ＝ 角 B ＝ 115 度；對應邊長為 3 倍，所以邊 QR ＝ 邊 BC × 3 ＝ 5 × 3 ＝ 15 (公分)。"
+          ],
+          "explanation": "在平行四邊形 ABCD 中，角 B 和角 A 是相鄰的兩個角，合起來是 180 度，所以角 B ＝ 180 － 65 ＝ 115 (度)。\n放大圖的對應角相等，所以角 Q ＝ 角 B ＝ 115 度；對應邊長為 3 倍，所以邊 QR ＝ 邊 BC × 3 ＝ 5 × 3 ＝ 15 (公分)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w18_q9",
+          "number": 9,
+          "displayNumber": "9",
+          "sourceNumber": 9,
+          "sectionId": "w18_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "小華把一張長方形圖卡影印放大，結果影印出來的新長方形「面積」是原本長方形面積的 16 倍。請問這張新長方形是原圖的幾倍放大圖？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "2 倍放大圖"
+            },
+            {
+              "key": "B",
+              "text": "4 倍放大圖"
+            },
+            {
+              "key": "C",
+              "text": "8 倍放大圖"
+            },
+            {
+              "key": "D",
+              "text": "16 倍放大圖"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [
+            "圖形邊長放大為原來的 N 倍時，面積會變成原來的 N × N 倍。因為 4 × 4 ＝ 16，所以是 4 倍放大圖。"
+          ],
+          "explanation": "圖形邊長放大為原來的 N 倍時，面積會變成原來的 N × N 倍。因為 4 × 4 ＝ 16，所以是 4 倍放大圖。",
+          "rubric": []
+        },
+        {
+          "id": "math_w18_q10",
+          "number": 10,
+          "displayNumber": "10",
+          "sourceNumber": 10,
+          "sectionId": "w18_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": null,
+          "tag": "",
+          "prompt": "配合 2026 台北 101 跨年活動，宣傳小組設計了一張長 90 公分、寬 60 公分的大型長方形海報。如果把這張海報等比例縮小成「1/3 倍縮圖」印成宣傳卡片，請問一張卡片的面積比原來海報的面積少了多少平方公分？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "600 平方公分"
+            },
+            {
+              "key": "B",
+              "text": "1,800 平方公分"
+            },
+            {
+              "key": "C",
+              "text": "3,600 平方公分"
+            },
+            {
+              "key": "D",
+              "text": "4,800 平方公分"
+            }
+          ],
+          "answer": "D",
+          "answerText": "",
+          "steps": [
+            "原來海報面積 ＝ 90 × 60 ＝ 5,400 (平方公分)。",
+            "1/3 倍縮圖卡片的長 ＝ 90 ÷ 3 ＝ 30 (公分)、寬 ＝ 60 ÷ 3 ＝ 20 (公分)，面積 ＝ 30 × 20 ＝ 600 (平方公分)。",
+            "相差 ＝ 5,400 － 600 ＝ 4,800 (平方公分)。（資料來源：中央廣播電臺報導）"
+          ],
+          "explanation": "原來海報面積 ＝ 90 × 60 ＝ 5,400 (平方公分)。\n1/3 倍縮圖卡片的長 ＝ 90 ÷ 3 ＝ 30 (公分)、寬 ＝ 60 ÷ 3 ＝ 20 (公分)，面積 ＝ 30 × 20 ＝ 600 (平方公分)。\n相差 ＝ 5,400 － 600 ＝ 4,800 (平方公分)。（資料來源：中央廣播電臺報導）",
+          "rubric": []
+        },
+        {
+          "id": "math_w18_q11",
+          "number": 11,
+          "displayNumber": "11",
+          "sourceNumber": 11,
+          "sectionId": "w18_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "根據教育部體育署場地規範，國際標準籃球場是一個長 28 公尺、寬 15 公尺的長方形。小傑在筆記本上畫出這個籃球場的「1/200 倍縮圖」（如下圖示意圖）：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "請問畫在筆記本上的縮小圖，長和寬各是多少公分？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "這個縮小圖的「周長」是多少公分？「面積」是多少平方公分？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w18_fig3",
+              "caption": "第18週（進階） 第11題配圖",
+              "src": "assets/images/math/w18_adv_q11.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 長 14 公分、寬 7.5 公分\n(2) 周長 43 公分；面積 105 平方公分",
+          "steps": [
+            "28 公尺 ＝ 2,800 公分，2,800 ÷ 200 ＝ 14 (公分)；15 公尺 ＝ 1,500 公分，1,500 ÷ 200 ＝ 7.5 (公分)。",
+            "縮圖周長 ＝ (14 ＋ 7.5) × 2 ＝ 43 (公分)；縮圖面積 ＝ 14 × 7.5 ＝ 105 (平方公分)。（資料來源：教育部體育署籃球場地規範）"
+          ],
+          "explanation": "28 公尺 ＝ 2,800 公分，2,800 ÷ 200 ＝ 14 (公分)；15 公尺 ＝ 1,500 公分，1,500 ÷ 200 ＝ 7.5 (公分)。\n縮圖周長 ＝ (14 ＋ 7.5) × 2 ＝ 43 (公分)；縮圖面積 ＝ 14 × 7.5 ＝ 105 (平方公分)。（資料來源：教育部體育署籃球場地規範）",
+          "rubric": []
+        },
+        {
+          "id": "math_w18_q12",
+          "number": 12,
+          "displayNumber": "12",
+          "sourceNumber": 12,
+          "sectionId": "w18_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "下圖方格紙中（每一小格邊長 1 公分），畫有一個由「長方形」與「三角形」組成的鋪色箭頭圖形（原圖）。小凱想在旁邊畫出這個圖形的「2 倍放大圖」：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "請分別算出原圖「長方形部分」和「三角形部分」的面積各是多少平方公分？原圖總面積是多少平方公分？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "如果畫出這個圖形的 2 倍放大圖，放大後的總面積是多少平方公分？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w18_fig4",
+              "caption": "第18週（進階） 第12題配圖",
+              "src": "assets/images/math/w18_adv_q12.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 長方形部分 6 平方公分；三角形部分 4 平方公分；原圖總面積 10 平方公分\n(2) 40 平方公分",
+          "steps": [
+            "原圖長方形面積 ＝ 3 × 2 ＝ 6 (平方公分)；三角形面積 ＝ 4 × 2 ÷ 2 ＝ 4 (平方公分)；總面積 ＝ 6 ＋ 4 ＝ 10 (平方公分)。",
+            "2 倍放大圖的面積會變成原圖的 2 × 2 ＝ 4 倍，所以總面積 ＝ 10 × 4 ＝ 40 (平方公分)。"
+          ],
+          "explanation": "原圖長方形面積 ＝ 3 × 2 ＝ 6 (平方公分)；三角形面積 ＝ 4 × 2 ÷ 2 ＝ 4 (平方公分)；總面積 ＝ 6 ＋ 4 ＝ 10 (平方公分)。\n2 倍放大圖的面積會變成原圖的 2 × 2 ＝ 4 倍，所以總面積 ＝ 10 × 4 ＝ 40 (平方公分)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w18_q13",
+          "number": 13,
+          "displayNumber": "13",
+          "sourceNumber": 13,
+          "sectionId": "w18_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "國際標準 11 人制足球場長 105 公尺、寬 68 公尺。學校想在文化走廊牆上佈置一張足球場的「1/500 倍縮圖」介紹海報：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "這張海報上畫出的足球場，長和寬各是多少公分？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "真實足球場的面積是多少平方公尺？這張海報上足球場的面積是多少平方公分？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 長 21 公分、寬 13.6 公分\n(2) 真實足球場面積 7,140 平方公尺；海報上面積 285.6 平方公分",
+          "steps": [
+            "105 公尺 ＝ 10,500 公分，10,500 ÷ 500 ＝ 21 (公分)；68 公尺 ＝ 6,800 公分，6,800 ÷ 500 ＝ 13.6 (公分)。",
+            "真實面積 ＝ 105 × 68 ＝ 7,140 (平方公尺)；海報上面積 ＝ 21 × 13.6 ＝ 285.6 (平方公分)。（資料來源：恆遠數位科技整理）"
+          ],
+          "explanation": "105 公尺 ＝ 10,500 公分，10,500 ÷ 500 ＝ 21 (公分)；68 公尺 ＝ 6,800 公分，6,800 ÷ 500 ＝ 13.6 (公分)。\n真實面積 ＝ 105 × 68 ＝ 7,140 (平方公尺)；海報上面積 ＝ 21 × 13.6 ＝ 285.6 (平方公分)。（資料來源：恆遠數位科技整理）",
+          "rubric": []
+        },
+        {
+          "id": "math_w18_q14",
+          "number": 14,
+          "displayNumber": "14",
+          "sourceNumber": 14,
+          "sectionId": "w18_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "公園裡有一個半徑 5 公尺的圓形草地花圃（本題圓周率用 3.14 計算）。社區後來規劃把這個圓形花圃擴大成原來的「2 倍放大圖」（如下圖示意圖）：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "原來的圓形花圃和擴大後的圓形花圃，周長各是多少公尺？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "擴大後的圓形花圃面積，比原來的花圃面積多了多少平方公尺？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w18_fig5",
+              "caption": "第18週（進階） 第14題配圖",
+              "src": "assets/images/math/w18_adv_q14.png",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 原來周長 31.4 公尺；擴大後周長 62.8 公尺\n(2) 多了 235.5 平方公尺",
+          "steps": [
+            "原來圓周長 ＝ 5 × 2 × 3.14 ＝ 31.4 (公尺)；擴大後半徑 ＝ 5 × 2 ＝ 10 (公尺)，擴大後圓周長 ＝ 10 × 2 × 3.14 ＝ 62.8 (公尺)。",
+            "原來圓面積 ＝ 5 × 5 × 3.14 ＝ 78.5 (平方公尺)；擴大後圓面積 ＝ 10 × 10 × 3.14 ＝ 314 (平方公尺)。",
+            "多了 314 － 78.5 ＝ 235.5 (平方公尺)。"
+          ],
+          "explanation": "原來圓周長 ＝ 5 × 2 × 3.14 ＝ 31.4 (公尺)；擴大後半徑 ＝ 5 × 2 ＝ 10 (公尺)，擴大後圓周長 ＝ 10 × 2 × 3.14 ＝ 62.8 (公尺)。\n原來圓面積 ＝ 5 × 5 × 3.14 ＝ 78.5 (平方公尺)；擴大後圓面積 ＝ 10 × 10 × 3.14 ＝ 314 (平方公尺)。\n多了 314 － 78.5 ＝ 235.5 (平方公尺)。",
+          "rubric": []
+        },
+        {
+          "id": "math_w18_q15",
+          "number": 15,
+          "displayNumber": "15",
+          "sourceNumber": 15,
+          "sectionId": "w18_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": null,
+          "tag": "",
+          "prompt": "把一個邊長 6 公分的正方形甲，先畫成「1/2 倍縮圖」得到正方形乙，再把正方形乙畫成「3 倍放大圖」得到正方形丙：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "請分別算出正方形乙和正方形丙的邊長各是多少公分？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "正方形丙是原來正方形甲的幾倍放大圖？（用分數表示）",
+              "points": null
+            },
+            {
+              "label": "(3)",
+              "text": "接第(1)題，正方形丙的面積是多少平方公分？正方形丙的面積是原來正方形甲面積的幾分之幾？",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "(1) 乙邊長 3 公分；丙邊長 9 公分\n(2) 3/2 倍放大圖（也可以說是 1 又 1/2 倍）\n(3) 丙面積 81 平方公分；是甲面積的 9/4 倍",
+          "steps": [
+            "乙邊長 ＝ 6 × 1/2 ＝ 3 (公分)；丙邊長 ＝ 3 × 3 ＝ 9 (公分)。",
+            "丙邊長 ÷ 甲邊長 ＝ 9 ÷ 6 ＝ 9/6 ＝ 3/2 (倍放大圖)。",
+            "甲面積 ＝ 6 × 6 ＝ 36 (平方公分)；丙面積 ＝ 9 × 9 ＝ 81 (平方公分)；面積比 ＝ 81 ÷ 36 ＝ 81/36 ＝ 9/4 (倍)。"
+          ],
+          "explanation": "乙邊長 ＝ 6 × 1/2 ＝ 3 (公分)；丙邊長 ＝ 3 × 3 ＝ 9 (公分)。\n丙邊長 ÷ 甲邊長 ＝ 9 ÷ 6 ＝ 9/6 ＝ 3/2 (倍放大圖)。\n甲面積 ＝ 6 × 6 ＝ 36 (平方公分)；丙面積 ＝ 9 × 9 ＝ 81 (平方公分)；面積比 ＝ 81 ÷ 36 ＝ 81/36 ＝ 9/4 (倍)。",
           "rubric": []
         }
       ]

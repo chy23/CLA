@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:57:38+08:00",
+  "generatedAt": "2026-12-28T09:00:06+08:00",
   "subjects": {
     "chinese": {
       "subject": "chinese",
@@ -13,7 +13,7 @@
         "115學年-1每週時事國語試題_第17週.docx",
         "115學年-1每週時事國語試題_第18週.docx"
       ],
-      "updatedAt": "2026-12-28T08:57:37+08:00",
+      "updatedAt": "2026-12-28T09:00:05+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -85,15 +85,16 @@
       "subject": "math",
       "label": "數學",
       "title": "115學年-1每週時事數學試題",
-      "totalWeeks": 7,
-      "totalSets": 7,
-      "totalQuestions": 133,
+      "totalWeeks": 8,
+      "totalSets": 8,
+      "totalQuestions": 148,
       "sourceFiles": [
         "115學年-1每週時事數學試題.pdf",
         "115學年-1每週時事數學試題_第16週.docx",
-        "115學年-1每週時事數學試題_第17週.docx"
+        "115學年-1每週時事數學試題_第17週.docx",
+        "115學年-1每週時事數學試題_第18週.docx"
       ],
-      "updatedAt": "2026-12-28T08:57:38+08:00",
+      "updatedAt": "2026-12-28T09:00:06+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -150,6 +151,14 @@
           "title": "速率單位換算與進階應用（12/21～12/25）",
           "schedule": "第八單元「認識速率」活動三：速率單位的換算",
           "questionCount": 19
+        },
+        {
+          "weekNumber": 18,
+          "weekKey": "18",
+          "weekLabel": "第 18 週",
+          "title": "放大圖、縮圖與面積變化（12/28～01/01）",
+          "schedule": "第九單元「放大圖、縮圖與比例尺」活動一：放大圖和縮圖、活動二：繪製放大圖和縮圖",
+          "questionCount": 15
         }
       ]
     },
@@ -164,7 +173,7 @@
         "115學年-1每週時事社會試題.docx",
         "115學年-1每週時事社會試題_第18週.docx"
       ],
-      "updatedAt": "2026-12-28T08:57:38+08:00",
+      "updatedAt": "2026-12-28T09:00:06+08:00",
       "weeks": [
         {
           "weekNumber": 11,
