@@ -204,9 +204,9 @@
 
 .podium-grid.is-split {
   width: 100%;
-  max-width: 94vw;
+  max-width: 96vw;
   margin: 0 auto;
-  grid-template-columns: minmax(320px, 32%) minmax(0, 68%);
+  grid-template-columns: minmax(380px, 42%) minmax(0, 58%);
 }
 
 .paper-card {
@@ -222,12 +222,22 @@
 .context-panel {
   position: sticky;
   top: calc(var(--nav-height) + 10px);
-  max-height: calc(100vh - var(--nav-height) - 22px);
+  max-height: calc(100vh - var(--nav-height) - 18px);
   overflow-y: auto;
+  scrollbar-gutter: stable;
   background: var(--paper-sheet);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-sheet);
-  padding: 18px 20px;
+  padding: 16px 20px;
+}
+
+.context-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
 }
 
 .context-badge {
@@ -237,20 +247,41 @@
   border-radius: var(--radius-pill);
   background: var(--subject-accent-soft);
   color: var(--subject-accent);
-  font-size: 12px;
+  font-size: 12.5px;
   font-weight: 700;
-  margin-bottom: 10px;
+}
+
+.context-expand-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--rule-hairline);
+  background: var(--paper-canvas);
+  color: var(--ink-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 120ms var(--ease-out), color 120ms var(--ease-out), border-color 120ms var(--ease-out);
+}
+
+.context-expand-btn:hover {
+  background: var(--subject-accent-soft);
+  border-color: var(--subject-accent);
+  color: var(--subject-accent);
 }
 
 .context-intro {
-  font-size: calc(24px * var(--stage-scale));
+  font-size: calc(15.5px * var(--stage-scale));
   color: var(--ink-secondary);
-  margin-bottom: 14px;
-  line-height: 1.75;
+  margin-bottom: 10px;
+  line-height: 1.58;
 }
 
 .excerpt-box {
-  padding: 18px 20px;
+  padding: 12px 16px;
   border-radius: var(--radius-md);
   background: var(--paper-canvas);
   border-left: 3px solid var(--subject-accent);
@@ -258,17 +289,60 @@
 
 .excerpt-title {
   font-family: var(--font-serif);
-  font-size: calc(25.6px * var(--stage-scale));
+  font-size: calc(16.5px * var(--stage-scale));
   font-weight: 700;
   color: var(--ink-primary);
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .excerpt-body {
-  font-size: calc(26.4px * var(--stage-scale));
-  line-height: 1.85;
+  font-size: calc(17px * var(--stage-scale));
+  line-height: 1.68;
   color: var(--ink-primary);
   white-space: pre-line;
+}
+
+/* 參考資料全幅放大閱讀視窗 */
+.context-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: rgba(15, 23, 42, 0.56);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.context-modal-card {
+  width: min(92vw, 1020px);
+  max-height: 88vh;
+  overflow-y: auto;
+  background: var(--paper-sheet);
+  border-radius: var(--radius-xl);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.28);
+  padding: 24px 32px;
+}
+
+.context-modal-card .context-intro {
+  font-size: calc(19px * var(--stage-scale));
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+.context-modal-card .excerpt-box {
+  padding: 18px 22px;
+}
+
+.context-modal-card .excerpt-title {
+  font-size: calc(20px * var(--stage-scale));
+  margin-bottom: 8px;
+}
+
+.context-modal-card .excerpt-body {
+  font-size: calc(21px * var(--stage-scale));
+  line-height: 1.8;
 }
 
 /* --------------------------------------------------------------------------

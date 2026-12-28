@@ -335,33 +335,41 @@
 
     // 左欄：情境文章 / 配圖板
     let leftHtml = "";
+    let leftContentHtml = "";
     if (hasLeftPanel) {
-      let inner = "";
+      const badgeTitle = ctxObj
+        ? ctxObj.title.replace(/^[【]|[】]$/g, "")
+        : "附圖與資料判讀";
+      let bodyParts = "";
       if (ctxObj) {
-        inner += '<div class="context-badge">' + fmt.escapeHtml(ctxObj.title.replace(/^[【]|[】]$/g, "")) + "</div>";
         if (ctxObj.intro) {
-          inner += '<div class="context-intro">' + fmt.renderRichText(ctxObj.intro) + "</div>";
+          bodyParts += '<div class="context-intro">' + fmt.renderRichText(ctxObj.intro) + "</div>";
         }
         if (ctxObj.excerptTitle || ctxObj.excerpt) {
-          inner +=
+          bodyParts +=
             '<div class="excerpt-box">' +
             (ctxObj.excerptTitle ? '<div class="excerpt-title">' + fmt.escapeHtml(ctxObj.excerptTitle) + "</div>" : "") +
             (ctxObj.excerpt ? '<div class="excerpt-body">' + fmt.renderRichText(ctxObj.excerpt) + "</div>" : "") +
             "</div>";
         }
         ctxFigs.forEach((f) => {
-          inner += renderFigureHtml(f);
+          bodyParts += renderFigureHtml(f);
         });
       }
       if (qFigs.length > 0) {
-        if (!ctxObj) {
-          inner += '<div class="context-badge">附圖與資料判讀</div>';
-        }
         qFigs.forEach((f) => {
-          inner += renderFigureHtml(f);
+          bodyParts += renderFigureHtml(f);
         });
       }
-      leftHtml = '<aside class="context-panel" aria-label="題組情境與配圖">' + inner + "</aside>";
+      leftContentHtml = bodyParts;
+      leftHtml =
+        '<aside class="context-panel" aria-label="題組情境與配圖">' +
+        '  <div class="context-panel-header">' +
+        '    <div class="context-badge">' + fmt.escapeHtml(badgeTitle) + "</div>" +
+        '    <button type="button" class="context-expand-btn" id="btnExpandContext" title="全幅放大閱讀參考資料">⤢ 放大閱讀</button>' +
+        "  </div>" +
+        bodyParts +
+        "</aside>";
     }
 
     // 右欄（或置中單欄）：題幹、互動選項、答案簾
@@ -590,6 +598,41 @@
       "</div>";
 
     // 綁定互動事件
+    const expandCtxBtn = document.getElementById("btnExpandContext");
+    if (expandCtxBtn && leftContentHtml) {
+      expandCtxBtn.addEventListener("click", () => {
+        const badgeTitle = ctxObj
+          ? ctxObj.title.replace(/^[【]|[】]$/g, "")
+          : "附圖與資料判讀";
+        const overlay = document.createElement("div");
+        overlay.className = "context-modal-overlay";
+        overlay.setAttribute("role", "dialog");
+        overlay.setAttribute("aria-modal", "true");
+        overlay.innerHTML =
+          '<div class="context-modal-card">' +
+          '  <div class="context-panel-header">' +
+          '    <div class="context-badge">' + fmt.escapeHtml(badgeTitle) + "</div>" +
+          '    <button type="button" class="context-expand-btn" data-close-ctx-modal>✕ 關閉</button>' +
+          "  </div>" +
+          leftContentHtml +
+          "</div>";
+        const closeModal = () => {
+          document.removeEventListener("keydown", onEsc);
+          overlay.remove();
+        };
+        const onEsc = (ev) => {
+          if (ev.key === "Escape") closeModal();
+        };
+        overlay.addEventListener("click", (ev) => {
+          if (ev.target === overlay || ev.target.closest("[data-close-ctx-modal]")) {
+            closeModal();
+          }
+        });
+        document.addEventListener("keydown", onEsc);
+        document.body.appendChild(overlay);
+      });
+    }
+
     container.querySelectorAll("[data-select-opt]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const key = btn.getAttribute("data-select-opt");
