@@ -1407,7 +1407,7 @@ def extract_pdf_stream(pdf_path: Path, subject: str) -> List[Dict[str, Any]]:
                 )
             elif b.get("type") == 0:
                 for line in b.get("lines", []):
-                    txt = "".join(span.get("text", "") for span in line.get("spans", [])).strip()
+                    txt = "".join(span.get("text", "") for span in line.get("spans", [])).replace("\u200b", "").replace("\ufeff", "").strip()
                     if not txt:
                         continue
                     raw_entries.append(
@@ -1443,6 +1443,9 @@ def extract_pdf_stream(pdf_path: Path, subject: str) -> List[Dict[str, Any]]:
             merged.append(ent)
             continue
         if re.match(r"^題目\s*\d+\s*[：:]", prev_txt):
+            merged.append(ent)
+            continue
+        if re.match(r"^\d+\.\s+[^\n]{2,50}[（(]\d+\s*分[）)]\s*$", prev_txt):
             merged.append(ent)
             continue
         if re.match(r"^\d+\.\s+[^\n]{2,50}[（(]\d+\s*分[）)]\s*$", prev_txt):
