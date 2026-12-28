@@ -101,11 +101,61 @@ window.CLAFormat = (function () {
       return "\u0000MATH" + idx + "\u0000";
     });
 
-    // 3. 安全跳脫 HTML，轉直式分數、**粗體** 與換行
+    // 3. 安全跳脫 HTML，轉直式分數、**粗體**、Markdown 表格與換行
     let safe = escapeHtml(text);
     safe = formatInlineFractions(safe);
     safe = safe.replace(/\*\*([^*]+?)\*\*/g, "<strong>$1</strong>");
-    safe = safe.replace(/\n/g, "<br>");
+
+    // 3b. 將連續的 Markdown 表格列（| ... |）轉為結構化 HTML 表格
+    if (safe.indexOf("\n|") !== -1 || safe.indexOf("| ") === 0) {
+      const lines = safe.split("\n");
+      const out = [];
+      let i = 0;
+      const isPipeRow = function (ln) {
+        const t = ln.trim();
+        return t.length >= 3 && t.charAt(0) === "|" && t.charAt(t.length - 1) === "|";
+      };
+      const isSepRow = function (ln) {
+        return /^\|\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)+\|$/.test(ln.trim());
+      };
+      const splitCells = function (ln) {
+        return ln.trim().slice(1, -1).split("|").map(function (c) { return c.trim(); });
+      };
+      while (i < lines.length) {
+        if (i + 1 < lines.length && isPipeRow(lines[i]) && isSepRow(lines[i + 1])) {
+          const headers = splitCells(lines[i]);
+          const bodyRows = [];
+          i += 2;
+          while (i < lines.length && isPipeRow(lines[i])) {
+            bodyRows.push(splitCells(lines[i]));
+            i += 1;
+          }
+          let tbl = '<div class="inline-table-wrap"><table class="inline-data-table"><thead><tr>';
+          headers.forEach(function (h) { tbl += "<th>" + h + "</th>"; });
+          tbl += "</tr></thead><tbody>";
+          bodyRows.forEach(function (r) {
+            tbl += "<tr>";
+            r.forEach(function (c) { tbl += "<td>" + c + "</td>"; });
+            tbl += "</tr>";
+          });
+          tbl += "</tbody></table></div>";
+          out.push(tbl);
+        } else {
+          out.push(lines[i]);
+          i += 1;
+        }
+      }
+      safe = out.reduce(function (acc, cur, idx) {
+        if (idx === 0) return cur;
+        const prev = out[idx - 1];
+        if (prev.indexOf('<div class="inline-table-wrap">') === 0 || cur.indexOf('<div class="inline-table-wrap">') === 0) {
+          return acc + cur;
+        }
+        return acc + "<br>" + cur;
+      }, "");
+    } else {
+      safe = safe.replace(/\n/g, "<br>");
+    }
 
     // 4. 還原公式節點
     safe = safe.replace(/\u0000MATH(\d+)\u0000/g, function (_, idxStr) {

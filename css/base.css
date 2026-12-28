@@ -903,6 +903,34 @@ body.is-drawing .draw-canvas {
   display: none;
 }
 
+/* 題幹內嵌數據簡表 */
+.inline-table-wrap {
+  margin: 0.7em 0;
+  overflow-x: auto;
+}
+.inline-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9em;
+  line-height: 1.5;
+  background: var(--surface, #FFFFFF);
+}
+.inline-data-table th,
+.inline-data-table td {
+  border: 1px solid var(--border-strong, #CBD5E1);
+  padding: 0.45em 0.75em;
+  text-align: left;
+  vertical-align: middle;
+}
+.inline-data-table thead th {
+  background: var(--surface-subtle, #F1F5F9);
+  font-weight: 700;
+  color: var(--ink-strong, #0F172A);
+}
+.inline-data-table tbody tr:nth-child(even) td {
+  background: rgba(15, 23, 42, 0.02);
+}
+
 @media (max-width: 820px) {
   .podium-header-inner {
     padding: 8px 14px;

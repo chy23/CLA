@@ -5,9 +5,10 @@
   "subtitle": "",
   "sourceFiles": [
     "115學年-1每週時事國語試題.docx",
-    "115學年-1每週時事國語試題_第17週.docx"
+    "115學年-1每週時事國語試題_第17週.docx",
+    "115學年-1每週時事國語試題_第18週.docx"
   ],
-  "updatedAt": "2026-12-22T17:19:14+08:00",
+  "updatedAt": "2026-12-28T08:57:37+08:00",
   "metaNotes": [],
   "weeks": [
     {
@@ -4771,6 +4772,678 @@
             {
               "score": "4分",
               "text": "（2）人類確認與字數：提出具體人工查證／修正步驟，字數落在 70～100 字"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 18,
+      "weekKey": "18",
+      "weekLabel": "第 18 週",
+      "title": "期末總複習（第四單元：〈過故人莊〉〈走一段海岸〉〈存根〉）× 惜食減碳時事",
+      "schedule": "翰林版六年級上學期第十一冊（第四單元總複習：第十課〈過故人莊〉、第十一課〈走一段海岸〉、第十二課〈存根〉、統整活動四）",
+      "goals": "環境部推「惜食」指引分 5 階段促廚餘減量，2027 年起全面禁止廚餘養豬（中央通訊社，2026/12/27）",
+      "sections": [
+        {
+          "id": "w18_sec1",
+          "label": "壹",
+          "title": "是非題",
+          "scoreInfo": "每題 4 分，共 20 分",
+          "defaultType": "true_false"
+        },
+        {
+          "id": "w18_sec2",
+          "label": "貳",
+          "title": "單選題",
+          "scoreInfo": "每題 5 分，共 50 分",
+          "defaultType": "choice"
+        },
+        {
+          "id": "w18_sec3",
+          "label": "參",
+          "title": "情境應用題",
+          "scoreInfo": "每題 15 分，共 30 分",
+          "defaultType": "applied"
+        }
+      ],
+      "contexts": [],
+      "questions": [
+        {
+          "id": "chinese_w18_q1",
+          "number": 1,
+          "displayNumber": "1",
+          "sourceNumber": 1,
+          "sectionId": "w18_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "孟浩然〈過故人莊〉是一首五言律詩，全詩描寫詩人受邀前往老友的田園村舍作客，氣氛樸實溫馨、充滿田園閒趣。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "〈過故人莊〉為五言律詩，共八句、每句五字，偶數句押韻且中間兩聯（頷聯、頸聯）對偶，抒發詩人對自然田園與老友真情的喜愛。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w18_q2",
+          "number": 2,
+          "displayNumber": "2",
+          "sourceNumber": 2,
+          "sectionId": "w18_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "統整活動四教導我們認識「律詩」的寫作特點，其中五言律詩的「首聯」和「尾聯」規定一定要使用嚴格的對偶句。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "律詩的對偶規定在中間兩聯（第 3、4 句頷聯與第 5、6 句頸聯），首聯與尾聯並不強制對偶。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w18_q3",
+          "number": 3,
+          "displayNumber": "3",
+          "sourceNumber": 3,
+          "sectionId": "w18_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "根據教育部《國語辭典簡編本》，「存根」是指單據所留下的副本或底稿，內容與原單據相同，用來留作日後查考。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "〈存根〉借由「票據存根」的日常物件，延伸探討生活中留下的印記、記憶與情感價值，本義即為「備查的副本底稿」。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w18_q4",
+          "number": 4,
+          "displayNumber": "4",
+          "sourceNumber": 4,
+          "sectionId": "w18_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "為了防堵非洲豬瘟疫情，台灣宣布自 2027 年元旦起全面禁止使用廚餘養豬；環境部因此同步發布「惜食指引」，希望從生產到家戶 5 階段減少食物浪費。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "○",
+          "answerText": "",
+          "steps": [],
+          "explanation": "依據 2026 年 12 月中央社報導，環境部訂定 2030 年食物浪費總量較 2020 年減少 10％，並串聯業者組成「美好食光聯盟」推動惜食。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w18_q5",
+          "number": 5,
+          "displayNumber": "5",
+          "sourceNumber": 5,
+          "sectionId": "w18_sec1",
+          "contextId": null,
+          "type": "true_false",
+          "points": 4,
+          "tag": "是非判斷",
+          "prompt": "在 2026 年 12 月環境部的廚餘政策說明中，將廚餘直接送進焚化爐焚燒被視為最理想、最適合長期使用的處理方式。",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "✕",
+          "answerText": "",
+          "steps": [],
+          "explanation": "焚化只是轉型期的「短期備援」。廚餘含水量與含鹽量高，直接焚燒不僅浪費有機資源，也會增加焚化設備負荷；長期應朝向源頭減量、堆肥、生質能發電與黑水虻等再利用方式發展。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w18_q6",
+          "number": 6,
+          "displayNumber": "6",
+          "sourceNumber": 6,
+          "sectionId": "w18_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "",
+          "prompt": "下列「　」中的字音，何者兩字讀音完全正確？（依據教育部《國語辭典簡編本》）",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "雞「黍」：ㄕㄨˇ ／ 「惜」食：ㄒㄧˊ"
+            },
+            {
+              "key": "B",
+              "text": "「軒」窗：ㄒㄩㄢ ／ 「貯」藏：ㄓㄨˋ"
+            },
+            {
+              "key": "C",
+              "text": "「還」鄉：ㄏㄞˊ ／ 「釀」造：ㄋㄧㄤˋ"
+            },
+            {
+              "key": "D",
+              "text": "「瀝」水：ㄌㄧㄝˋ ／ 「廚」餘：ㄔㄨˊ"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [],
+          "explanation": "逐字核對教育部《國語辭典簡編本》：\n「雞黍」：ㄐㄧ ㄕㄨˇ；「惜」：ㄒㄧˊ（常見誤讀為一聲 ㄒㄧ，簡編本審訂為二聲 ㄒㄧˊ）。兩字皆正確。\n(B) 錯誤：「貯藏」的「貯」讀作 ㄓㄨˇ（非四聲 ㄓㄨˋ）。\n(C) 錯誤：「還鄉」的「還」表示返回，讀作 ㄏㄨㄢˊ（非 ㄏㄞˊ）；「釀」讀作 ㄋㄧㄤˋ 正確。\n(D) 錯誤：「瀝水」的「瀝」讀作 ㄌㄧˋ（非 ㄌㄧㄝˋ）；「廚」讀作 ㄔㄨˊ 正確。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w18_q7",
+          "number": 7,
+          "displayNumber": "7",
+          "sourceNumber": 7,
+          "sectionId": "w18_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "",
+          "prompt": "「開軒面場圃，把酒話桑麻。」詩句中的「桑麻」用來泛指下列哪一類事物？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "農事與鄉村生活"
+            },
+            {
+              "key": "B",
+              "text": "古代朝廷的法律"
+            },
+            {
+              "key": "C",
+              "text": "商場上的買賣價格"
+            },
+            {
+              "key": "D",
+              "text": "海邊的魚群與貝殼"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [],
+          "explanation": "「桑」與「麻」是古代農村常見的經濟作物，詩中藉代指農事與日常田園閒話，營造出輕鬆親切的氛圍。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w18_q8",
+          "number": 8,
+          "displayNumber": "8",
+          "sourceNumber": 8,
+          "sectionId": "w18_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "",
+          "prompt": "「綠樹村邊合，青山郭外斜。」這兩句詩運用了哪一種寫作技巧，讓空間層次看起來由近到遠、井然有序？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "視覺遠近描寫與對偶"
+            },
+            {
+              "key": "B",
+              "text": "聽覺摹寫與設問"
+            },
+            {
+              "key": "C",
+              "text": "誇飾與頂真"
+            },
+            {
+              "key": "D",
+              "text": "反問與回文"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [],
+          "explanation": "「綠樹」對「青山」、「村邊」對「郭外」、「合」對「斜」，字數相等、詞性相當，屬對偶；同時由較近的「村邊綠樹」望向較遠的「郭外青山」，展現遠近景層次。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w18_q9",
+          "number": 9,
+          "displayNumber": "9",
+          "sourceNumber": 9,
+          "sectionId": "w18_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "",
+          "prompt": "2026 年 12 月 27 日新聞提到，量販業者與便利商店加入環境部「美好食光聯盟」，推出即期鮮食優惠與續食捐贈。這些做法最主要能達到什麼效果？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "在食物過期成為廚餘前先善加利用，落實源頭減量"
+            },
+            {
+              "key": "B",
+              "text": "鼓勵大家一次買越多越好，吃不完再丟掉"
+            },
+            {
+              "key": "C",
+              "text": "讓所有食品永遠不會腐壞"
+            },
+            {
+              "key": "D",
+              "text": "取代學校所有課程改教烹飪"
+            }
+          ],
+          "answer": "A",
+          "answerText": "",
+          "steps": [],
+          "explanation": "透過「即期優惠」與「續食捐贈」，能在食材還可安心食用時完成分配與消費，從消費與零售端減少食物浪費。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w18_q10",
+          "number": 10,
+          "displayNumber": "10",
+          "sourceNumber": 10,
+          "sectionId": "w18_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "",
+          "prompt": "把〈過故人莊〉「故人具雞黍，邀我至田家」簡樸待客的生活態度，對照現代台灣推動的「惜食運動」，下列哪一項說明最貼切？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "古代農村招待朋友一定會鋪張浪費"
+            },
+            {
+              "key": "B",
+              "text": "兩者都展現了珍惜自然物產、簡單真誠且不浪費的生活智慧"
+            },
+            {
+              "key": "C",
+              "text": "只有古人需要惜食，現代食物很多所以不必珍惜"
+            },
+            {
+              "key": "D",
+              "text": "招待客人只要買昂貴的進口包裝食品就好"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "〈過故人莊〉呈現的是就地取材、簡單真誠的鄉村飲食；現代惜食精神同樣提醒人們尊重食材來源、量入為出、減少浪費。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w18_q11",
+          "number": 11,
+          "displayNumber": "11",
+          "sourceNumber": 11,
+          "sectionId": "w18_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "文意理解",
+          "prompt": "〈過故人莊〉的尾聯寫道：「待到重陽日，還來就菊花。」這兩句詩表達了孟浩然怎樣的心情？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "他不滿意朋友的菜色，決定以後再也不來了"
+            },
+            {
+              "key": "B",
+              "text": "他對這次作客非常歡喜依戀，因此主動與老友約定秋天再來賞菊相聚"
+            },
+            {
+              "key": "C",
+              "text": "他急著在天黑前回家整理行李，沒有時間聊天"
+            },
+            {
+              "key": "D",
+              "text": "他害怕重陽節會下大雨，所以勸朋友不要種菊花"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "詩句寫出客人還未離開，就已迫不及待約好「重陽賞菊」的下一次拜訪，自然流露主客之間深厚的情誼。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w18_q12",
+          "number": 12,
+          "displayNumber": "12",
+          "sourceNumber": 12,
+          "sectionId": "w18_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "文意理解",
+          "prompt": "第四單元〈走一段海岸〉中，作者沿著海岸線行走與觀察，通常會透過哪些層面的變化來引導讀者思考人與土地的關係？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "只記錄手機遊戲的過關分數"
+            },
+            {
+              "key": "B",
+              "text": "描寫沿岸地景、自然生態與人為開發或廢棄物的對照，喚起守護海洋與土地的意識"
+            },
+            {
+              "key": "C",
+              "text": "只介紹海邊最貴的飯店房價"
+            },
+            {
+              "key": "D",
+              "text": "建議大家把垃圾埋進沙灘裡比較方便"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "自然觀察類散文常透過「實地踏查的感官細節」，將海岸之美與人類活動造成的改變並列，引導讀者反思環境永續與個人責任。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w18_q13",
+          "number": 13,
+          "displayNumber": "13",
+          "sourceNumber": 13,
+          "sectionId": "w18_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "文意理解",
+          "prompt": "第十二課〈存根〉以「留存下來的單據副本」作為切入點，文章深層想傳達的體悟通常最接近下列何者？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "只要把所有紙張都塞滿書包，考試就會得滿分"
+            },
+            {
+              "key": "B",
+              "text": "看似不起眼的生活存根，往往承載著曾經歷的時光、人情溫度與生命印記"
+            },
+            {
+              "key": "C",
+              "text": "所有的收據都沒有保存價值，收到後應該馬上撕掉"
+            },
+            {
+              "key": "D",
+              "text": "只有昂貴的精品發票才值得留作紀念"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "作者藉由具體的「存根」連結抽象的「記憶與情感」，讓讀者察覺日常生活中微小事物背後的珍貴意義。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w18_q14",
+          "number": 14,
+          "displayNumber": "14",
+          "sourceNumber": 14,
+          "sectionId": "w18_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "文意理解",
+          "prompt": "比較第四單元的三篇課文：〈過故人莊〉、〈走一段海岸〉與〈存根〉，它們在情感主題上有什麼共同的脈絡？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "都在教導學生如何快速賺大錢"
+            },
+            {
+              "key": "B",
+              "text": "都引導讀者放慢腳步、細心觀察周遭的人事物與自然環境，珍惜當下與過往的美好"
+            },
+            {
+              "key": "C",
+              "text": "都在描述古代戰爭的激烈場面"
+            },
+            {
+              "key": "D",
+              "text": "都在抱怨現代生活非常無聊"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "從田園友誼（〈過故人莊〉）、海岸守護（〈走一段海岸〉）到記憶留存（〈存根〉），第四單元的核心都在於「感受生活、珍惜關係與土地」。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w18_q15",
+          "number": 15,
+          "displayNumber": "15",
+          "sourceNumber": 15,
+          "sectionId": "w18_sec2",
+          "contextId": null,
+          "type": "choice",
+          "points": 5,
+          "tag": "文意理解",
+          "prompt": "在〈過故人莊〉中，詩人從「受邀前往」寫到「眼前景致」、「把酒閒談」，最後收束在「相約再訪」。這種寫作順序有什麼優點？",
+          "material": "",
+          "subQuestions": [],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [
+            {
+              "key": "A",
+              "text": "順序完全混亂，讓讀者看不懂發生什麼事"
+            },
+            {
+              "key": "B",
+              "text": "依時間與空間自然推進，讓讀者像親自跟著詩人拜訪老友一樣，有身歷其境之感"
+            },
+            {
+              "key": "C",
+              "text": "每一句都在重複同一個意思，沒有變化"
+            },
+            {
+              "key": "D",
+              "text": "省略了所有與風景有關的描寫，節省字數"
+            }
+          ],
+          "answer": "B",
+          "answerText": "",
+          "steps": [],
+          "explanation": "全詩結構井然：邀請赴約（起）→ 村外風景（承）→ 室內共餐（轉）→ 約定重訪（合），情感由淺入深、餘韻悠長。",
+          "rubric": []
+        },
+        {
+          "id": "chinese_w18_q16",
+          "number": 16,
+          "displayNumber": "16",
+          "sourceNumber": 16,
+          "sectionId": "w18_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": 15,
+          "tag": "",
+          "prompt": "請仔細觀察下方結合〈過故人莊〉與「惜食共餐」意境的情境插圖，並回答下列問題：",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "圖文對應觀察（7 分）：請從圖中找出兩項分別對應〈過故人莊〉「綠樹村邊合，青山郭外斜」與「開軒面場圃，把酒話桑麻」的視覺元素，並寫出桌上餐點如何體現「惜食不浪費」的特色。",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "情境寫作（8 分）：請以「坐在木桌旁的其中一位老友」為第一人稱，描寫你打開窗戶招待老友吃自家種的菜、聊生活的溫暖場景。要求：運用視覺與嗅覺（或味覺）摹寫，並加上一句體現「珍惜食物」的話語，字數 60～80 字。",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [
+            {
+              "id": "w18_fig1",
+              "caption": "圖 1：田園共餐與惜食意境插圖（純灰階考卷線稿風格，呼應〈過故人莊〉「開軒面場圃，把酒話桑麻」）",
+              "src": "assets/images/chinese/w18_fig1.jpg",
+              "driveUrl": "",
+              "sourceNote": ""
+            }
+          ],
+          "options": [],
+          "answer": "",
+          "answerText": "（1）參考答案：\n詩句對應：「綠樹村邊合，青山郭外斜」對應屋外的竹林樹木、圍籬與遠方綿延的小山丘；「開軒面場圃，把酒話桑麻」對應敞開的木格窗戶、窗外整齊的菜圃，以及兩位老人家在桌邊談笑喝茶用餐。\n惜食特色：桌上僅擺放兩盤份量適中的家常菜、一壺熱茶與個人碗筷，樸實剛剛好、沒有鋪張剩菜。\n（2）寫作範例（72 字）：我推開木窗，一陣帶著泥土與青草香的微風吹進屋裡。看著遠處層層青山，我和老友夾起桌上熱騰騰的家常青菜笑說：「自己種的菜，剛剛好煮一桌，一口都不浪費最甜！」",
+          "steps": [],
+          "explanation": "",
+          "rubric": [
+            {
+              "score": "4分",
+              "text": "（1）詩句與畫面對應：正確配對兩句詩詞與圖中具體景物（如窗戶、菜圃、青山、樹木）"
+            },
+            {
+              "score": "3分",
+              "text": "（1）惜食細節說明：能指出桌菜份量適中、樸實不浪費的觀察"
+            },
+            {
+              "score": "5分",
+              "text": "（2）感官摹寫與語氣：運用視覺＋嗅覺／味覺摹寫，且符合第一人稱溫暖語氣"
+            },
+            {
+              "score": "3分",
+              "text": "（2）惜食句意與字數：自然融入珍惜食物的對話，字數落在 60～80 字"
+            }
+          ]
+        },
+        {
+          "id": "chinese_w18_q17",
+          "number": 17,
+          "displayNumber": "17",
+          "sourceNumber": 17,
+          "sectionId": "w18_sec3",
+          "contextId": null,
+          "type": "applied",
+          "points": 15,
+          "tag": "時事跨領域素養題",
+          "prompt": "閱讀下方 2026 年 12 月新聞摘要與簡表，完成兩項任務：\n新聞摘要：為因應 2027 年元旦起全面禁止廚餘養豬，環境部發布「惜食指引」，從「生產、批發、零售、餐飲、家戶」5 階段推動廚餘減量，目標 2030 年食物浪費總量較 2020 年減少 10％。過渡期間部分縣市仍需仰賴焚化作為備援，長期則發展「堆肥、生質能發電、黑水虻」等再利用方式。\n| 廚餘去化方式 | 2026 年初規劃量能（噸/日） | 2028 年初目標量能（噸/日） |\n| --- | --- | --- |\n| 堆肥 | （主力技術持續擴增） | 1,377 |\n| 生質能（厭氧消化） | （約提升 1.7 倍） | 505 |\n| 黑水虻 | （約擴增 3 倍） | 237 |\n| 合計（不含焚化） | 約 1,100 | 2,119 |\n（資料來源：中央通訊社專題，2026/06/12）",
+          "material": "",
+          "subQuestions": [
+            {
+              "label": "(1)",
+              "text": "數據判讀（6 分）：根據上表，2028 年初台灣不含焚化的廚餘再利用目標總量約為多少公噸／日？其中佔比最高的是哪一種技術？",
+              "points": null
+            },
+            {
+              "label": "(2)",
+              "text": "校園行動提案（9 分）：請結合〈走一段海岸〉或〈過故人莊〉珍惜資源的精神，為班級「營養午餐」設計一項可立刻執行的惜食行動（例如：盛飯前先評估食量、建立瀝水與分類規則）。要求：寫出具體做法、理由，並使用「不僅……更……」句型，字數 60～90 字。",
+              "points": null
+            }
+          ],
+          "bulletPrompts": [],
+          "stances": [],
+          "stancePrompt": "",
+          "figures": [],
+          "options": [],
+          "answer": "",
+          "answerText": "（1）參考答案：2028 年初不含焚化的廚餘再利用目標總量約為 2,119 公噸／日；佔比最高的是 堆肥（每日 1,377 公噸，約占 65%）。\n（2）行動提案範例（78 字）：我們班可以在營養午餐實施「先盛七分滿、吃不夠再續添」的規則，並在餐後做好廚餘瀝水。這樣不僅能從家戶與校園源頭減少食物浪費，更能減輕後端垃圾與焚化爐的負擔！",
+          "steps": [],
+          "explanation": "",
+          "rubric": [
+            {
+              "score": "6分",
+              "text": "（1）數據判讀正確性：正確答出總量 2,119 公噸／日與佔比最高的「堆肥」"
+            },
+            {
+              "score": "4分",
+              "text": "（2）具體做法與合理性：提出適合六年級班級執行的營養午餐惜食做法"
+            },
+            {
+              "score": "5分",
+              "text": "（2）句型與字數：正確運用「不僅……更……」，說明減量理由，字數落在 60～90 字"
             }
           ]
         }

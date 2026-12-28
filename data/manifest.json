@@ -1,18 +1,19 @@
 {
-  "generatedAt": "2026-12-22T17:19:14+08:00",
+  "generatedAt": "2026-12-28T08:57:38+08:00",
   "subjects": {
     "chinese": {
       "subject": "chinese",
       "label": "國語",
       "title": "115學年-1每週時事國語試題",
-      "totalWeeks": 7,
-      "totalSets": 7,
-      "totalQuestions": 119,
+      "totalWeeks": 8,
+      "totalSets": 8,
+      "totalQuestions": 136,
       "sourceFiles": [
         "115學年-1每週時事國語試題.docx",
-        "115學年-1每週時事國語試題_第17週.docx"
+        "115學年-1每週時事國語試題_第17週.docx",
+        "115學年-1每週時事國語試題_第18週.docx"
       ],
-      "updatedAt": "2026-12-22T17:19:14+08:00",
+      "updatedAt": "2026-12-28T08:57:37+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -69,6 +70,14 @@
           "title": "統整活動四・閱讀樂園二〈煮酒論英雄〉",
           "schedule": "翰林版六年級上學期第十一冊（統整活動四・閱讀樂園二〈煮酒論英雄〉，節選自《三國演義》第二十一回）",
           "questionCount": 17
+        },
+        {
+          "weekNumber": 18,
+          "weekKey": "18",
+          "weekLabel": "第 18 週",
+          "title": "期末總複習（第四單元：〈過故人莊〉〈走一段海岸〉〈存根〉）× 惜食減碳時事",
+          "schedule": "翰林版六年級上學期第十一冊（第四單元總複習：第十課〈過故人莊〉、第十一課〈走一段海岸〉、第十二課〈存根〉、統整活動四）",
+          "questionCount": 17
         }
       ]
     },
@@ -84,7 +93,7 @@
         "115學年-1每週時事數學試題_第16週.docx",
         "115學年-1每週時事數學試題_第17週.docx"
       ],
-      "updatedAt": "2026-12-22T17:19:14+08:00",
+      "updatedAt": "2026-12-28T08:57:38+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -148,13 +157,14 @@
       "subject": "social",
       "label": "社會",
       "title": "115學年-1每週時事社會試題",
-      "totalWeeks": 7,
-      "totalSets": 7,
-      "totalQuestions": 95,
+      "totalWeeks": 8,
+      "totalSets": 8,
+      "totalQuestions": 110,
       "sourceFiles": [
-        "115學年-1每週時事社會試題.docx"
+        "115學年-1每週時事社會試題.docx",
+        "115學年-1每週時事社會試題_第18週.docx"
       ],
-      "updatedAt": "2026-12-22T17:19:14+08:00",
+      "updatedAt": "2026-12-28T08:57:38+08:00",
       "weeks": [
         {
           "weekNumber": 11,
@@ -210,6 +220,14 @@
           "weekLabel": "第 17 週",
           "title": "與世界做朋友（國際參與、經貿組織與人道救援）",
           "schedule": "第四單元 臺灣進行式 — 第 3 課 與世界做朋友（【活動 1】我國的國際困境與突破、【活動 2】參與國際經貿交流與挑戰、【活動 3】當我們同在一起）",
+          "questionCount": 15
+        },
+        {
+          "weekNumber": 18,
+          "weekKey": "18",
+          "weekLabel": "第 18 週",
+          "title": "當發生重大災難，我們如何幫助災民？（探究實作與安全捐款查證）",
+          "schedule": "第四單元 臺灣進行式 — 〈探究實作〉當發生重大災難，我們如何幫助災民？（課本第 86～89 頁）",
           "questionCount": 15
         }
       ]

@@ -486,6 +486,17 @@ def parse_docx(path: Path, subject: str, subject_label: str, local_map: Dict[str
                                 "is_list": False,
                             }
                         )
+            elif len(rows) >= 2 and len(rows[0]) >= 2 and rows[0][0] not in ("週次", ""):
+                col_cnt = max(len(r) for r in rows)
+                def _fmt_row(r: List[str]) -> str:
+                    padded = [c.replace("|", "｜").strip() for c in r] + [""] * (col_cnt - len(r))
+                    return "| " + " | ".join(padded) + " |"
+                table_lines = [_fmt_row(rows[0]), "| " + " | ".join(["---"] * col_cnt) + " |"]
+                for r in rows[1:]:
+                    if any(c.strip() for c in r):
+                        table_lines.append(_fmt_row(r))
+                for tln in table_lines:
+                    items.append({"text": tln, "links": [], "images": [], "is_list": False})
             continue
         if tag != "p":
             continue
@@ -848,7 +859,7 @@ def _parse_structured_items(
             continue
 
         # 檔尾資料來源與查證清單：結束試題解析，避免誤併入最後一題
-        if re.match(r"^資料來源與(?:字音)?查證清單\s*$", txt):
+        if re.match(r"^(?:第\s*[一二三四五六七八九十\d]+\s*週\s*)?資料來源與(?:字音)?查證清單\s*$", txt):
             finalize_question()
             finalize_context()
             current_q = None
